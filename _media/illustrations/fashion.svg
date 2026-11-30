@@ -1,33 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
-  <path d="M157 116 Q170 90 199 90 Q228 90 241 116" stroke="#6E7872" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <path d="M160 116 H238" stroke="#6E7872" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M199 90 L199 136" stroke="#6E7872" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M123 170 L199 118 L275 170 L256 304 H142 Z" fill="#000" opacity="0.08" transform="translate(3,3)"/>
-  <path d="M120 167 L196 115 L272 167 L253 301 H139 Z" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.12" stroke-linejoin="round"/>
-  <path d="M150 173 L196 145 L242 173 L232 284 H160 Z" stroke="#6E7872" stroke-width="2.5" fill="white" fill-opacity="0.34" stroke-linejoin="round"/>
-  <path d="M196 145 L196 284" stroke="#6E7872" stroke-width="2" opacity="0.14"/>
-  <path d="M160 252 Q196 238 232 252" stroke="#6E7872" stroke-width="2" fill="none" opacity="0.14"/>
-  <!-- Tie -->
-  <path d="M186 152 L196 168 L206 152 L202 176 L196 192 L190 176 Z" stroke="#6E7872" stroke-width="2" fill="#AFCDBB" fill-opacity="0.12" stroke-linejoin="round"/>
-  <!-- Collar -->
-  <path d="M178 150 L196 166 L214 150" stroke="#6E7872" stroke-width="1.8" fill="none" opacity="0.18" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- Stitch details -->
-  <line x1="168" y1="206" x2="182" y2="206" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.14"/>
-  <line x1="210" y1="206" x2="224" y2="206" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.14"/>
-  <circle cx="300" cy="122" r="16" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.12"/>
-  <path d="M293 122 L298 127 L308 117" stroke="#6E7872" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.34"/>
-  <path d="M82 280 Q100 258 122 246" stroke="#AFCDBB" stroke-width="2" stroke-dasharray="5 4" fill="none" opacity="0.3"/>
-  <rect x="58" y="186" width="34" height="64" rx="5" stroke="#6E7872" stroke-width="2" fill="#AFCDBB" fill-opacity="0.08" transform="rotate(-10 75 218)"/>
-  <circle cx="70" cy="198" r="4" fill="#6E7872" opacity="0.18"/>
-  <line x1="66" y1="218" x2="82" y2="218" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.18" transform="rotate(-10 74 218)"/>
-  <path d="M294 244 L320 218 L338 236 L312 262 Z" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.08" stroke-linejoin="round"/>
-  <path d="M306 234 L326 254" stroke="#6E7872" stroke-width="2" opacity="0.16"/>
-  <path d="M320 218 Q330 206 340 214" stroke="#6E7872" stroke-width="2" fill="none" opacity="0.18"/>
-  <!-- Heel shoe -->
-  <path d="M292 286 Q316 286 330 298 Q338 304 338 314 H296 Q292 304 292 286 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.1" stroke-linejoin="round"/>
-  <path d="M330 298 L334 320" stroke="#6E7872" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="58" cy="138" r="3" fill="#1D5C43" opacity="0.24"/>
-  <circle cx="338" cy="174" r="2.5" fill="#C39033" opacity="0.2"/>
-  <circle cx="76" cy="334" r="2.5" fill="#AFCDBB" opacity="0.2"/>
-  <line x1="316" y1="318" x2="340" y2="318" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.12"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Shelf / floor -->
+  <rect x="44" y="334" width="320" height="14" rx="7" fill="#000" opacity="0.08"/>
+  <rect x="40" y="330" width="320" height="14" rx="7" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.08"/>
+
+  <!-- Rack legs -->
+  <line x1="78" y1="96" x2="78" y2="330" stroke="#6E7872" stroke-width="3.5"/>
+  <line x1="322" y1="96" x2="322" y2="330" stroke="#6E7872" stroke-width="3.5"/>
+  <line x1="60" y1="330" x2="96" y2="330" stroke="#6E7872" stroke-width="3.5"/>
+  <line x1="304" y1="330" x2="340" y2="330" stroke="#6E7872" stroke-width="3.5"/>
+
+  <!-- Rack bar -->
+  <rect x="68" y="88" width="272" height="12" rx="6" fill="#000" opacity="0.08"/>
+  <rect x="64" y="84" width="272" height="12" rx="6" fill="#fff"/>
+  <rect x="64" y="84" width="272" height="12" rx="6" stroke="#6E7872" stroke-width="3" fill="#6E7872" fill-opacity="0.12"/>
+
+  <!-- Hangers -->
+  <g stroke="#6E7872" stroke-width="2.5">
+    <path d="M128 96 V110 M104 128 L128 110 L152 128"/>
+    <path d="M208 96 V110 M180 128 L208 110 L236 128"/>
+    <path d="M286 96 V110 M262 128 L286 110 L310 128"/>
+  </g>
+
+  <!-- Dress -->
+  <path d="M116 132 L148 132 L144 174 L170 266 L92 266 L120 174 Z" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <path d="M112 128 L144 128 L140 170 L166 262 L88 262 L116 170 Z" fill="#fff"/>
+  <path d="M112 128 L144 128 L140 170 L166 262 L88 262 L116 170 Z" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.32"/>
+  <path d="M120 128 Q128 140 136 128" stroke="#6E7872" stroke-width="2.5"/>
+  <line x1="116" y1="170" x2="140" y2="170" stroke="#6E7872" stroke-width="2.5" opacity="0.6"/>
+  <path d="M110 230 Q128 236 146 230" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+
+  <!-- Shirt -->
+  <path d="M180 128 L236 128 L252 188 L236 192 L232 166 L232 242 L184 242 L184 166 L180 192 L164 188 Z" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <path d="M180 128 L236 128 L252 188 L236 192 L232 166 L232 242 L184 242 L184 166 L180 192 L164 188 Z" fill="#fff"/>
+  <path d="M180 128 L236 128 L252 188 L236 192 L232 166 L232 242 L184 242 L184 166 L180 192 L164 188 Z" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.45"/>
+  <path d="M196 128 L208 144 L220 128" stroke="#6E7872" stroke-width="2.5"/>
+  <line x1="208" y1="144" x2="208" y2="242" stroke="#6E7872" stroke-width="2" opacity="0.4"/>
+  <circle cx="214" cy="164" r="2.5" fill="#6E7872" opacity="0.6"/>
+  <circle cx="214" cy="188" r="2.5" fill="#6E7872" opacity="0.6"/>
+  <circle cx="214" cy="212" r="2.5" fill="#6E7872" opacity="0.6"/>
+
+  <!-- Trousers -->
+  <path d="M262 128 L310 128 L314 268 L292 268 L286 172 L280 268 L258 268 Z" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <path d="M262 128 L310 128 L314 268 L292 268 L286 172 L280 268 L258 268 Z" fill="#fff"/>
+  <path d="M262 128 L310 128 L314 268 L292 268 L286 172 L280 268 L258 268 Z" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.28"/>
+  <line x1="262" y1="142" x2="310" y2="142" stroke="#6E7872" stroke-width="2.5" opacity="0.6"/>
+
+  <!-- Price tag hanging from the rack -->
+  <path d="M330 96 Q334 120 340 148" stroke="#6E7872" stroke-width="2"/>
+  <g transform="rotate(-8 340 190)">
+    <path d="M324 162 L340 144 L356 162 L356 228 L324 228 Z" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+    <path d="M324 162 L340 144 L356 162 L356 228 L324 228 Z" fill="#fff"/>
+    <path d="M324 162 L340 144 L356 162 L356 228 L324 228 Z" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.4"/>
+    <circle cx="340" cy="160" r="4" stroke="#6E7872" stroke-width="2"/>
+    <line x1="332" y1="184" x2="348" y2="184" stroke="#6E7872" stroke-width="3" opacity="0.6"/>
+    <line x1="332" y1="198" x2="346" y2="198" stroke="#6E7872" stroke-width="2" opacity="0.4"/>
+    <line x1="332" y1="210" x2="342" y2="210" stroke="#6E7872" stroke-width="2" opacity="0.4"/>
+  </g>
+
+  <!-- Shopping bag on the floor -->
+  <path d="M188 288 Q188 270 206 270 Q224 270 224 288" stroke="#6E7872" stroke-width="3"/>
+  <rect x="180" y="286" width="52" height="44" rx="5" fill="#000" opacity="0.08" transform="translate(4,0)"/>
+  <rect x="178" y="284" width="52" height="46" rx="5" fill="#fff"/>
+  <rect x="178" y="284" width="52" height="46" rx="5" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.3"/>
+
+  <!-- Sparkle -->
+  <path d="M60 140 Q64 152 76 156 Q64 160 60 172 Q56 160 44 156 Q56 152 60 140 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.4"/>
+
+  <!-- Decorative dots -->
+  <circle cx="200" cy="56" r="3" fill="#1D5C43" opacity="0.28"/>
+  <circle cx="120" cy="300" r="2.5" fill="#C39033" opacity="0.3"/>
+  <circle cx="272" cy="300" r="3" fill="#AFCDBB" opacity="0.45"/>
+  <circle cx="44" cy="220" r="2.5" fill="#6E7872" opacity="0.25"/>
 </svg>

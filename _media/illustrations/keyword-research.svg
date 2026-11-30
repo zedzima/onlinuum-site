@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Panel -->
+  <rect x="54" y="84" width="296" height="236" rx="16" fill="#000" opacity="0.08"/>
+  <rect x="50" y="80" width="296" height="236" rx="16" fill="#fff"/>
+  <rect x="50" y="80" width="296" height="236" rx="16" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.18"/>
+
+  <!-- Search bar -->
+  <rect x="70" y="100" width="256" height="44" rx="22" fill="#fff"/>
+  <rect x="70" y="100" width="256" height="44" rx="22" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.12"/>
+  <circle cx="96" cy="120" r="9" stroke="#6E7872" stroke-width="3"/>
+  <line x1="103" y1="127" x2="110" y2="134" stroke="#6E7872" stroke-width="3.5"/>
+  <line x1="124" y1="122" x2="214" y2="122" stroke="#6E7872" stroke-width="3" opacity="0.5"/>
+  <line x1="222" y1="112" x2="222" y2="132" stroke="#6E7872" stroke-width="2.5"/>
+
+  <!-- Keyword rows: chip + volume bar -->
+  <rect x="70" y="162" width="118" height="26" rx="13" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.32"/>
+  <line x1="84" y1="175" x2="168" y2="175" stroke="#6E7872" stroke-width="2.5" opacity="0.55"/>
+  <rect x="204" y="169" width="104" height="12" rx="6" stroke="#6E7872" stroke-width="2" opacity="0.45"/>
+  <rect x="204" y="169" width="98" height="12" rx="6" fill="#1D5C43" fill-opacity="0.45"/>
+
+  <rect x="70" y="200" width="96" height="26" rx="13" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.32"/>
+  <line x1="84" y1="213" x2="148" y2="213" stroke="#6E7872" stroke-width="2.5" opacity="0.55"/>
+  <rect x="204" y="207" width="104" height="12" rx="6" stroke="#6E7872" stroke-width="2" opacity="0.45"/>
+  <rect x="204" y="207" width="70" height="12" rx="6" fill="#C39033" fill-opacity="0.5"/>
+
+  <rect x="70" y="238" width="108" height="26" rx="13" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.5"/>
+  <line x1="84" y1="251" x2="160" y2="251" stroke="#6E7872" stroke-width="2.5" opacity="0.55"/>
+  <rect x="204" y="245" width="104" height="12" rx="6" stroke="#6E7872" stroke-width="2" opacity="0.45"/>
+  <rect x="204" y="245" width="46" height="12" rx="6" fill="#AFCDBB" fill-opacity="0.7"/>
+
+  <rect x="70" y="276" width="84" height="26" rx="13" stroke="#6E7872" stroke-width="2.5" fill="#6E7872" fill-opacity="0.1"/>
+  <line x1="84" y1="289" x2="138" y2="289" stroke="#6E7872" stroke-width="2.5" opacity="0.45"/>
+  <rect x="204" y="283" width="104" height="12" rx="6" stroke="#6E7872" stroke-width="2" opacity="0.45"/>
+  <rect x="204" y="283" width="22" height="12" rx="6" fill="#6E7872" fill-opacity="0.3"/>
+
+  <!-- Picked keyword badge -->
+  <circle cx="348" cy="176" r="19" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <circle cx="348" cy="176" r="19" fill="#fff"/>
+  <circle cx="348" cy="176" r="19" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.35"/>
+  <path d="M339 176 L345 182 L357 169" stroke="#6E7872" stroke-width="3.5"/>
+
+  <!-- Sparkle -->
+  <path d="M350 40 Q354 54 368 58 Q354 62 350 76 Q346 62 332 58 Q346 54 350 40 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.4"/>
+
+  <!-- Decorative dots -->
+  <circle cx="40" cy="210" r="3" fill="#1D5C43" opacity="0.28"/>
+  <circle cx="200" cy="350" r="2.5" fill="#C39033" opacity="0.3"/>
+  <circle cx="300" cy="346" r="3" fill="#AFCDBB" opacity="0.45"/>
+  <circle cx="120" cy="56" r="2.5" fill="#6E7872" opacity="0.25"/>
+</svg>

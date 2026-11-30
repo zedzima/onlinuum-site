@@ -124,6 +124,9 @@ svg.illustration [stroke="#1D5C43" i] { stroke: var(--ill-a); }
 svg.illustration [stroke="#C39033" i] { stroke: var(--ill-b); }
 svg.illustration [stroke="#AFCDBB" i] { stroke: var(--ill-c); }
 svg.illustration [stroke="#6E7872" i] { stroke: var(--ill-line); }
+/* Opaque "paper" under cards and screens: white on light, a lifted surface on dark */
+svg.illustration [fill="#fff" i] { fill: var(--ill-paper); }
+svg.illustration [stroke="#fff" i] { stroke: var(--ill-paper); }
 
 /* Brand highlight text: flat accent (emphasis comes from colour and weight, not a gradient) */
 .text-gradient, .brand-gradient {

@@ -2196,6 +2196,16 @@ a.cards-link:hover {
 .blog-card-reading { display: flex; flex-direction: column; align-items: flex-start; white-space: nowrap; }
 .blog-card-reading .result-value { font-size: var(--font-size-h3); }
 .blog-card:hover .blog-card-title { color: var(--accent); }
+.blog-card-with-image { overflow: hidden; }
+.blog-card-image {
+    aspect-ratio: 40 / 21;
+    overflow: hidden;
+    background: var(--bg-tertiary);
+    border-bottom: 1px solid var(--border);
+}
+.blog-card-image img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
+.blog-card:hover .blog-card-image img { transform: scale(1.03); }
+.blog-card-body { display: flex; flex: 1; flex-direction: column; padding: var(--space-lg); }
 
 /* ================================================================
    Block: catalog-mini

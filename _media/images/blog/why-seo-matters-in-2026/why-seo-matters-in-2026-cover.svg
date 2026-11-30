@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Shelf -->
+  <rect x="84" y="344" width="640" height="16" rx="8" fill="#000" opacity="0.08"/>
+  <rect x="80" y="340" width="640" height="16" rx="8" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.08"/>
+
+  <!-- Search bar with an AI answer above the results -->
+  <rect x="224" y="62" width="352" height="52" rx="26" fill="#000" opacity="0.08"/>
+  <rect x="220" y="58" width="352" height="52" rx="26" fill="#fff"/>
+  <rect x="220" y="58" width="352" height="52" rx="26" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.3"/>
+  <circle cx="252" cy="82" r="10" stroke="#6E7872" stroke-width="3"/>
+  <line x1="259" y1="89" x2="268" y2="98" stroke="#6E7872" stroke-width="3"/>
+  <line x1="284" y1="84" x2="440" y2="84" stroke="#6E7872" stroke-width="2.5" opacity="0.4"/>
+  <path d="M544 68 Q547 80 558 84 Q547 88 544 100 Q541 88 530 84 Q541 80 544 68 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.4"/>
+
+  <!-- Branches to the three roles -->
+  <path d="M396 110 L396 140 M396 140 Q396 156 380 156 L200 156 Q184 156 184 172 L184 190 M396 140 Q396 156 412 156 L600 156 Q616 156 616 172 L616 190 M396 140 L396 190" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.45"/>
+
+  <!-- Role 1: cost (coins on a pedestal) -->
+  <rect x="128" y="284" width="112" height="56" rx="6" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <rect x="128" y="284" width="112" height="56" rx="6" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.1"/>
+  <ellipse cx="184" cy="270" rx="36" ry="10" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.3"/>
+  <path d="M148 270 L148 282 Q184 296 220 282 L220 270" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.18"/>
+  <ellipse cx="184" cy="250" rx="36" ry="10" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.3"/>
+  <path d="M148 250 L148 262 Q184 276 220 262 L220 250" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.18"/>
+  <ellipse cx="184" cy="230" rx="36" ry="10" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.35"/>
+  <path d="M148 230 L148 242 Q184 256 220 242 L220 230" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.18"/>
+  <ellipse cx="184" cy="210" rx="22" ry="7" stroke="#6E7872" stroke-width="2.5" opacity="0.5"/>
+
+  <!-- Role 2: growth (rising bars with a sprout) -->
+  <rect x="336" y="284" width="120" height="56" rx="6" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <rect x="336" y="284" width="120" height="56" rx="6" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.1"/>
+  <rect x="350" y="252" width="22" height="32" rx="3" stroke="#6E7872" stroke-width="3" fill="#AFCDBB" fill-opacity="0.4"/>
+  <rect x="385" y="230" width="22" height="54" rx="3" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.2"/>
+  <rect x="420" y="204" width="22" height="80" rx="3" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.3"/>
+  <path d="M431 204 L431 184" stroke="#6E7872" stroke-width="3"/>
+  <path d="M431 192 Q414 176 406 186 Q414 200 431 192 Z" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.45"/>
+  <path d="M431 186 Q446 168 456 178 Q450 192 431 186 Z" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.25"/>
+
+  <!-- Role 3: execution (gears and a wrench) -->
+  <rect x="560" y="284" width="112" height="56" rx="6" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <rect x="560" y="284" width="112" height="56" rx="6" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.1"/>
+  <circle cx="604" cy="240" r="26" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.16"/>
+  <circle cx="604" cy="240" r="9" stroke="#6E7872" stroke-width="3" fill="#fff" fill-opacity="0.6"/>
+  <path d="M604 206 v8 M604 266 v8 M570 240 h8 M630 240 h8 M580 216 l6 6 M622 258 l6 6 M628 216 l-6 6 M586 258 l-6 6" stroke="#6E7872" stroke-width="3.5"/>
+  <circle cx="646" cy="210" r="14" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.25"/>
+  <circle cx="646" cy="210" r="4.5" stroke="#6E7872" stroke-width="2.5"/>
+  <path d="M646 190 v5 M646 225 v5 M626 210 h5 M661 210 h5" stroke="#6E7872" stroke-width="3"/>
+
+  <!-- Calendar tag -->
+  <rect x="644" y="58" width="76" height="68" rx="8" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <rect x="644" y="58" width="76" height="68" rx="8" fill="#fff"/>
+  <rect x="644" y="58" width="76" height="68" rx="8" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.14"/>
+  <line x1="644" y1="78" x2="720" y2="78" stroke="#6E7872" stroke-width="2.5" opacity="0.5"/>
+  <line x1="662" y1="50" x2="662" y2="64" stroke="#6E7872" stroke-width="3"/>
+  <line x1="702" y1="50" x2="702" y2="64" stroke="#6E7872" stroke-width="3"/>
+  <g fill="#6E7872" opacity="0.4">
+    <circle cx="660" cy="92" r="3"/><circle cx="676" cy="92" r="3"/><circle cx="692" cy="92" r="3"/><circle cx="708" cy="92" r="3"/>
+    <circle cx="660" cy="108" r="3"/><circle cx="676" cy="108" r="3"/><circle cx="692" cy="108" r="3"/>
+  </g>
+  <circle cx="708" cy="108" r="6" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.35"/>
+
+  <!-- Decorative -->
+  <circle cx="90" cy="110" r="3" fill="#1D5C43" opacity="0.24"/>
+  <circle cx="740" cy="270" r="3" fill="#C39033" opacity="0.22"/>
+  <circle cx="160" cy="60" r="2.5" fill="#AFCDBB" opacity="0.5"/>
+  <circle cx="500" cy="230" r="2.5" fill="#1D5C43" opacity="0.18"/>
+  <line x1="660" y1="384" x2="684" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+  <line x1="110" y1="384" x2="130" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+</svg>

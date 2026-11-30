@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Shelf -->
+  <rect x="84" y="344" width="640" height="16" rx="8" fill="#000" opacity="0.08"/>
+  <rect x="80" y="340" width="640" height="16" rx="8" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.08"/>
+
+  <!-- Analytics dashboard -->
+  <rect x="260" y="48" width="280" height="150" rx="12" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <rect x="260" y="48" width="280" height="150" rx="12" fill="#fff"/>
+  <rect x="260" y="48" width="280" height="150" rx="12" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.12"/>
+  <line x1="260" y1="74" x2="540" y2="74" stroke="#6E7872" stroke-width="2.5" opacity="0.5"/>
+  <circle cx="276" cy="61" r="4" fill="#6E7872" opacity="0.4"/>
+  <circle cx="290" cy="61" r="4" fill="#6E7872" opacity="0.4"/>
+  <circle cx="304" cy="61" r="4" fill="#6E7872" opacity="0.4"/>
+  <path d="M280 170 L318 140 L352 152 L392 110 L428 126" stroke="#6E7872" stroke-width="3" opacity="0.7"/>
+  <path d="M280 178 L318 164 L352 170 L392 146 L428 156" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 8" opacity="0.45"/>
+  <circle cx="392" cy="110" r="5" fill="#C39033" opacity="0.7"/>
+  <rect x="452" y="92" width="70" height="26" rx="6" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.4"/>
+  <rect x="452" y="126" width="70" height="26" rx="6" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.25"/>
+  <rect x="452" y="160" width="70" height="26" rx="6" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.25"/>
+
+  <!-- Data flowing up from every branch -->
+  <path d="M180 214 Q180 200 200 196 L262 186" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.45"/>
+  <path d="M400 222 L400 202" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.45"/>
+  <path d="M620 214 Q620 200 600 196 L538 186" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.45"/>
+
+  <!-- Clinic branches, one per city -->
+  <g>
+    <path d="M124 268 L180 236 L236 268" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+    <rect x="132" y="266" width="96" height="74" rx="4" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+    <rect x="132" y="266" width="96" height="74" rx="4" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.3"/>
+    <path d="M124 268 L180 236 L236 268" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.2"/>
+    <path d="M174 284 h12 v-10 h8 v10 h12 v8 h-12 v10 h-8 v-10 h-12 Z" stroke="#6E7872" stroke-width="2" fill="#1D5C43" fill-opacity="0.3" transform="translate(-10 0)"/>
+    <rect x="168" y="314" width="24" height="26" rx="2" stroke="#6E7872" stroke-width="2.5" opacity="0.6"/>
+    <path d="M168 220 C168 204 192 204 192 220 C192 232 180 242 180 242 C180 242 168 232 168 220 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.35"/>
+  </g>
+  <g>
+    <path d="M344 276 L400 244 L456 276" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+    <rect x="352" y="274" width="96" height="66" rx="4" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+    <rect x="352" y="274" width="96" height="66" rx="4" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.16"/>
+    <path d="M344 276 L400 244 L456 276" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.12"/>
+    <path d="M394 288 h12 v-10 h8 v10 h12 v8 h-12 v10 h-8 v-10 h-12 Z" stroke="#6E7872" stroke-width="2" fill="#C39033" fill-opacity="0.3" transform="translate(-10 0)"/>
+    <rect x="388" y="316" width="24" height="24" rx="2" stroke="#6E7872" stroke-width="2.5" opacity="0.6"/>
+    <path d="M388 228 C388 212 412 212 412 228 C412 240 400 250 400 250 C400 250 388 240 388 228 Z" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.35"/>
+  </g>
+  <g>
+    <path d="M564 268 L620 236 L676 268" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+    <rect x="572" y="266" width="96" height="74" rx="4" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+    <rect x="572" y="266" width="96" height="74" rx="4" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.16"/>
+    <path d="M564 268 L620 236 L676 268" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.12"/>
+    <path d="M614 284 h12 v-10 h8 v10 h12 v8 h-12 v10 h-8 v-10 h-12 Z" stroke="#6E7872" stroke-width="2" fill="#1D5C43" fill-opacity="0.3" transform="translate(-10 0)"/>
+    <rect x="608" y="314" width="24" height="26" rx="2" stroke="#6E7872" stroke-width="2.5" opacity="0.6"/>
+    <path d="M608 220 C608 204 632 204 632 220 C632 232 620 242 620 242 C620 242 608 232 608 220 Z" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.5"/>
+  </g>
+  <!-- Decorative -->
+  <circle cx="70" cy="200" r="3" fill="#1D5C43" opacity="0.24"/>
+  <circle cx="744" cy="300" r="3" fill="#C39033" opacity="0.22"/>
+  <circle cx="300" cy="40" r="2.5" fill="#AFCDBB" opacity="0.5"/>
+  <circle cx="520" cy="36" r="2.5" fill="#1D5C43" opacity="0.18"/>
+  <line x1="660" y1="384" x2="684" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+  <line x1="110" y1="384" x2="130" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+</svg>

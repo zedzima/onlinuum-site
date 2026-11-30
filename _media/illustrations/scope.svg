@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0,16)">
+  <!-- Blueprint sheet -->
+  <rect x="66" y="74" width="240" height="226" rx="12" fill="#000" opacity="0.08"/>
+  <rect x="62" y="70" width="240" height="226" rx="12" fill="#fff"/>
+  <rect x="62" y="70" width="240" height="226" rx="12" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.22"/>
+  <!-- Faint grid -->
+  <g stroke="#6E7872" stroke-width="1.5" opacity="0.15">
+    <line x1="62" y1="110" x2="302" y2="110"/>
+    <line x1="62" y1="150" x2="302" y2="150"/>
+    <line x1="62" y1="190" x2="302" y2="190"/>
+    <line x1="62" y1="230" x2="302" y2="230"/>
+    <line x1="62" y1="270" x2="302" y2="270"/>
+    <line x1="102" y1="70" x2="102" y2="296"/>
+    <line x1="142" y1="70" x2="142" y2="296"/>
+    <line x1="182" y1="70" x2="182" y2="296"/>
+    <line x1="222" y1="70" x2="222" y2="296"/>
+    <line x1="262" y1="70" x2="262" y2="296"/>
+  </g>
+
+  <!-- Module 1 -->
+  <rect x="88" y="98" width="112" height="84" rx="10" fill="#fff"/>
+  <rect x="88" y="98" width="112" height="84" rx="10" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.3"/>
+  <line x1="104" y1="120" x2="160" y2="120" stroke="#6E7872" stroke-width="3" opacity="0.55"/>
+  <line x1="104" y1="136" x2="180" y2="136" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <line x1="104" y1="150" x2="170" y2="150" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <!-- Module 2 -->
+  <rect x="214" y="98" width="64" height="84" rx="10" fill="#fff"/>
+  <rect x="214" y="98" width="64" height="84" rx="10" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.3"/>
+  <circle cx="246" cy="130" r="13" stroke="#6E7872" stroke-width="2.5" opacity="0.6"/>
+  <line x1="230" y1="160" x2="262" y2="160" stroke="#6E7872" stroke-width="2" opacity="0.4"/>
+  <!-- Module 3 -->
+  <rect x="88" y="196" width="190" height="70" rx="10" fill="#fff"/>
+  <rect x="88" y="196" width="190" height="70" rx="10" stroke="#6E7872" stroke-width="3" fill="#AFCDBB" fill-opacity="0.45"/>
+  <line x1="104" y1="218" x2="176" y2="218" stroke="#6E7872" stroke-width="3" opacity="0.55"/>
+  <line x1="104" y1="234" x2="246" y2="234" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <line x1="104" y1="248" x2="220" y2="248" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+
+  <!-- Horizontal dimension line -->
+  <line x1="62" y1="322" x2="302" y2="322" stroke="#6E7872" stroke-width="2.5"/>
+  <line x1="62" y1="312" x2="62" y2="332" stroke="#6E7872" stroke-width="2.5"/>
+  <line x1="302" y1="312" x2="302" y2="332" stroke="#6E7872" stroke-width="2.5"/>
+  <path d="M74 316 L62 322 L74 328 M290 316 L302 322 L290 328" stroke="#6E7872" stroke-width="2.5"/>
+  <rect x="162" y="314" width="40" height="16" rx="8" fill="#fff" stroke="#6E7872" stroke-width="2"/>
+  <line x1="172" y1="322" x2="192" y2="322" stroke="#6E7872" stroke-width="2" opacity="0.5"/>
+
+  <!-- Vertical ruler -->
+  <rect x="334" y="74" width="36" height="226" rx="6" fill="#000" opacity="0.08"/>
+  <rect x="330" y="70" width="36" height="226" rx="6" fill="#fff"/>
+  <rect x="330" y="70" width="36" height="226" rx="6" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.25"/>
+  <g stroke="#6E7872" stroke-width="2" opacity="0.6">
+    <line x1="330" y1="90" x2="350" y2="90"/>
+    <line x1="330" y1="110" x2="342" y2="110"/>
+    <line x1="330" y1="130" x2="350" y2="130"/>
+    <line x1="330" y1="150" x2="342" y2="150"/>
+    <line x1="330" y1="170" x2="350" y2="170"/>
+    <line x1="330" y1="190" x2="342" y2="190"/>
+    <line x1="330" y1="210" x2="350" y2="210"/>
+    <line x1="330" y1="230" x2="342" y2="230"/>
+    <line x1="330" y1="250" x2="350" y2="250"/>
+    <line x1="330" y1="270" x2="342" y2="270"/>
+  </g>
+
+  <!-- Bracket grouping modules 1+2 -->
+  <path d="M88 58 Q88 50 96 50 L174 50 Q183 50 183 42 Q183 50 192 50 L270 50 Q278 50 278 58" stroke="#6E7872" stroke-width="2.5" opacity="0.7"/>
+
+  <!-- Sparkle + dots -->
+  <path d="M40 140 Q43 152 54 155 Q43 158 40 170 Q37 158 26 155 Q37 152 40 140 Z" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.55"/>
+  <circle cx="36" cy="240" r="3" fill="#1D5C43" opacity="0.25"/>
+  <circle cx="44" cy="300" r="2.5" fill="#C39033" opacity="0.3"/>
+  <circle cx="350" cy="340" r="3" fill="#AFCDBB" opacity="0.5"/>
+  <circle cx="330" cy="40" r="2.5" fill="#1D5C43" opacity="0.25"/>
+  </g>
+</svg>

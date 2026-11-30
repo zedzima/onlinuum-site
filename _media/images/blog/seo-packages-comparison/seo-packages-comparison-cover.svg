@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Shelf -->
+  <rect x="84" y="344" width="640" height="16" rx="8" fill="#000" opacity="0.08"/>
+  <rect x="80" y="340" width="640" height="16" rx="8" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.08"/>
+
+  <!-- Growth arc linking the packages -->
+  <path d="M210 226 Q300 150 400 180 Q500 110 610 140" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.4"/>
+  <path d="M600 130 L614 140 L598 148" stroke="#6E7872" stroke-width="2.5" opacity="0.4"/>
+
+  <!-- Essential: small box -->
+  <rect x="154" y="254" width="116" height="86" rx="6" fill="#000" opacity="0.08"/>
+  <rect x="150" y="250" width="116" height="90" rx="6" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.3"/>
+  <rect x="144" y="236" width="128" height="20" rx="5" stroke="#6E7872" stroke-width="3" fill="#AFCDBB" fill-opacity="0.45"/>
+  <line x1="208" y1="236" x2="208" y2="340" stroke="#6E7872" stroke-width="2.5" opacity="0.4"/>
+  <path d="M168 290 L174 296 L186 284" stroke="#6E7872" stroke-width="3" opacity="0.7"/>
+
+  <!-- Strategic: medium box -->
+  <rect x="334" y="214" width="136" height="126" rx="6" fill="#000" opacity="0.08"/>
+  <rect x="330" y="210" width="136" height="130" rx="6" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.14"/>
+  <rect x="324" y="194" width="148" height="22" rx="5" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.22"/>
+  <line x1="398" y1="194" x2="398" y2="340" stroke="#6E7872" stroke-width="2.5" opacity="0.4"/>
+  <path d="M374 256 L380 262 L392 250" stroke="#6E7872" stroke-width="3" opacity="0.7"/>
+  <path d="M404 256 L410 262 L422 250" stroke="#6E7872" stroke-width="3" opacity="0.7"/>
+  <path d="M398 194 Q380 172 368 184 Q364 196 398 194 Q416 172 428 184 Q432 196 398 194 Z" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.2"/>
+
+  <!-- Managed: large box -->
+  <rect x="534" y="174" width="156" height="166" rx="6" fill="#000" opacity="0.08"/>
+  <rect x="530" y="170" width="156" height="170" rx="6" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.16"/>
+  <rect x="524" y="152" width="168" height="24" rx="5" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.26"/>
+  <line x1="608" y1="152" x2="608" y2="340" stroke="#6E7872" stroke-width="2.5" opacity="0.4"/>
+  <path d="M552 214 L558 220 L570 208" stroke="#6E7872" stroke-width="3" opacity="0.7"/>
+  <path d="M552 250 L558 256 L570 244" stroke="#6E7872" stroke-width="3" opacity="0.7"/>
+  <path d="M552 286 L558 292 L570 280" stroke="#6E7872" stroke-width="3" opacity="0.7"/>
+  <circle cx="646" cy="250" r="14" stroke="#6E7872" stroke-width="2.5" fill="#fff" fill-opacity="0.5"/>
+  <circle cx="646" cy="250" r="5" stroke="#6E7872" stroke-width="2.5"/>
+  <path d="M646 232 v6 M646 262 v6 M628 250 h6 M658 250 h6" stroke="#6E7872" stroke-width="2.5"/>
+  <path d="M608 152 Q586 124 572 138 Q566 152 608 152 Q630 124 644 138 Q650 152 608 152 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.3"/>
+
+  <!-- Price tags -->
+  <path d="M150 262 Q126 262 118 280" stroke="#6E7872" stroke-width="2" opacity="0.5"/>
+  <path d="M92 278 L130 278 L142 292 L130 306 L92 306 Z" fill="#fff"/>
+  <path d="M92 278 L130 278 L142 292 L130 306 L92 306 Z" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.35"/>
+  <circle cx="106" cy="292" r="5" fill="#6E7872" opacity="0.55"/>
+
+  <path d="M330 222 Q306 214 296 230" stroke="#6E7872" stroke-width="2" opacity="0.5"/>
+  <path d="M262 228 L300 228 L312 242 L300 256 L262 256 Z" fill="#fff"/>
+  <path d="M262 228 L300 228 L312 242 L300 256 L262 256 Z" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.22"/>
+  <circle cx="274" cy="242" r="5" fill="#6E7872" opacity="0.55"/>
+  <circle cx="290" cy="242" r="5" fill="#6E7872" opacity="0.55"/>
+
+  <path d="M686 184 Q712 184 718 200" stroke="#6E7872" stroke-width="2" opacity="0.5"/>
+  <path d="M760 200 L708 200 L696 214 L708 228 L760 228 Z" fill="#fff"/>
+  <path d="M760 200 L708 200 L696 214 L708 228 L760 228 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.3"/>
+  <circle cx="720" cy="214" r="5" fill="#6E7872" opacity="0.55"/>
+  <circle cx="734" cy="214" r="5" fill="#6E7872" opacity="0.55"/>
+  <circle cx="748" cy="214" r="5" fill="#6E7872" opacity="0.55"/>
+
+  <!-- Sparkles -->
+  <path d="M600 72 Q603 86 616 90 Q603 94 600 108 Q597 94 584 90 Q597 86 600 72 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.35"/>
+  <g stroke="#6E7872" stroke-width="2.5" opacity="0.35">
+    <line x1="660" y1="112" x2="672" y2="100"/>
+    <line x1="548" y1="112" x2="536" y2="100"/>
+  </g>
+
+  <!-- Decorative -->
+  <circle cx="90" cy="120" r="3" fill="#1D5C43" opacity="0.24"/>
+  <circle cx="740" cy="300" r="3" fill="#C39033" opacity="0.22"/>
+  <circle cx="300" cy="80" r="2.5" fill="#AFCDBB" opacity="0.5"/>
+  <circle cx="460" cy="60" r="2.5" fill="#1D5C43" opacity="0.18"/>
+  <line x1="660" y1="384" x2="684" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+  <line x1="110" y1="384" x2="130" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+</svg>

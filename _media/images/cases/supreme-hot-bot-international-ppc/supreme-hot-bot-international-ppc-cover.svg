@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Shelf -->
+  <rect x="84" y="344" width="640" height="16" rx="8" fill="#000" opacity="0.08"/>
+  <rect x="80" y="340" width="640" height="16" rx="8" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.08"/>
+
+  <!-- Two markets across the ocean -->
+  <path d="M96 210 Q190 150 284 210" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.45"/>
+  <path d="M104 236 Q138 226 160 236 Q182 246 204 236 Q226 226 248 236 Q262 242 276 236" stroke="#6E7872" stroke-width="2.5" opacity="0.35"/>
+  <path d="M120 256 Q148 248 170 256 Q192 264 214 256 Q236 248 258 256" stroke="#6E7872" stroke-width="2.5" opacity="0.25"/>
+  <path d="M112 192 C112 174 140 174 140 192 C140 206 126 218 126 218 C126 218 112 206 112 192 Z" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.3"/>
+  <circle cx="126" cy="192" r="5" fill="#fff" fill-opacity="0.8" stroke="#6E7872" stroke-width="2"/>
+  <path d="M254 192 C254 174 282 174 282 192 C282 206 268 218 268 218 C268 218 254 206 254 192 Z" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.35"/>
+  <circle cx="268" cy="192" r="5" fill="#fff" fill-opacity="0.8" stroke="#6E7872" stroke-width="2"/>
+  <path d="M184 160 L204 152 L196 172 L192 165 Z" stroke="#6E7872" stroke-width="2" fill="#fff" fill-opacity="0.7"/>
+  <rect x="104" y="294" width="176" height="46" rx="6" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <rect x="104" y="294" width="176" height="46" rx="6" fill="#fff"/>
+  <rect x="104" y="294" width="176" height="46" rx="6" stroke="#6E7872" stroke-width="3" fill="#AFCDBB" fill-opacity="0.25"/>
+  <rect x="116" y="304" width="28" height="16" rx="5" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.35"/>
+  <line x1="152" y1="312" x2="262" y2="312" stroke="#6E7872" stroke-width="3" opacity="0.5"/>
+  <line x1="116" y1="330" x2="220" y2="330" stroke="#6E7872" stroke-width="2" opacity="0.3"/>
+
+  <!-- Phone with the buying bot -->
+  <rect x="340" y="96" width="112" height="236" rx="16" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <rect x="340" y="96" width="112" height="236" rx="16" fill="#fff"/>
+  <rect x="340" y="96" width="112" height="236" rx="16" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.28"/>
+  <line x1="380" y1="112" x2="412" y2="112" stroke="#6E7872" stroke-width="3" opacity="0.45"/>
+  <rect x="364" y="146" width="64" height="52" rx="12" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.22"/>
+  <circle cx="382" cy="170" r="5" fill="#6E7872" opacity="0.6"/>
+  <circle cx="410" cy="170" r="5" fill="#6E7872" opacity="0.6"/>
+  <path d="M386 184 Q396 190 406 184" stroke="#6E7872" stroke-width="2.5" opacity="0.6"/>
+  <line x1="396" y1="146" x2="396" y2="132" stroke="#6E7872" stroke-width="2.5"/>
+  <circle cx="396" cy="128" r="5" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.45"/>
+  <path d="M402 214 L388 240 L398 240 L390 262 L408 232 L398 232 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.4"/>
+  <rect x="362" y="280" width="68" height="26" rx="13" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.3"/>
+  <path d="M386 293 L392 299 L404 287" stroke="#6E7872" stroke-width="2.5"/>
+
+  <!-- Stopwatch: the drop goes live -->
+  <circle cx="530" cy="122" r="34" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <circle cx="530" cy="122" r="34" fill="#fff"/>
+  <circle cx="530" cy="122" r="34" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.16"/>
+  <rect x="520" y="76" width="20" height="10" rx="3" stroke="#6E7872" stroke-width="3"/>
+  <path d="M530 122 L530 100 M530 122 L546 132" stroke="#6E7872" stroke-width="3"/>
+  <path d="M556 92 l8 -8" stroke="#6E7872" stroke-width="3"/>
+
+  <!-- Hoodie on a hanger and a shopping bag -->
+  <path d="M600 148 Q600 138 610 138 Q620 138 620 146 L612 154" stroke="#6E7872" stroke-width="2.5"/>
+  <path d="M580 176 L612 160 L644 176" stroke="#6E7872" stroke-width="3"/>
+  <path d="M560 200 L590 172 Q612 186 634 172 L664 200 L648 214 L640 206 L640 300 L584 300 L584 206 L576 214 Z" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <path d="M560 200 L590 172 Q612 186 634 172 L664 200 L648 214 L640 206 L640 300 L584 300 L584 206 L576 214 Z" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.16"/>
+  <path d="M596 252 L628 252 L624 274 L600 274 Z" stroke="#6E7872" stroke-width="2.5" opacity="0.6"/>
+  <path d="M604 180 Q612 196 620 180" stroke="#6E7872" stroke-width="2.5" opacity="0.5"/>
+  <path d="M668 262 L716 262 L710 340 L674 340 Z" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.28"/>
+  <path d="M680 262 Q680 240 692 240 Q704 240 704 262" stroke="#6E7872" stroke-width="3"/>
+
+  <!-- Ads to purchases -->
+  <path d="M286 220 Q312 220 336 210" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.45"/>
+  <path d="M456 230 Q506 236 556 222" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.45"/>
+
+  <!-- ROI line -->
+  <path d="M600 74 L630 62 L654 68 L690 40" stroke="#6E7872" stroke-width="3" opacity="0.6"/>
+  <path d="M678 40 L692 38 L690 52" stroke="#6E7872" stroke-width="3" opacity="0.6"/>
+  <circle cx="630" cy="62" r="4" fill="#1D5C43" opacity="0.5"/>
+  <circle cx="654" cy="68" r="4" fill="#C39033" opacity="0.6"/>
+  <!-- Decorative -->
+  <circle cx="70" cy="200" r="3" fill="#1D5C43" opacity="0.24"/>
+  <circle cx="744" cy="300" r="3" fill="#C39033" opacity="0.22"/>
+  <circle cx="300" cy="40" r="2.5" fill="#AFCDBB" opacity="0.5"/>
+  <circle cx="520" cy="36" r="2.5" fill="#1D5C43" opacity="0.18"/>
+  <line x1="660" y1="384" x2="684" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+  <line x1="110" y1="384" x2="130" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+</svg>

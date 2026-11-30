@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Results card -->
+  <rect x="48" y="138" width="250" height="196" rx="14" fill="#000" opacity="0.08"/>
+  <rect x="44" y="134" width="250" height="196" rx="14" fill="#fff"/>
+  <rect x="44" y="134" width="250" height="196" rx="14" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.22"/>
+  <rect x="56" y="146" width="226" height="172" rx="8" stroke="#6E7872" stroke-width="2" opacity="0.3"/>
+  <line x1="74" y1="170" x2="150" y2="170" stroke="#6E7872" stroke-width="4" opacity="0.55"/>
+  <line x1="74" y1="186" x2="176" y2="186" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+
+  <!-- Rising bars -->
+  <line x1="74" y1="296" x2="214" y2="296" stroke="#6E7872" stroke-width="2.5" opacity="0.5"/>
+  <rect x="80" y="266" width="24" height="30" rx="4" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.6"/>
+  <rect x="114" y="246" width="24" height="50" rx="4" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.6"/>
+  <rect x="148" y="226" width="24" height="70" rx="4" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.35"/>
+  <rect x="182" y="204" width="24" height="92" rx="4" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.45"/>
+  <path d="M84 250 L124 230 L158 210 L196 186" stroke="#6E7872" stroke-width="3" stroke-dasharray="4 10" opacity="0.6"/>
+  <path d="M184 182 L198 184 L194 198" stroke="#6E7872" stroke-width="3"/>
+
+  <!-- Stamp mark -->
+  <circle cx="276" cy="282" r="50" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <circle cx="276" cy="282" r="50" fill="#fff"/>
+  <circle cx="276" cy="282" r="50" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.3"/>
+  <circle cx="276" cy="282" r="38" stroke="#6E7872" stroke-width="2" stroke-dasharray="3 7" opacity="0.6"/>
+  <circle cx="276" cy="282" r="26" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.35"/>
+  <path d="M263 282 L272 291 L290 272" stroke="#6E7872" stroke-width="4"/>
+
+  <!-- Rubber stamp lifting off -->
+  <g transform="rotate(14 310 110)">
+    <rect x="276" y="122" width="72" height="18" rx="5" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+    <rect x="276" y="122" width="72" height="18" rx="5" fill="#fff"/>
+    <rect x="276" y="122" width="72" height="18" rx="5" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.35"/>
+    <path d="M296 122 L300 98 L324 98 L328 122" fill="#fff"/>
+    <path d="M296 122 L300 98 L324 98 L328 122" stroke="#6E7872" stroke-width="3" fill="#6E7872" fill-opacity="0.12"/>
+    <circle cx="312" cy="80" r="20" fill="#fff"/>
+    <circle cx="312" cy="80" r="20" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.3"/>
+  </g>
+  <line x1="306" y1="168" x2="300" y2="186" stroke="#6E7872" stroke-width="2.5" opacity="0.4"/>
+  <line x1="324" y1="170" x2="322" y2="190" stroke="#6E7872" stroke-width="2.5" opacity="0.4"/>
+  <line x1="342" y1="174" x2="346" y2="190" stroke="#6E7872" stroke-width="2.5" opacity="0.4"/>
+
+  <!-- Sparkle + dots -->
+  <path d="M84 52 Q88 68 102 72 Q88 76 84 92 Q80 76 66 72 Q80 68 84 52 Z" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.55"/>
+  <circle cx="160" cy="90" r="3" fill="#C39033" opacity="0.3"/>
+  <circle cx="220" cy="64" r="2.5" fill="#1D5C43" opacity="0.25"/>
+  <circle cx="30" cy="350" r="3" fill="#AFCDBB" opacity="0.5"/>
+  <circle cx="366" cy="250" r="2.5" fill="#1D5C43" opacity="0.25"/>
+</svg>

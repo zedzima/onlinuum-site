@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Shelf -->
+  <rect x="84" y="344" width="640" height="16" rx="8" fill="#000" opacity="0.08"/>
+  <rect x="80" y="340" width="640" height="16" rx="8" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.08"/>
+
+  <!-- Source 1: structured article (cited) -->
+  <rect x="124" y="194" width="100" height="146" rx="8" fill="#000" opacity="0.08"/>
+  <rect x="120" y="190" width="100" height="150" rx="8" fill="#fff"/>
+  <rect x="120" y="190" width="100" height="150" rx="8" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.3"/>
+  <line x1="136" y1="214" x2="190" y2="214" stroke="#6E7872" stroke-width="4" opacity="0.6"/>
+  <line x1="136" y1="234" x2="204" y2="234" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <line x1="136" y1="248" x2="196" y2="248" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <line x1="136" y1="270" x2="180" y2="270" stroke="#6E7872" stroke-width="3" opacity="0.5"/>
+  <line x1="136" y1="288" x2="204" y2="288" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <line x1="136" y1="302" x2="200" y2="302" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <line x1="136" y1="316" x2="188" y2="316" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <circle cx="214" cy="196" r="15" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.3"/>
+  <path d="M207 196 L212 201 L221 191" stroke="#6E7872" stroke-width="3"/>
+
+  <!-- Source 2: data table (cited) -->
+  <rect x="244" y="244" width="82" height="96" rx="8" fill="#000" opacity="0.08"/>
+  <rect x="240" y="240" width="82" height="100" rx="8" fill="#fff"/>
+  <rect x="240" y="240" width="82" height="100" rx="8" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.14"/>
+  <line x1="240" y1="264" x2="322" y2="264" stroke="#6E7872" stroke-width="2.5" opacity="0.5"/>
+  <line x1="281" y1="264" x2="281" y2="340" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <line x1="240" y1="288" x2="322" y2="288" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <line x1="240" y1="312" x2="322" y2="312" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <rect x="290" y="270" width="22" height="10" rx="3" fill="#1D5C43" fill-opacity="0.3"/>
+
+  <!-- Magnifier reading the sources -->
+  <circle cx="183" cy="141" r="24" fill="#000" opacity="0.08"/>
+  <circle cx="180" cy="138" r="24" fill="#fff" fill-opacity="0.5"/>
+  <circle cx="180" cy="138" r="24" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.25"/>
+  <path d="M164 128 Q170 118 182 116" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <line x1="197" y1="155" x2="214" y2="172" stroke="#6E7872" stroke-width="6"/>
+
+  <!-- AI answer window -->
+  <rect x="344" y="74" width="220" height="170" rx="14" fill="#000" opacity="0.08"/>
+  <rect x="340" y="70" width="220" height="170" rx="14" fill="#fff"/>
+  <rect x="340" y="70" width="220" height="170" rx="14" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.12"/>
+  <line x1="340" y1="98" x2="560" y2="98" stroke="#6E7872" stroke-width="2.5" opacity="0.5"/>
+  <circle cx="358" cy="84" r="4" fill="#6E7872" opacity="0.4"/>
+  <circle cx="372" cy="84" r="4" fill="#6E7872" opacity="0.4"/>
+  <circle cx="386" cy="84" r="4" fill="#6E7872" opacity="0.4"/>
+  <line x1="360" y1="122" x2="536" y2="122" stroke="#6E7872" stroke-width="2.5" opacity="0.45"/>
+  <line x1="360" y1="140" x2="520" y2="140" stroke="#6E7872" stroke-width="2.5" opacity="0.45"/>
+  <line x1="360" y1="158" x2="500" y2="158" stroke="#6E7872" stroke-width="2.5" opacity="0.45"/>
+  <rect x="360" y="182" width="70" height="28" rx="14" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.3"/>
+  <path d="M378 196 h10 M384 190 a6 6 0 0 0 0 12 M392 190 a6 6 0 0 1 0 12" stroke="#6E7872" stroke-width="2"/>
+  <line x1="400" y1="196" x2="418" y2="196" stroke="#6E7872" stroke-width="2" opacity="0.5"/>
+  <rect x="442" y="182" width="70" height="28" rx="14" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.3"/>
+  <path d="M460 196 h10 M466 190 a6 6 0 0 0 0 12 M474 190 a6 6 0 0 1 0 12" stroke="#6E7872" stroke-width="2"/>
+  <line x1="482" y1="196" x2="500" y2="196" stroke="#6E7872" stroke-width="2" opacity="0.5"/>
+  <path d="M392 240 L384 268 L414 240" fill="#fff"/>
+  <path d="M392 240 L384 268 L414 240" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.12"/>
+
+  <!-- AI sparkle -->
+  <path d="M584 52 Q588 70 604 74 Q588 78 584 96 Q580 78 564 74 Q580 70 584 52 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.35"/>
+  <path d="M612 108 Q614 116 620 118 Q614 120 612 128 Q610 120 604 118 Q610 116 612 108 Z" stroke="#6E7872" stroke-width="2" fill="#AFCDBB" fill-opacity="0.5"/>
+
+  <!-- Citation paths from the good sources -->
+  <path d="M228 200 Q300 170 358 196" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.5"/>
+  <path d="M322 252 Q400 262 470 212" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.5"/>
+
+  <!-- Promotional flyer (ignored) -->
+  <g transform="rotate(7 652 270)">
+    <rect x="606" y="204" width="96" height="136" rx="6" fill="#000" opacity="0.08"/>
+    <rect x="602" y="200" width="96" height="136" rx="6" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.12" opacity="0.75"/>
+    <circle cx="632" cy="246" r="9" stroke="#6E7872" stroke-width="3" opacity="0.6"/>
+    <circle cx="668" cy="286" r="9" stroke="#6E7872" stroke-width="3" opacity="0.6"/>
+    <line x1="670" y1="236" x2="630" y2="296" stroke="#6E7872" stroke-width="3.5" opacity="0.6"/>
+    <line x1="620" y1="314" x2="680" y2="314" stroke="#6E7872" stroke-width="2" opacity="0.3"/>
+  </g>
+  <path d="M616 186 L640 176 L640 206 L616 196 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.25" opacity="0.7"/>
+  <rect x="604" y="186" width="12" height="10" rx="2" stroke="#6E7872" stroke-width="2.5" opacity="0.7"/>
+  <path d="M600 196 Q586 206 572 214" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.3"/>
+  <path d="M560 210 L572 222 M572 210 L560 222" stroke="#6E7872" stroke-width="3" opacity="0.55"/>
+
+  <!-- Decorative -->
+  <circle cx="70" cy="120" r="3" fill="#1D5C43" opacity="0.24"/>
+  <circle cx="740" cy="110" r="3" fill="#C39033" opacity="0.22"/>
+  <circle cx="290" cy="60" r="2.5" fill="#AFCDBB" opacity="0.5"/>
+  <circle cx="680" cy="60" r="2.5" fill="#1D5C43" opacity="0.18"/>
+  <line x1="660" y1="384" x2="684" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+  <line x1="110" y1="384" x2="130" y2="384" stroke="#6E7872" stroke-width="1.5" opacity="0.12"/>
+</svg>

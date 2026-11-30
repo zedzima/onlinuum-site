@@ -1,61 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
-  <!-- Mountain summit -->
-  <path d="M50,360 L180,180 L200,210 L240,160 L380,360 Z" fill="#C39033" fill-opacity="0.08" stroke="#6E7872" stroke-width="2.5" stroke-linejoin="round"/>
-  <!-- Mountain inner texture -->
-  <path d="M180,180 L195,200 L200,210" stroke="#6E7872" stroke-width="1.5" fill="none" opacity="0.15"/>
-  <path d="M240,160 L220,195 L200,210" stroke="#6E7872" stroke-width="1.5" fill="none" opacity="0.15"/>
-  <!-- Snow cap -->
-  <path d="M220,180 L240,160 L260,182 L248,185 L235,178 Z" fill="white" fill-opacity="0.5" stroke="#6E7872" stroke-width="1.5"/>
-  <!-- Flagpole shadow -->
-  <line x1="243" y1="43" x2="243" y2="163" stroke="#000" stroke-width="5" opacity="0.08"/>
-  <!-- Flagpole -->
-  <line x1="240" y1="40" x2="240" y2="160" stroke="#6E7872" stroke-width="4" stroke-linecap="round"/>
-  <!-- Pole ball top -->
-  <circle cx="240" cy="38" r="5" fill="#6E7872"/>
-  <!-- Flag shadow -->
-  <path d="M243,43 L343,63 Q338,83 343,103 L243,83 Z" fill="#000" opacity="0.08"/>
-  <!-- Flag waving -->
-  <path d="M240,40 Q280,50 320,45 Q340,55 340,70 Q340,85 320,90 Q280,95 240,80 Z" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.18" stroke-linejoin="round"/>
-  <!-- Flag wave detail -->
-  <path d="M260,48 Q280,55 300,50" stroke="#6E7872" stroke-width="1.5" fill="none" opacity="0.2"/>
-  <path d="M260,68 Q280,75 300,70" stroke="#6E7872" stroke-width="1.5" fill="none" opacity="0.2"/>
-  <!-- Flag inner star/emblem -->
-  <circle cx="285" cy="62" r="10" fill="#1D5C43" fill-opacity="0.15" stroke="#6E7872" stroke-width="1.5" opacity="0.4"/>
-  <!-- Person planting flag -->
-  <!-- Head -->
-  <circle cx="195" cy="115" r="16" stroke="#6E7872" stroke-width="3" fill="#AFCDBB" fill-opacity="0.12"/>
-  <!-- Body -->
-  <path d="M195,131 L195,185" stroke="#6E7872" stroke-width="3" stroke-linecap="round"/>
-  <!-- Legs (standing on summit) -->
-  <path d="M195,185 L175,225" stroke="#6E7872" stroke-width="3" stroke-linecap="round"/>
-  <path d="M195,185 L215,225" stroke="#6E7872" stroke-width="3" stroke-linecap="round"/>
-  <!-- Arm reaching up to pole -->
-  <path d="M195,145 L225,130 L238,120" stroke="#6E7872" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- Other arm extended -->
-  <path d="M195,145 L168,135" stroke="#6E7872" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <!-- Hand gripping pole -->
-  <ellipse cx="238" cy="118" rx="6" ry="8" fill="#AFCDBB" fill-opacity="0.15" stroke="#6E7872" stroke-width="2"/>
-  <!-- Milestone markers on mountain -->
-  <line x1="100" y1="320" x2="100" y2="305" stroke="#6E7872" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
-  <rect x="88" y="300" width="24" height="10" rx="2" fill="#C39033" fill-opacity="0.15" stroke="#6E7872" stroke-width="1.5" opacity="0.3"/>
-  <line x1="155" y1="268" x2="155" y2="253" stroke="#6E7872" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
-  <rect x="143" y="248" width="24" height="10" rx="2" fill="#1D5C43" fill-opacity="0.15" stroke="#6E7872" stroke-width="1.5" opacity="0.3"/>
-  <!-- Small trophy (bottom-right) -->
-  <path d="M330,310 L340,310 L340,320 Q335,325 330,320 Z" stroke="#6E7872" stroke-width="2" fill="#AFCDBB" fill-opacity="0.15"/>
-  <line x1="335" y1="320" x2="335" y2="330" stroke="#6E7872" stroke-width="2"/>
-  <line x1="328" y1="330" x2="342" y2="330" stroke="#6E7872" stroke-width="2" stroke-linecap="round"/>
-  <!-- Trophy handles -->
-  <path d="M330,312 Q322,315 330,320" stroke="#6E7872" stroke-width="1.5" fill="none" opacity="0.4"/>
-  <path d="M340,312 Q348,315 340,320" stroke="#6E7872" stroke-width="1.5" fill="none" opacity="0.4"/>
-  <!-- Star on trophy -->
-  <polygon points="335,313 336,316 339,316 337,318 338,321 335,319 332,321 333,318 331,316 334,316" fill="#1D5C43" opacity="0.4"/>
-  <!-- Background mountain (distant) -->
-  <path d="M280,360 L340,250 L400,360 Z" fill="#6E7872" fill-opacity="0.04" stroke="#6E7872" stroke-width="1.5" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Ground -->
+  <rect x="44" y="334" width="320" height="14" rx="7" fill="#000" opacity="0.08"/>
+  <rect x="40" y="330" width="320" height="14" rx="7" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.08"/>
+
+  <!-- Hill -->
+  <path d="M54 334 Q204 234 354 334 Z" fill="#000" opacity="0.08"/>
+  <path d="M50 330 Q200 230 350 330 Z" fill="#fff"/>
+  <path d="M50 330 Q200 230 350 330 Z" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.35"/>
+  <path d="M120 312 Q150 300 176 304" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <path d="M236 300 Q262 298 286 308" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+
+  <!-- Small market pennants on the slopes -->
+  <line x1="100" y1="302" x2="100" y2="252" stroke="#6E7872" stroke-width="3"/>
+  <path d="M100 254 L130 264 L100 274 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.4"/>
+  <line x1="300" y1="302" x2="300" y2="256" stroke="#6E7872" stroke-width="3"/>
+  <path d="M300 258 L328 267 L300 276 Z" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.35"/>
+
+  <!-- Pole -->
+  <rect x="190" y="70" width="8" height="214" rx="4" fill="#000" opacity="0.08"/>
+  <rect x="186" y="66" width="8" height="214" rx="4" fill="#fff"/>
+  <rect x="186" y="66" width="8" height="214" rx="4" stroke="#6E7872" stroke-width="3" fill="#6E7872" fill-opacity="0.12"/>
+  <circle cx="190" cy="58" r="9" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.45"/>
+
+  <!-- Flag -->
+  <path d="M198 84 Q240 68 282 84 Q322 100 352 86 L352 176 Q322 190 282 174 Q240 158 198 174 Z" fill="#000" opacity="0.08"/>
+  <path d="M194 80 Q236 64 278 80 Q318 96 348 82 L348 172 Q318 186 278 170 Q236 154 194 170 Z" fill="#fff"/>
+  <path d="M194 80 Q236 64 278 80 Q318 96 348 82 L348 172 Q318 186 278 170 Q236 154 194 170 Z" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.3"/>
+
+  <!-- Ring of stars (abstract union of markets) -->
+  <g stroke="#6E7872" stroke-width="1.5" fill="#C39033">
+    <circle cx="298" cy="125" r="5"/>
+    <circle cx="290.4" cy="143.4" r="5"/>
+    <circle cx="272" cy="151" r="5"/>
+    <circle cx="253.6" cy="143.4" r="5"/>
+    <circle cx="246" cy="125" r="5"/>
+    <circle cx="253.6" cy="106.6" r="5"/>
+    <circle cx="272" cy="99" r="5"/>
+    <circle cx="290.4" cy="106.6" r="5"/>
+  </g>
+
+  <!-- Wind lines -->
+  <path d="M310 54 Q330 46 350 52" stroke="#6E7872" stroke-width="2.5" opacity="0.4"/>
+  <path d="M322 64 Q338 60 356 64" stroke="#6E7872" stroke-width="2" opacity="0.3"/>
+
+  <!-- Sparkle -->
+  <path d="M96 112 Q100 126 114 130 Q100 134 96 148 Q92 134 78 130 Q92 126 96 112 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.4"/>
+
   <!-- Decorative dots -->
-  <circle cx="50" cy="80" r="3" fill="#1D5C43" opacity="0.3"/>
-  <circle cx="370" cy="180" r="2.5" fill="#C39033" opacity="0.25"/>
-  <circle cx="40" cy="260" r="2" fill="#AFCDBB" opacity="0.2"/>
-  <!-- Decorative lines -->
-  <line x1="60" y1="140" x2="80" y2="140" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.15"/>
-  <line x1="65" y1="148" x2="75" y2="148" stroke="#6E7872" stroke-width="1" stroke-linecap="round" opacity="0.1"/>
+  <circle cx="60" cy="200" r="3" fill="#1D5C43" opacity="0.28"/>
+  <circle cx="140" cy="70" r="2.5" fill="#C39033" opacity="0.3"/>
+  <circle cx="356" cy="230" r="3" fill="#AFCDBB" opacity="0.4"/>
+  <circle cx="44" cy="262" r="2.5" fill="#6E7872" opacity="0.25"/>
 </svg>

@@ -1,48 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
-  <!-- === KEY: Large key with "word" text badge === -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Shelf -->
+  <rect x="64" y="334" width="280" height="14" rx="7" fill="#000" opacity="0.08"/>
+  <rect x="60" y="330" width="280" height="14" rx="7" stroke="#6E7872" stroke-width="3.5" fill="#6E7872" fill-opacity="0.08"/>
 
-  <!-- Shadow under key -->
-  <ellipse cx="203" cy="355" rx="110" ry="12" fill="#000" opacity="0.06"/>
+  <!-- Open shackle (lifted off the body) -->
+  <path d="M225 196 V138 A45 45 0 0 1 315 138 V162 H297 V138 A27 27 0 0 0 243 138 V196 Z" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <path d="M225 196 V138 A45 45 0 0 1 315 138 V162 H297 V138 A27 27 0 0 0 243 138 V196 Z" fill="#fff"/>
+  <path d="M225 196 V138 A45 45 0 0 1 315 138 V162 H297 V138 A27 27 0 0 0 243 138 V196 Z" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.45"/>
 
-  <!-- Key head (circle) shadow -->
-  <circle cx="143" cy="163" r="68" fill="#000" opacity="0.08" transform="translate(3,3)"/>
-  <!-- Key head -->
-  <circle cx="140" cy="160" r="68" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.12"/>
-  <!-- Key head inner circle -->
-  <circle cx="140" cy="160" r="38" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.08"/>
-  <!-- Keyhole shape -->
-  <circle cx="140" cy="150" r="12" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.12"/>
-  <rect x="134" y="150" width="12" height="25" rx="2" fill="#AFCDBB" fill-opacity="0.12" stroke="#6E7872" stroke-width="2"/>
+  <!-- Padlock body -->
+  <rect x="214" y="194" width="124" height="136" rx="18" fill="#000" opacity="0.08"/>
+  <rect x="210" y="190" width="124" height="136" rx="18" fill="#fff"/>
+  <rect x="210" y="190" width="124" height="136" rx="18" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.3"/>
+  <line x1="226" y1="212" x2="318" y2="212" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <circle cx="272" cy="250" r="13" fill="#6E7872" opacity="0.6"/>
+  <path d="M266 256 L262 290 L282 290 L278 256 Z" fill="#6E7872" opacity="0.6"/>
 
-  <!-- Key shaft shadow -->
-  <rect x="208" y="153" width="150" height="18" rx="4" fill="#000" opacity="0.07" transform="translate(3,3)"/>
-  <!-- Key shaft -->
-  <rect x="205" y="150" width="150" height="18" rx="4" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.08"/>
-  <!-- Shaft groove -->
-  <line x1="220" y1="159" x2="340" y2="159" stroke="#6E7872" stroke-width="1.5" opacity="0.15"/>
+  <!-- Key shadow -->
+  <g transform="translate(104 124) rotate(35)" fill="#000" opacity="0.08">
+    <rect x="30" y="-9" width="92" height="18" rx="5"/>
+    <rect x="90" y="5" width="13" height="24" rx="3"/>
+    <rect x="108" y="5" width="14" height="32" rx="3"/>
+    <circle cx="0" cy="0" r="40"/>
+  </g>
+  <!-- Key -->
+  <g transform="translate(100 120) rotate(35)">
+    <rect x="90" y="5" width="13" height="24" rx="3" fill="#fff"/>
+    <rect x="90" y="5" width="13" height="24" rx="3" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.4"/>
+    <rect x="108" y="5" width="14" height="32" rx="3" fill="#fff"/>
+    <rect x="108" y="5" width="14" height="32" rx="3" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.4"/>
+    <rect x="30" y="-9" width="92" height="18" rx="5" fill="#fff"/>
+    <rect x="30" y="-9" width="92" height="18" rx="5" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.4"/>
+    <path d="M-40 0 A40 40 0 1 0 40 0 A40 40 0 1 0 -40 0 Z M-15 0 A15 15 0 1 1 15 0 A15 15 0 1 1 -15 0 Z" fill="#fff" fill-rule="evenodd"/>
+    <path d="M-40 0 A40 40 0 1 0 40 0 A40 40 0 1 0 -40 0 Z M-15 0 A15 15 0 1 1 15 0 A15 15 0 1 1 -15 0 Z" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.3" fill-rule="evenodd"/>
+    <path d="M-26 -18 Q-16 -28 -2 -30" stroke="#6E7872" stroke-width="2" opacity="0.4"/>
+  </g>
 
-  <!-- Key teeth -->
-  <path d="M355 150 L355 135 L340 135 L340 150" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.10"/>
-  <path d="M340 168 L340 183 L325 183 L325 168" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.10"/>
-  <path d="M325 150 L325 140 L315 140 L315 150" stroke="#6E7872" stroke-width="2" fill="#1D5C43" fill-opacity="0.08"/>
+  <!-- Path from key to lock -->
+  <path d="M150 74 Q206 40 236 92" stroke="#6E7872" stroke-width="2.5" stroke-dasharray="4 10" opacity="0.5"/>
 
-  <!-- "word" text badge (bottom center) -->
-  <rect x="150" y="262" width="100" height="38" rx="8" fill="#000" opacity="0.07" transform="translate(2,2)"/>
-  <rect x="148" y="260" width="100" height="38" rx="8" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.12"/>
-  <text x="198" y="285" text-anchor="middle" font-family="monospace" font-size="18" font-weight="bold" fill="#6E7872" opacity="0.5">word</text>
-
-  <!-- Dotted line connecting key to badge -->
-  <line x1="198" y1="230" x2="198" y2="258" stroke="#6E7872" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.25"/>
-
-  <!-- Lock icon (top right, decorative) -->
-  <rect x="320" y="65" width="30" height="24" rx="4" stroke="#6E7872" stroke-width="1.5" fill="#1D5C43" fill-opacity="0.08"/>
-  <path d="M327 65 L327 55 Q327 45 335 45 Q343 45 343 55 L343 65" stroke="#6E7872" stroke-width="1.5" fill="none" opacity="0.3"/>
-  <circle cx="335" cy="77" r="2.5" fill="#6E7872" opacity="0.25"/>
+  <!-- Sparkle near the open shackle -->
+  <path d="M340 92 Q344 106 358 110 Q344 114 340 128 Q336 114 322 110 Q336 106 340 92 Z" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.5"/>
 
   <!-- Decorative dots -->
-  <circle cx="50" cy="80" r="3" fill="#1D5C43" opacity="0.22"/>
-  <circle cx="375" cy="200" r="2.5" fill="#C39033" opacity="0.2"/>
-  <circle cx="55" cy="320" r="2" fill="#AFCDBB" opacity="0.18"/>
-  <line x1="340" y1="340" x2="360" y2="340" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.12"/>
-  <line x1="25" y1="240" x2="42" y2="240" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.12"/>
+  <circle cx="60" cy="230" r="3" fill="#1D5C43" opacity="0.28"/>
+  <circle cx="84" cy="276" r="2.5" fill="#C39033" opacity="0.3"/>
+  <circle cx="356" cy="170" r="3" fill="#AFCDBB" opacity="0.45"/>
+  <circle cx="190" cy="54" r="2.5" fill="#6E7872" opacity="0.25"/>
 </svg>

@@ -1,49 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
-  <!-- Target shadow -->
-  <circle cx="183" cy="203" r="130" fill="#000" opacity="0.08"/>
-  <!-- Outer ring -->
-  <circle cx="180" cy="200" r="130" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.08"/>
-  <!-- Ring 2 -->
-  <circle cx="180" cy="200" r="100" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.1"/>
-  <!-- Ring 3 -->
-  <circle cx="180" cy="200" r="70" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.12"/>
-  <!-- Ring 4 -->
-  <circle cx="180" cy="200" r="40" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.14"/>
-  <!-- Bullseye center -->
-  <circle cx="180" cy="200" r="14" fill="#1D5C43" fill-opacity="0.2" stroke="#6E7872" stroke-width="3"/>
-  <!-- Arrow shadow -->
-  <line x1="183" y1="203" x2="183" y2="93" stroke="#000" stroke-width="4" opacity="0.08"/>
-  <!-- Arrow shaft -->
-  <line x1="180" y1="200" x2="180" y2="90" stroke="#6E7872" stroke-width="3.5" stroke-linecap="round"/>
-  <!-- Arrow head -->
-  <path d="M180 200 L172 188 L180 193 L188 188 Z" fill="#6E7872" opacity="0.9"/>
-  <!-- Arrow hit point -->
-  <circle cx="180" cy="200" r="5" fill="#AFCDBB" fill-opacity="0.5" stroke="#6E7872" stroke-width="2"/>
-  <!-- Arrow fletching -->
-  <path d="M176 92 L170 80 L180 88" stroke="#6E7872" stroke-width="2" fill="#1D5C43" fill-opacity="0.15"/>
-  <path d="M184 92 L190 80 L180 88" stroke="#6E7872" stroke-width="2" fill="#C39033" fill-opacity="0.15"/>
-  <!-- Arrow nock -->
-  <line x1="175" y1="88" x2="185" y2="88" stroke="#6E7872" stroke-width="2" stroke-linecap="round"/>
-  <!-- Motion lines (impact) -->
-  <line x1="158" y1="190" x2="148" y2="182" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
-  <line x1="155" y1="205" x2="142" y2="205" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.25"/>
-  <line x1="158" y1="218" x2="148" y2="225" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
-  <line x1="200" y1="218" x2="210" y2="225" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.25"/>
-  <line x1="202" y1="190" x2="212" y2="182" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.25"/>
-  <!-- Small secondary arrow (missed, in ring 3) -->
-  <circle cx="148" cy="168" r="3" fill="#C39033" fill-opacity="0.4" stroke="#6E7872" stroke-width="1.5"/>
-  <line x1="148" y1="168" x2="148" y2="142" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
-  <!-- Decorative dots -->
-  <circle cx="52" cy="80" r="3.5" fill="#1D5C43" opacity="0.25"/>
-  <circle cx="38" cy="95" r="2" fill="#C39033" opacity="0.2"/>
-  <circle cx="340" cy="280" r="3" fill="#AFCDBB" opacity="0.2"/>
-  <circle cx="355" cy="300" r="2" fill="#1D5C43" opacity="0.18"/>
-  <circle cx="60" cy="340" r="2.5" fill="#C39033" opacity="0.18"/>
-  <!-- Decorative lines -->
-  <line x1="330" y1="340" x2="350" y2="340" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.12"/>
-  <line x1="335" y1="348" x2="355" y2="348" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.1"/>
-  <line x1="40" y1="55" x2="55" y2="55" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.12"/>
-  <!-- Score badge -->
-  <rect x="320" y="230" width="50" height="24" rx="5" stroke="#6E7872" stroke-width="1.5" fill="#1D5C43" fill-opacity="0.1" opacity="0.45"/>
-  <line x1="328" y1="242" x2="362" y2="242" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Stand -->
+  <line x1="130" y1="270" x2="96" y2="346" stroke="#6E7872" stroke-width="5"/>
+  <line x1="250" y1="270" x2="284" y2="346" stroke="#6E7872" stroke-width="5"/>
+  <rect x="84" y="340" width="212" height="12" rx="6" stroke="#6E7872" stroke-width="3" fill="#6E7872" fill-opacity="0.08"/>
+
+  <!-- Target board -->
+  <circle cx="194" cy="194" r="118" fill="#000" opacity="0.08"/>
+  <circle cx="190" cy="190" r="118" fill="#fff"/>
+  <circle cx="190" cy="190" r="118" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.22"/>
+  <circle cx="190" cy="190" r="88" fill="#fff"/>
+  <circle cx="190" cy="190" r="88" stroke="#6E7872" stroke-width="3" fill="#AFCDBB" fill-opacity="0.2"/>
+  <circle cx="190" cy="190" r="58" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.22"/>
+  <circle cx="190" cy="190" r="28" fill="#fff"/>
+  <circle cx="190" cy="190" r="28" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.45"/>
+
+  <!-- Scope marks around the bullseye -->
+  <path d="M150 162 L150 150 L162 150" stroke="#6E7872" stroke-width="2.5" opacity="0.55"/>
+  <path d="M218 150 L230 150 L230 162" stroke="#6E7872" stroke-width="2.5" opacity="0.55"/>
+  <path d="M150 218 L150 230 L162 230" stroke="#6E7872" stroke-width="2.5" opacity="0.55"/>
+  <path d="M218 230 L230 230 L230 218" stroke="#6E7872" stroke-width="2.5" opacity="0.55"/>
+
+  <!-- Arrow hitting the centre -->
+  <line x1="194" y1="188" x2="322" y2="64" stroke="#000" stroke-width="6" opacity="0.08" transform="translate(4,4)"/>
+  <line x1="194" y1="186" x2="322" y2="62" stroke="#6E7872" stroke-width="6"/>
+  <path d="M298 86 L294 64 L316 42 L320 64 Z" fill="#fff"/>
+  <path d="M298 86 L294 64 L316 42 L320 64 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.45"/>
+  <path d="M298 86 L320 90 L342 68 L320 64 Z" fill="#fff"/>
+  <path d="M298 86 L320 90 L342 68 L320 64 Z" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.3"/>
+  <line x1="294" y1="90" x2="324" y2="60" stroke="#6E7872" stroke-width="3"/>
+  <circle cx="192" cy="188" r="5" fill="#6E7872"/>
+  <!-- Impact lines -->
+  <path d="M168 176 L158 170 M176 210 L168 220 M208 206 L218 214" stroke="#6E7872" stroke-width="2.5" opacity="0.5"/>
+
+  <!-- Sparkle and dots -->
+  <path d="M332 150 Q336 164 350 168 Q336 172 332 186 Q328 172 314 168 Q328 164 332 150 Z" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.5"/>
+  <circle cx="56" cy="90" r="3.5" fill="#1D5C43" opacity="0.25"/>
+  <circle cx="44" cy="190" r="2.5" fill="#C39033" opacity="0.3"/>
+  <circle cx="352" cy="250" r="3" fill="#C39033" opacity="0.3"/>
+  <circle cx="346" cy="310" r="2.5" fill="#1D5C43" opacity="0.22"/>
 </svg>

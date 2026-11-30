@@ -1,56 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
-  <!-- Bottom document (3rd in stack) shadow -->
-  <rect x="103" y="103" width="210" height="270" rx="8" fill="#000" opacity="0.08"/>
-  <!-- Bottom document -->
-  <rect x="95" y="95" width="210" height="270" rx="8" stroke="#6E7872" stroke-width="2" fill="#C39033" fill-opacity="0.06"/>
-  <!-- Middle document shadow -->
-  <rect x="83" y="78" width="210" height="270" rx="8" fill="#000" opacity="0.08"/>
-  <!-- Middle document -->
-  <rect x="78" y="73" width="210" height="270" rx="8" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.08"/>
-  <!-- Middle document text lines -->
-  <line x1="100" y1="108" x2="205" y2="108" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.15"/>
-  <line x1="100" y1="122" x2="185" y2="122" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.1"/>
-  <line x1="100" y1="136" x2="195" y2="136" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.1"/>
-  <!-- Top document shadow -->
-  <rect x="63" y="58" width="210" height="270" rx="8" fill="#000" opacity="0.08"/>
-  <!-- Top document -->
-  <rect x="60" y="55" width="210" height="270" rx="8" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.06"/>
-  <!-- Corner fold -->
-  <path d="M235 55 L270 55 L270 90" stroke="#6E7872" stroke-width="2.5" fill="none"/>
-  <path d="M235 55 L270 90 L235 90 Z" fill="#1D5C43" fill-opacity="0.12" stroke="#6E7872" stroke-width="2"/>
-  <!-- Document header / title area -->
-  <rect x="82" y="78" width="130" height="12" rx="3" fill="#6E7872" opacity="0.15"/>
-  <!-- Document text lines -->
-  <line x1="82" y1="108" x2="230" y2="108" stroke="#6E7872" stroke-width="2.5" stroke-linecap="round" opacity="0.25"/>
-  <line x1="82" y1="122" x2="220" y2="122" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.2"/>
-  <line x1="82" y1="136" x2="225" y2="136" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.2"/>
-  <line x1="82" y1="150" x2="200" y2="150" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.18"/>
-  <line x1="82" y1="164" x2="215" y2="164" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.18"/>
-  <line x1="82" y1="178" x2="195" y2="178" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.15"/>
-  <line x1="82" y1="192" x2="210" y2="192" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.15"/>
-  <line x1="82" y1="206" x2="180" y2="206" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.12"/>
-  <!-- Paragraph break -->
-  <line x1="82" y1="226" x2="225" y2="226" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.2"/>
-  <line x1="82" y1="240" x2="210" y2="240" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.18"/>
-  <line x1="82" y1="254" x2="190" y2="254" stroke="#6E7872" stroke-width="2" stroke-linecap="round" opacity="0.15"/>
-  <!-- Checkmark circle -->
-  <circle cx="220" cy="278" r="18" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.15"/>
-  <!-- Checkmark -->
-  <polyline points="210,278 217,286 232,270" stroke="#6E7872" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Back sheet -->
+  <g transform="rotate(-8 200 200)">
+    <rect x="104" y="74" width="180" height="244" rx="12" fill="#000" opacity="0.08"/>
+    <rect x="100" y="70" width="180" height="244" rx="12" fill="#fff"/>
+    <rect x="100" y="70" width="180" height="244" rx="12" stroke="#6E7872" stroke-width="3" fill="#AFCDBB" fill-opacity="0.3"/>
+  </g>
+  <!-- Middle sheet -->
+  <g transform="rotate(5 200 200)">
+    <rect x="124" y="80" width="180" height="244" rx="12" fill="#000" opacity="0.08"/>
+    <rect x="120" y="76" width="180" height="244" rx="12" fill="#fff"/>
+    <rect x="120" y="76" width="180" height="244" rx="12" stroke="#6E7872" stroke-width="3" fill="#C39033" fill-opacity="0.14"/>
+  </g>
+  <!-- Front brief -->
+  <rect x="114" y="74" width="184" height="256" rx="12" fill="#000" opacity="0.08"/>
+  <rect x="110" y="70" width="184" height="256" rx="12" fill="#fff"/>
+  <rect x="110" y="70" width="184" height="256" rx="12" stroke="#6E7872" stroke-width="3.5" fill="#1D5C43" fill-opacity="0.08"/>
+  <!-- Title -->
+  <line x1="132" y1="102" x2="220" y2="102" stroke="#6E7872" stroke-width="5" opacity="0.6"/>
+  <line x1="132" y1="122" x2="250" y2="122" stroke="#6E7872" stroke-width="2" opacity="0.35"/>
+  <!-- Field 1 (filled) -->
+  <line x1="132" y1="148" x2="172" y2="148" stroke="#6E7872" stroke-width="2" opacity="0.45"/>
+  <rect x="132" y="156" width="140" height="28" rx="7" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.22"/>
+  <line x1="144" y1="170" x2="216" y2="170" stroke="#6E7872" stroke-width="2.5" opacity="0.55"/>
+  <path d="M250 170 L256 176 L264 164" stroke="#1D5C43" stroke-width="3"/>
+  <!-- Field 2 (in progress) -->
+  <line x1="132" y1="202" x2="186" y2="202" stroke="#6E7872" stroke-width="2" opacity="0.45"/>
+  <rect x="132" y="210" width="140" height="28" rx="7" stroke="#6E7872" stroke-width="2.5" fill="#fff"/>
+  <line x1="144" y1="224" x2="182" y2="224" stroke="#6E7872" stroke-width="2.5" opacity="0.55"/>
+  <line x1="188" y1="216" x2="188" y2="232" stroke="#C39033" stroke-width="2.5"/>
+  <!-- Checklist -->
+  <rect x="132" y="256" width="14" height="14" rx="4" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.3"/>
+  <path d="M135 263 L139 267 L144 259" stroke="#6E7872" stroke-width="2"/>
+  <line x1="156" y1="263" x2="234" y2="263" stroke="#6E7872" stroke-width="2" opacity="0.4"/>
+  <rect x="132" y="282" width="14" height="14" rx="4" stroke="#6E7872" stroke-width="2.5"/>
+  <line x1="156" y1="289" x2="216" y2="289" stroke="#6E7872" stroke-width="2" opacity="0.4"/>
   <!-- Paperclip -->
-  <path d="M255 110 Q255 95 245 95 Q235 95 235 110 L235 145 Q235 158 245 158 Q255 158 255 145 L255 118" stroke="#6E7872" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.5"/>
-  <!-- Decorative dots -->
-  <circle cx="35" cy="60" r="3" fill="#1D5C43" opacity="0.22"/>
-  <circle cx="25" cy="80" r="2" fill="#C39033" opacity="0.18"/>
-  <circle cx="340" cy="340" r="3.5" fill="#AFCDBB" opacity="0.2"/>
-  <circle cx="355" cy="320" r="2" fill="#1D5C43" opacity="0.18"/>
-  <circle cx="45" cy="330" r="2.5" fill="#C39033" opacity="0.18"/>
-  <!-- Decorative lines -->
-  <line x1="320" y1="360" x2="340" y2="360" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.12"/>
-  <line x1="325" y1="368" x2="345" y2="368" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.1"/>
-  <line x1="25" y1="180" x2="40" y2="180" stroke="#6E7872" stroke-width="1.5" stroke-linecap="round" opacity="0.12"/>
-  <!-- Small file tab indicator -->
-  <rect x="35" cy="280" y="280" width="18" height="24" rx="3" stroke="#6E7872" stroke-width="1.5" fill="#1D5C43" fill-opacity="0.1" opacity="0.3"/>
-  <line x1="40" y1="288" x2="48" y2="288" stroke="#6E7872" stroke-width="1" stroke-linecap="round" opacity="0.2"/>
-  <line x1="40" y1="294" x2="46" y2="294" stroke="#6E7872" stroke-width="1" stroke-linecap="round" opacity="0.15"/>
+  <path d="M262 92 L262 46 Q262 34 274 34 Q286 34 286 46 L286 104 Q286 120 270 120 Q254 120 254 104 L254 58" stroke="#6E7872" stroke-width="3.5"/>
+  <!-- Approval stamp -->
+  <circle cx="300" cy="300" r="30" fill="#000" opacity="0.08" transform="translate(4,4)"/>
+  <circle cx="300" cy="300" r="30" fill="#fff"/>
+  <circle cx="300" cy="300" r="30" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.35"/>
+  <path d="M286 300 L296 310 L314 290" stroke="#6E7872" stroke-width="4"/>
+  <!-- Sparkle -->
+  <path d="M74 120 Q77 133 90 136 Q77 139 74 152 Q71 139 58 136 Q71 133 74 120 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.4"/>
+  <!-- Decorative -->
+  <circle cx="340" cy="110" r="3" fill="#1D5C43" opacity="0.25"/>
+  <circle cx="352" cy="190" r="2.5" fill="#C39033" opacity="0.25"/>
+  <circle cx="64" cy="250" r="3" fill="#AFCDBB" opacity="0.35"/>
+  <circle cx="80" cy="330" r="2" fill="#1D5C43" opacity="0.2"/>
 </svg>

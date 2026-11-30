@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Isometric ground tile -->
+  <path d="M40 252 L216 150 L364 232 L188 334 Z" fill="#000" opacity="0.08" transform="translate(4,6)"/>
+  <path d="M40 252 L40 266 L188 348 L364 246 L364 232 L188 334 Z" fill="#fff"/>
+  <path d="M40 252 L40 266 L188 348 L364 246 L364 232" stroke="#6E7872" stroke-width="3" fill="#6E7872" fill-opacity="0.12"/>
+  <line x1="188" y1="334" x2="188" y2="348" stroke="#6E7872" stroke-width="3"/>
+  <path d="M40 252 L216 150 L364 232 L188 334 Z" fill="#fff"/>
+  <path d="M40 252 L216 150 L364 232 L188 334 Z" stroke="#6E7872" stroke-width="3.5" fill="#AFCDBB" fill-opacity="0.3"/>
+
+  <!-- Winding road on the tile -->
+  <path d="M92 270 Q150 300 196 272 Q238 246 196 222 Q156 200 204 184 Q248 170 290 200" stroke="#6E7872" stroke-width="26" opacity="0.14"/>
+  <path d="M92 270 Q150 300 196 272 Q238 246 196 222 Q156 200 204 184 Q248 170 290 200" stroke="#6E7872" stroke-width="3" stroke-dasharray="4 11" opacity="0.65"/>
+
+  <!-- Start dot -->
+  <ellipse cx="92" cy="270" rx="12" ry="7" stroke="#6E7872" stroke-width="3" fill="#1D5C43" fill-opacity="0.35"/>
+
+  <!-- Milestone flag 1 -->
+  <ellipse cx="160" cy="300" rx="9" ry="4" fill="#6E7872" opacity="0.3"/>
+  <line x1="160" y1="300" x2="160" y2="240" stroke="#6E7872" stroke-width="3"/>
+  <path d="M160 240 L196 249 L160 260 Z" stroke="#6E7872" stroke-width="2.5" fill="#1D5C43" fill-opacity="0.45"/>
+
+  <!-- Milestone flag 2 -->
+  <ellipse cx="148" cy="214" rx="9" ry="4" fill="#6E7872" opacity="0.3"/>
+  <line x1="148" y1="214" x2="148" y2="156" stroke="#6E7872" stroke-width="3"/>
+  <path d="M148 156 L184 165 L148 176 Z" stroke="#6E7872" stroke-width="2.5" fill="#AFCDBB" fill-opacity="0.7"/>
+
+  <!-- Milestone flag 3 -->
+  <ellipse cx="222" cy="168" rx="9" ry="4" fill="#6E7872" opacity="0.3"/>
+  <line x1="222" y1="168" x2="222" y2="112" stroke="#6E7872" stroke-width="3"/>
+  <path d="M222 112 L256 121 L222 131 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.45"/>
+
+  <!-- Finish: target on a post -->
+  <ellipse cx="300" cy="206" rx="12" ry="5" fill="#6E7872" opacity="0.3"/>
+  <line x1="300" y1="206" x2="300" y2="134" stroke="#6E7872" stroke-width="3.5"/>
+  <circle cx="304" cy="102" r="34" fill="#000" opacity="0.08"/>
+  <circle cx="300" cy="98" r="34" fill="#fff"/>
+  <circle cx="300" cy="98" r="34" stroke="#6E7872" stroke-width="3.5" fill="#C39033" fill-opacity="0.3"/>
+  <circle cx="300" cy="98" r="20" stroke="#6E7872" stroke-width="2.5" fill="#fff"/>
+  <circle cx="300" cy="98" r="8" stroke="#6E7872" stroke-width="2" fill="#1D5C43" fill-opacity="0.7"/>
+
+  <!-- Sparkle + dots -->
+  <path d="M352 40 Q355 52 366 55 Q355 58 352 70 Q349 58 338 55 Q349 52 352 40 Z" stroke="#6E7872" stroke-width="2.5" fill="#C39033" fill-opacity="0.45"/>
+  <circle cx="70" cy="150" r="3" fill="#1D5C43" opacity="0.25"/>
+  <circle cx="110" cy="96" r="2.5" fill="#C39033" opacity="0.3"/>
+  <circle cx="360" cy="300" r="3" fill="#AFCDBB" opacity="0.5"/>
+  <circle cx="62" cy="330" r="2.5" fill="#1D5C43" opacity="0.25"/>
+</svg>
