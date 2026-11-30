@@ -204,8 +204,8 @@
       "image_mode": "",
       "service": "content",
       "industry": "crypto",
-      "country": "",
-      "language": "",
+      "country": "spain",
+      "language": "russian",
       "results": [
         {
           "value": "5",
@@ -238,6 +238,17 @@
         ],
         "industries": [
           "crypto"
+        ],
+        "countries": [
+          "spain"
+        ],
+        "languages": [
+          "russian",
+          "spanish",
+          "french",
+          "turkish",
+          "chinese",
+          "korean"
         ]
       }
     },
@@ -254,8 +265,8 @@
       "image_mode": "",
       "service": "ppc",
       "industry": "",
-      "country": "",
-      "language": "",
+      "country": "usa",
+      "language": "english",
       "results": [
         {
           "value": "8.2x",
@@ -284,6 +295,12 @@
         ],
         "services": [
           "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
         ]
       }
     },
@@ -350,8 +367,8 @@
       "image_mode": "",
       "service": "seo",
       "industry": "saas",
-      "country": "",
-      "language": "",
+      "country": "usa",
+      "language": "english",
       "results": [],
       "primary_result": null,
       "timeline": null,
@@ -370,6 +387,17 @@
         ],
         "industries": [
           "saas"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "australia",
+          "ireland",
+          "france",
+          "germany"
+        ],
+        "languages": [
+          "english"
         ]
       }
     },
@@ -554,12 +582,24 @@
       "eu": "European Union",
       "estonia": "Estonia",
       "latvia": "Latvia",
-      "usa": "USA"
+      "spain": "Spain",
+      "usa": "USA",
+      "uk": "United Kingdom",
+      "australia": "Australia",
+      "ireland": "Ireland",
+      "france": "France",
+      "germany": "Germany"
     },
     "languages": {
       "estonian": "Estonian",
       "latvian": "Latvian",
-      "english": "English"
+      "english": "English",
+      "russian": "Russian",
+      "spanish": "Spanish",
+      "french": "French",
+      "turkish": "Turkish",
+      "chinese": "Chinese",
+      "korean": "Korean"
     }
   }
 }

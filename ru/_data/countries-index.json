@@ -17,7 +17,7 @@
       "scope_count": 17,
       "service_count": 19,
       "expert_count": 10,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -61,6 +61,9 @@
           "md-solayman-rumon",
           "mohamed-isse",
           "muhammad-hijazi-siddiqui"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -1511,7 +1514,7 @@
       "scope_count": 35,
       "service_count": 10,
       "expert_count": 12,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -1574,6 +1577,9 @@
           "lucresse-eunice-ganhouegnon",
           "moataz-yacoubian",
           "muhammad-hijazi-siddiqui"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -1650,7 +1656,7 @@
       "scope_count": 48,
       "service_count": 17,
       "expert_count": 12,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -1727,6 +1733,9 @@
           "muhammad-hijazi-siddiqui",
           "shani-mor",
           "valentina-soldatkina"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -2232,7 +2241,7 @@
       "scope_count": 14,
       "service_count": 19,
       "expert_count": 6,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -2269,6 +2278,9 @@
           "vitali-bakun",
           "dmitriy-razakhatsky",
           "vyacheslav-maletskiy"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -4222,7 +4234,7 @@
       "scope_count": 31,
       "service_count": 8,
       "expert_count": 9,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -4278,6 +4290,9 @@
           "brankica-petrasinovic",
           "gael-balouek",
           "robmar-macallums"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "solutions": [
           "global-seo",
@@ -4976,7 +4991,7 @@
       "scope_count": 48,
       "service_count": 19,
       "expert_count": 17,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -5058,6 +5073,9 @@
           "syed-rafey",
           "tri-huy-do",
           "valentina-soldatkina"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -5249,7 +5267,7 @@
       "scope_count": 48,
       "service_count": 19,
       "expert_count": 24,
-      "case_count": 1,
+      "case_count": 3,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -5340,6 +5358,8 @@
           "vyacheslav-maletskiy"
         ],
         "cases": [
+          "kooraroo-ppc-campaign",
+          "product-launch-consulting",
           "supreme-hot-bot-international-ppc"
         ],
         "solutions": [
@@ -5507,6 +5527,14 @@
       "merdangeldi-bayramov": "Мердангельды Байрамов",
       "syed-rafey": "Сайед Рафи"
     },
+    "cases": {
+      "product-launch-consulting": "Вывод нового продукта на рынок: кейс",
+      "alvadi": "ALVADI",
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "crypto-content-marketing": "Крипто-маркетинг: кейс",
+      "kooraroo-ppc-campaign": "Ведение контекстной рекламы: кейс",
+      "supreme-hot-bot-international-ppc": "Продвижение на Запад: кейс"
+    },
     "solutions": {
       "ai-visibility": "Видимость в нейросетях",
       "b2b-digital-marketing": "B2B-маркетинг",
@@ -5607,11 +5635,6 @@
       "why-seo-matters-in-2026": "Почему SEO важно в 2026",
       "analysis-of-search-demand": "Анализ поисковых запросов",
       "semrush-competitor-analysis": "Анализ конкурентов в Semrush"
-    },
-    "cases": {
-      "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group",
-      "supreme-hot-bot-international-ppc": "Продвижение на Запад: кейс"
     }
   }
 }
