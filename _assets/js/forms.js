@@ -659,6 +659,22 @@
             if (inputs.length === 0 || !submitBtn) return;
             if (widget.querySelector('form')) return;
 
+            // Inline error next to the submit button instead of a browser alert
+            function showError(message, field) {
+                var box = widget.querySelector('.widget-form-error');
+                if (!box) {
+                    box = document.createElement('p');
+                    box.className = 'cart-field-error widget-form-error';
+                    box.setAttribute('role', 'alert');
+                    submitBtn.parentNode.insertBefore(box, submitBtn);
+                }
+                box.textContent = message || '';
+                if (field) {
+                    field.setAttribute('aria-invalid', 'true');
+                    field.focus();
+                }
+            }
+
             submitBtn.addEventListener('click', function(e) {
                 var formData = {};
                 var hasEmail = false;
@@ -669,9 +685,10 @@
 
                 e.preventDefault();
 
+                showError('');
+                widget.querySelectorAll('[aria-invalid="true"]').forEach(function(el) { el.removeAttribute('aria-invalid'); });
                 if (uncheckedLegal) {
-                    alert(uncheckedLegal.dataset.error || cmsT('form_legal_required', 'Please confirm the required legal notice.'));
-                    uncheckedLegal.focus();
+                    showError(uncheckedLegal.dataset.error || cmsT('form_legal_required', 'Please confirm the required legal notice.'), uncheckedLegal);
                     return;
                 }
 
@@ -693,8 +710,8 @@
                     }
                 });
 
-                if (!hasEmail || !formData.email || !formData.email.includes('@')) {
-                    alert(cmsT('form_email_invalid', 'Please enter a valid email address.'));
+                if (!hasEmail || !formData.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
+                    showError(cmsT('form_email_invalid', 'Please enter a valid email address.'), widget.querySelector('input[type="email"]'));
                     return;
                 }
 

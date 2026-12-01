@@ -270,6 +270,15 @@ svg.illustration [stroke="#fff" i] { stroke: var(--ill-paper); }
     opacity: 1;
 }
 
+/* Even line breaks: no one-word last lines in headings, fewer orphans in copy */
+h1, h2, h3 {
+    text-wrap: balance;
+}
+
+p, li, dd, blockquote {
+    text-wrap: pretty;
+}
+
 /* Global back-to-top button */
 .back-to-top {
     position: fixed;
@@ -437,6 +446,12 @@ svg.illustration [stroke="#fff" i] { stroke: var(--ill-paper); }
     opacity: 1;
     white-space: nowrap;
     text-align: center;
+}
+
+/* Long translated labels ("НАПРАВЛЕНИЯ", "DIENSTLEISTUNGEN") must fit the rail */
+.icon-bar-label.icon-bar-label-long {
+    letter-spacing: 0;
+    font-size: 0.6875rem; /* 11px: the legibility floor for nav labels */
 }
 
 .icon-bar-bottom {

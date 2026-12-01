@@ -1514,7 +1514,8 @@ main h2:first-child { margin-top: 0; }
 .footer-badge-note {
     font-size: var(--font-size-caption);
     line-height: 1.3;
-    color: var(--footer-text-muted);
+    /* small text on the forest footer needs the stronger ink for AA */
+    color: var(--text-inverse-soft);
 }
 
 .footer-badge-rating {

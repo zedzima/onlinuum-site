@@ -151,11 +151,11 @@
 
     <!-- Styles -->
     
-    <link rel="preload" href="/_assets/css/styles.css?v=dee7d43d" as="style">
-    <link rel="stylesheet" href="/_assets/css/styles.css?v=dee7d43d">
+    <link rel="preload" href="/_assets/css/styles.css?v=cb50a7ec" as="style">
+    <link rel="stylesheet" href="/_assets/css/styles.css?v=cb50a7ec">
     <script>
     window.OnlinuumAssetHashes = {
-        cart: '15867eb7',
+        cart: 'b4f353b0',
         media: 'a300318a'
     };
     </script>
@@ -959,7 +959,7 @@
                        title="Digital Marketing Industries"
                        aria-label="Digital Marketing Industries">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="28" height="28" class="icon icon-target"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-                        <span class="icon-bar-label type-label-caps">Industries</span>
+                        <span class="icon-bar-label type-label-caps icon-bar-label-long">Industries</span>
                     </a>
                     
                     
@@ -1832,9 +1832,15 @@
     </div>
     
 
+    
+    <p class="catalog-remembered hidden" data-remembered role="status">
+        <span>Showing results for the choice you made earlier on this site.</span>
+        <button type="button" class="catalog-remembered-reset" data-show-all>Show all</button>
+    </p>
+
     <div class="catalog-toolbar">
         <div class="catalog-count">
-            <span class="catalog-count-num">35</span> languages
+            <span class="catalog-count-num">35</span><span class="catalog-count-total hidden" data-count-total> / 35</span> languages
         </div>
         
         
@@ -4075,6 +4081,9 @@
     var grid = section.querySelector('.catalog-grid');
     var paginationEl = section.querySelector('.catalog-pagination');
     var countEl = section.querySelector('.catalog-count-num');
+    var countTotalEl = section.querySelector('[data-count-total]');
+    var rememberedEl = section.querySelector('[data-remembered]');
+    var showAllBtn = section.querySelector('[data-show-all]');
     var sortEl = section.querySelector('.catalog-sort-select');
     var sortDirBtn = section.querySelector('.catalog-sort-dir');
     var dataEl = section.querySelector('script[data-catalog-items]');
@@ -4406,6 +4415,14 @@
             renderPagination(pagination.totalPages);
         }
         countEl.textContent = renderedItems.length;
+        if (countTotalEl) {
+            countTotalEl.textContent = ' / ' + allItems.length;
+            countTotalEl.classList.toggle('hidden', renderedItems.length >= allItems.length);
+        }
+    }
+
+    function hideRemembered() {
+        if (rememberedEl) rememberedEl.classList.add('hidden');
     }
 
     function getCheckedValues(filterName) {
@@ -4485,8 +4502,13 @@
 
     /* ===== Init ===== */
     function init() {
+        var domainFromUrl = getDomainContextApi().getFromUrl();
         selectedDomain = resolveInitialDomainSelection();
         restorePersistedFilters();
+        // Narrowed by an earlier visit (not by this URL): tell the visitor
+        if (rememberedEl && ((selectedDomain && !domainFromUrl) || secondaryFiltersChecked())) {
+            rememberedEl.classList.remove('hidden');
+        }
         restoreSortFromUrl();
         syncSortDirButton();
         syncDomainUi();
@@ -4514,6 +4536,7 @@
 
         domainChipEls.forEach(function(chip) {
             chip.addEventListener('click', function() {
+                hideRemembered();
                 setSelectedDomain(chip.dataset.domainValue);
             });
         });
@@ -4527,6 +4550,7 @@
 
         if (domainClearBtn) {
             domainClearBtn.addEventListener('click', function() {
+                hideRemembered();
                 setSelectedDomain('');
             });
         }
@@ -4556,6 +4580,7 @@
 
         section.querySelectorAll('.filter-dropdown input[type="checkbox"]').forEach(function(cb) {
             cb.addEventListener('change', function() {
+                hideRemembered();
                 updateDropdownText(cb.closest('.filter-dropdown'));
                 var anyChecked = !!section.querySelector('.filter-dropdown input[type="checkbox"]:checked');
                 if (anyChecked) {
@@ -4594,6 +4619,22 @@
             updateDropdownText(dropdown);
         });
         updateFilterBtn();
+
+        if (showAllBtn) {
+            showAllBtn.addEventListener('click', function() {
+                hideRemembered();
+                section.querySelectorAll('.filter-dropdown input[type="checkbox"]').forEach(function(cb){ cb.checked = false; });
+                section.querySelectorAll('.filter-dropdown').forEach(function(dd){ updateDropdownText(dd); });
+                getFilterContextApi().clearMany(activeFilters);
+                updateFilterBtn();
+                if (guidedDomainCatalog && selectedDomain) {
+                    setSelectedDomain('');
+                } else {
+                    renderGrid(applyFilters());
+                    if (guidedDomainCatalog) syncDomainUi();
+                }
+            });
+        }
 
         paginationEl?.addEventListener('click', function(event) {
             var btn = event.target.closest('[data-page], [data-page-action]');
@@ -6475,7 +6516,10 @@
                 <!-- Text Block: Simple markdown/HTML content -->
 
 <section class="text-block  text-narrow">
+    
+    
     <span class="tag tag-accent">DEFINITION</span>
+    
 
     
     <h2>What multilingual digital marketing is</h2>
@@ -7083,9 +7127,11 @@
     
     <div class="testimonials-header">
         <div class="testimonials-header-text">
+            
             <span class="tag tag-accent">PROOF</span>
             <h2>Multilingual results from native-language experts</h2>
             <p class="block-subtitle">Every language engagement is delivered by people who think, write, and search in that language natively.</p>
+            
         </div>
         
         <div class="testimonials-nav">
@@ -7457,7 +7503,10 @@
     <div class="cta-inner">
         
 
+        
+        
         <span class="tag tag-accent">NEXT STEP</span>
+        
 
         <h2>Plan your next language market with a native-language expert</h2>
 
@@ -7792,7 +7841,7 @@
                             id="cartCta"
                             
                         >
-                            Open Cart
+                            Request Quote
                         </a>
                         <p class="widget-note">Open the full cart to review details, edit quantities, and send your request.</p>
                     </div>
@@ -7923,7 +7972,7 @@
         <span id="svg-chevron-down"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" class="icon icon-chevron-down"><polyline points="6 9 12 15 18 9"/></svg></span>
     </div>
 
-    <script src="/_assets/js/forms.js?v=7b4f4240" defer></script>
+    <script src="/_assets/js/forms.js?v=93b9db37" defer></script>
     <script src="/_assets/js/ui.js?v=3ddd7543" defer></script>
     <script src="/_assets/js/site.js?v=4b398082" defer></script>
 </body>

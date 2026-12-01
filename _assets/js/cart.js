@@ -50,7 +50,7 @@
     }
 
     function formatMoney(value) {
-        return '$' + Math.round(value || 0);
+        return '$' + Math.round(value || 0).toLocaleString('en-US');
     }
 
     function escapeHtml(value) {
@@ -683,7 +683,7 @@
                 }
             }
             if (totalLabelEl) {
-                totalLabelEl.textContent = isMonthlyOnly ? cmsT('cart_monthly_total', 'Monthly Total') : cmsT('cart_due_today', 'Due Today');
+                totalLabelEl.textContent = isMonthlyOnly ? cmsT('cart_monthly_total', 'Monthly Total') : cmsT('cart_estimated_total', 'Estimated Total');
             }
             if (pageSummary.monthlyRecurring > 0 && !isMonthlyOnly) {
                 summaryLines.push('<div class="cart-summary-line"><span>' + cmsT('cart_monthly_recurring', 'Monthly recurring') + '</span><strong>' + formatMoney(pageSummary.monthlyRecurring) + cmsT('cart_per_mo', '/mo') + '</strong></div>');
@@ -724,9 +724,8 @@
             itemEl.classList.toggle('expanded', isSelected || itemEl.classList.contains('expanded'));
 
             tierButtons.forEach(function(btn) {
-                btn.disabled = !isSelected;
-                btn.setAttribute('aria-disabled', isSelected ? 'false' : 'true');
                 btn.classList.remove('active');
+                btn.setAttribute('aria-pressed', 'false');
 
                 if (!isSelected || !cartItem) return;
                 if (btn.dataset.tierName === cartItem.tierName && (btn.dataset.tierLabel || '') === (cartItem.tierLabel || '')) {
@@ -735,11 +734,14 @@
             });
 
             if (isSelected) {
-                (matchedTier || tierButtons[0])?.classList.add('active');
-            } else if (tierButtons[0]) {
-                tierButtons[0].classList.add('active');
+                matchedTier = matchedTier || tierButtons[0];
+                if (matchedTier) {
+                    matchedTier.classList.add('active');
+                    matchedTier.setAttribute('aria-pressed', 'true');
+                }
             }
         });
+        document.dispatchEvent(new CustomEvent('taskPickerSynced'));
     }
 
     function syncCartViews() {
@@ -1059,7 +1061,11 @@
             if (!isDisabled) return;
             e.preventDefault();
             if (!document.getElementById('cartPage')) {
-                alert(cmsT('cart_select_services_alert', 'Please select services to build your order.'));
+                var note = cartCta.parentElement && cartCta.parentElement.querySelector('.widget-note');
+                if (note) {
+                    note.textContent = cmsT('cart_select_services_alert', 'Please select services to build your order.');
+                    note.setAttribute('role', 'status');
+                }
             }
         });
     }
@@ -1201,6 +1207,18 @@
             };
         }
 
+        function cartField(id, type, label, placeholder, required, autocomplete) {
+            return '<div class="cart-field">' +
+                '<label class="cart-field-label" for="' + id + '">' + label + (required ? ' <span aria-hidden="true">*</span>' : '') + '</label>' +
+                '<input type="' + type + '" class="cart-field-input" id="' + id + '"' +
+                    (placeholder ? ' placeholder="' + placeholder + '"' : '') +
+                    (autocomplete ? ' autocomplete="' + autocomplete + '"' : '') +
+                    (required ? ' required aria-required="true"' : '') +
+                    ' aria-describedby="' + id + 'Error" />' +
+                '<p class="cart-field-error" id="' + id + 'Error" aria-live="polite"></p>' +
+            '</div>';
+        }
+
         function buildCartRequestForm() {
             return '<div class="cart-comment-section">' +
                 '<label class="cart-field-label" for="cartComment">' + cmsT('cart_order_notes', 'Order Notes') + '</label>' +
@@ -1208,48 +1226,81 @@
             '</div>' +
             '<div class="cart-request-section">' +
                 '<div class="cart-request-fields">' +
-                    '<input type="text" class="cart-field-input" id="cartName" placeholder="' + cmsT('form_placeholder_name', 'Your name') + '" />' +
-                    '<input type="email" class="cart-field-input" id="cartEmail" placeholder="' + cmsT('cart_your_email', 'Your email *') + '" />' +
+                    cartField('cartName', 'text', cmsT('form_label_name', 'Name'), '', false, 'name') +
+                    cartField('cartEmail', 'email', cmsT('form_label_email', 'Work email'), '', true, 'email') +
                 '</div>' +
                 '<div class="cart-request-fields">' +
-                    '<input type="tel" class="cart-field-input" id="cartPhone" placeholder="' + cmsT('form_placeholder_phone', 'Phone number') + '" />' +
-                    '<label class="sr-only" for="cartSource">' + cmsT('form_source_label', 'How did you hear about us?') + '</label>' +
-                    '<select class="cart-field-input" id="cartSource">' +
-                        '<option value="" disabled selected>' + cmsT('form_source_label', 'How did you hear about us?') + '</option>' +
-                        '<option value="search">' + cmsT('form_source_search', 'Search engine') + '</option>' +
-                        '<option value="social">' + cmsT('form_source_social', 'Social media') + '</option>' +
-                        '<option value="referral">' + cmsT('form_source_referral', 'Referral') + '</option>' +
-                        '<option value="ad">' + cmsT('form_source_ad', 'Advertisement') + '</option>' +
-                        '<option value="ai">' + cmsT('form_source_ai', 'Artificial Intelligence') + '</option>' +
-                        '<option value="friends">' + cmsT('form_source_friends', 'Friends / Colleagues') + '</option>' +
-                        '<option value="newsletter">' + cmsT('form_source_newsletter', 'Email Newsletter') + '</option>' +
-                        '<option value="other">' + cmsT('form_source_other', 'Other') + '</option>' +
-                    '</select>' +
+                    cartField('cartWebsite', 'url', cmsT('form_label_website', 'Website'), 'https://', false, 'url') +
+                    cartField('cartPhone', 'tel', cmsT('form_label_phone', 'Phone'), '', false, 'tel') +
+                '</div>' +
+                '<div class="cart-request-fields cart-request-fields-single">' +
+                    '<div class="cart-field">' +
+                        '<label class="cart-field-label" for="cartSource">' + cmsT('form_source_label', 'How did you hear about us?') + '</label>' +
+                        '<select class="cart-field-input" id="cartSource">' +
+                            '<option value="" disabled selected>' + cmsT('form_source_choose', 'Choose one') + '</option>' +
+                            '<option value="search">' + cmsT('form_source_search', 'Search engine') + '</option>' +
+                            '<option value="social">' + cmsT('form_source_social', 'Social media') + '</option>' +
+                            '<option value="referral">' + cmsT('form_source_referral', 'Referral') + '</option>' +
+                            '<option value="ad">' + cmsT('form_source_ad', 'Advertisement') + '</option>' +
+                            '<option value="ai">' + cmsT('form_source_ai', 'Artificial Intelligence') + '</option>' +
+                            '<option value="friends">' + cmsT('form_source_friends', 'Friends / Colleagues') + '</option>' +
+                            '<option value="newsletter">' + cmsT('form_source_newsletter', 'Email Newsletter') + '</option>' +
+                            '<option value="other">' + cmsT('form_source_other', 'Other') + '</option>' +
+                        '</select>' +
+                    '</div>' +
                 '</div>' +
                 '<label class="widget-checkbox legal-checkbox cart-legal-checkbox">' +
-                    '<input type="checkbox" id="cartLegalAck" data-error="' + cmsT('cart_legal_error', 'Please confirm the Terms and Privacy Policy before sending your request.') + '" />' +
+                    '<input type="checkbox" id="cartLegalAck" aria-describedby="cartLegalAckError" data-error="' + cmsT('cart_legal_error', 'Please confirm the Terms and Privacy Policy before sending your request.') + '" />' +
                     '<span class="legal-consent-copy">' + cmsT('cart_legal_agree', 'I have read and agree to the') + ' <a href="terms/" class="legal-consent-link">' + cmsT('cart_terms_of_service', 'Terms of Service') + '</a> ' + cmsT('cart_and', 'and') + ' <a href="privacy/" class="legal-consent-link">' + cmsT('cart_privacy_policy', 'Privacy Policy') + '</a>.</span>' +
                 '</label>' +
+                '<p class="cart-field-error" id="cartLegalAckError" aria-live="polite"></p>' +
                 '<div class="cart-actions">' +
-                    '<button class="btn btn-primary" id="cartSendRequest">' + cmsT('cart_request_quote', 'Request Quote') + '</button>' +
-                    '<button class="btn btn-secondary" id="cartPageClear">' + cmsT('cart_clear_cart', 'Clear Cart') + '</button>' +
+                    '<button type="button" class="btn btn-primary" id="cartSendRequest">' + cmsT('cart_request_quote', 'Request Quote') + '</button>' +
                 '</div>' +
+                '<button type="button" class="cart-clear-link" id="cartPageClear">' + cmsT('cart_clear_cart', 'Clear Cart') + '</button>' +
             '</div>';
         }
 
+        function setFieldError(id, message) {
+            var input = document.getElementById(id);
+            var err = document.getElementById(id + 'Error');
+            if (err) err.textContent = message || '';
+            if (input) {
+                if (message) input.setAttribute('aria-invalid', 'true');
+                else input.removeAttribute('aria-invalid');
+            }
+        }
+
+        // Two-step clear: the first click arms it, the second empties the cart
+        function bindClearCart(btn) {
+            var timer = null;
+            var idle = btn.textContent;
+            btn.addEventListener('click', function() {
+                if (btn.dataset.armed === 'true') {
+                    clearTimeout(timer);
+                    cart.clear();
+                    return;
+                }
+                btn.dataset.armed = 'true';
+                btn.textContent = cmsT('cart_clear_confirm', 'Click again to empty the cart');
+                timer = setTimeout(function() {
+                    btn.dataset.armed = 'false';
+                    btn.textContent = idle;
+                }, 4000);
+            });
+        }
+
         function renderCartSuccess() {
+            // The request is sent, so the cart has done its job; clear first because
+            // clearing re-renders the cart page
+            cart.clear();
             cartPage.innerHTML = '<div class="cart-page-success">' +
                 '<h3>' + cmsT('cart_request_sent', 'Request Sent!') + '</h3>' +
                 '<p>' + cmsT('cart_success_message', 'We\'ll review your order and get back to you within 24 hours.') + '</p>' +
                 '<div class="cart-actions">' +
                     '<a href="services/" class="btn btn-primary">' + cmsT('cart_continue_shopping', 'Continue Shopping') + '</a>' +
-                    '<button class="btn btn-secondary" id="cartSuccessClear">' + cmsT('cart_clear_cart', 'Clear Cart') + '</button>' +
                 '</div>' +
             '</div>';
-
-            document.getElementById('cartSuccessClear')?.addEventListener('click', function() {
-                cart.clear();
-            });
         }
 
         function submitCartOrder(keys, grandTotal) {
@@ -1258,16 +1309,19 @@
             var phone = document.getElementById('cartPhone')?.value.trim() || '';
             var comment = document.getElementById('cartComment')?.value.trim();
             var source = document.getElementById('cartSource')?.value || '';
+            var website = document.getElementById('cartWebsite')?.value.trim() || '';
             var legalAck = document.getElementById('cartLegalAck');
             var btn = document.getElementById('cartSendRequest');
 
-            if (!email || !email.includes('@')) {
-                alert(cmsT('form_email_invalid', 'Please enter a valid email address.'));
+            var emailOk = !!email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+            setFieldError('cartEmail', emailOk ? '' : cmsT('form_email_invalid', 'Please enter a valid email address.'));
+            setFieldError('cartLegalAck', (legalAck && legalAck.checked) ? '' :
+                ((legalAck && legalAck.dataset.error) || cmsT('form_legal_required', 'Please confirm the required legal notice.')));
+            if (!emailOk) {
+                document.getElementById('cartEmail')?.focus();
                 return;
             }
-
             if (!legalAck || !legalAck.checked) {
-                alert((legalAck && legalAck.dataset.error) || cmsT('form_legal_required', 'Please confirm the required legal notice.'));
                 legalAck?.focus();
                 return;
             }
@@ -1279,14 +1333,14 @@
                 name: name,
                 email: email,
                 phone: phone,
-                message: cart.buildOrderEmail(comment),
+                website: website,
+                message: (website ? 'Website: ' + website + '\n\n' : '') + cart.buildOrderEmail(comment),
                 source: source,
                 legal_ack: 'yes'
             }, btn, function() {
                 app.pushDL?.('generate_lead', {
                     cart_items: keys.length,
-                    cart_total: grandTotal,
-                    email: email
+                    cart_total: grandTotal
                 });
                 renderCartSuccess();
             });
@@ -1334,9 +1388,8 @@
                 });
             });
 
-            document.getElementById('cartPageClear')?.addEventListener('click', function() {
-                cart.clear();
-            });
+            var clearBtn = document.getElementById('cartPageClear');
+            if (clearBtn) bindClearCart(clearBtn);
 
             document.getElementById('cartSendRequest')?.addEventListener('click', function() {
                 submitCartOrder(keys, grandTotal);
@@ -1369,7 +1422,7 @@
             if (table.summary.yearlySavings > 0) {
                 summaryLines.push('<div class="cart-summary-line"><span>' + cmsT('cart_you_save', 'You save') + '</span><strong>' + formatMoney(table.summary.yearlySavings) + cmsT('cart_per_year', '/year') + '</strong></div>');
             }
-            primaryTotalLabel = isMonthlyOnly ? cmsT('cart_monthly_total', 'Monthly Total') : cmsT('cart_due_today', 'Due Today');
+            primaryTotalLabel = isMonthlyOnly ? cmsT('cart_monthly_total', 'Monthly Total') : cmsT('cart_estimated_total', 'Estimated Total');
             primaryTotalValue = isMonthlyOnly
                 ? formatMoney(table.summary.monthlyRecurring) + cmsT('cart_per_mo', '/mo')
                 : formatMoney(table.summary.dueToday);
@@ -1379,6 +1432,7 @@
                     '<div class="cart-total-panel">' +
                         '<div class="cart-total-amount">' + (table.hasCustom ? cmsT('price_from', 'From') + ' ' : '') + primaryTotalValue + '</div>' +
                         '<div class="cart-total-label">' + primaryTotalLabel + '</div>' +
+                        '<p class="cart-total-note">' + cmsT('cart_estimate_note', 'The final price is confirmed in your quote. Nothing is charged now.') + '</p>' +
                     '</div>' +
                 '</div>' +
             '</div>';
