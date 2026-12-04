@@ -12,7 +12,7 @@
       "service_count": 5,
       "expert_count": 2,
       "case_count": 1,
-      "solution_count": 3,
+      "solution_count": 5,
       "facets": {
         "domains": [
           "search-marketing",
@@ -49,9 +49,11 @@
           "alvadi"
         ],
         "solutions": [
+          "b2b-digital-marketing",
           "seo-ecommerce",
           "multilingual-seo",
-          "digital-marketing-consulting"
+          "digital-marketing-consulting",
+          "outsource-digital-marketing"
         ],
         "services": [
           "content",
@@ -100,6 +102,7 @@
           "dutch",
           "greek",
           "italian",
+          "swedish",
           "thai"
         ],
         "blog-posts": [
@@ -123,10 +126,10 @@
       "featured": false,
       "icon": "ecommerce",
       "scope_count": 23,
-      "service_count": 10,
+      "service_count": 11,
       "expert_count": 3,
       "case_count": 1,
-      "solution_count": 3,
+      "solution_count": 5,
       "facets": {
         "domains": [
           "search-marketing",
@@ -174,7 +177,9 @@
         ],
         "solutions": [
           "digital-marketing-consulting",
+          "b2b-digital-marketing",
           "seo-ecommerce",
+          "outsource-digital-marketing",
           "multilingual-seo"
         ],
         "services": [
@@ -186,6 +191,7 @@
           "seo",
           "ppc",
           "cro",
+          "email",
           "marketplace-management",
           "social-media"
         ],
@@ -213,6 +219,7 @@
           "israel",
           "italy",
           "japan",
+          "luxembourg",
           "malaysia",
           "malta",
           "netherlands",
@@ -236,6 +243,7 @@
           "greek",
           "indonesian",
           "italian",
+          "swedish",
           "thai"
         ],
         "blog-posts": [
@@ -265,7 +273,7 @@
       "service_count": 7,
       "expert_count": 2,
       "case_count": 0,
-      "solution_count": 3,
+      "solution_count": 5,
       "facets": {
         "domains": [
           "search-marketing",
@@ -305,6 +313,8 @@
         ],
         "solutions": [
           "digital-marketing-consulting",
+          "b2b-digital-marketing",
+          "outsource-digital-marketing",
           "multilingual-seo",
           "seo-ecommerce"
         ],
@@ -341,6 +351,7 @@
           "israel",
           "italy",
           "japan",
+          "luxembourg",
           "malaysia",
           "malta",
           "netherlands",
@@ -362,7 +373,8 @@
           "dutch",
           "greek",
           "indonesian",
-          "italian"
+          "italian",
+          "swedish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -391,7 +403,7 @@
       "service_count": 3,
       "expert_count": 2,
       "case_count": 0,
-      "solution_count": 3,
+      "solution_count": 5,
       "facets": {
         "domains": [
           "search-marketing",
@@ -420,6 +432,8 @@
           "dima-gerko"
         ],
         "solutions": [
+          "b2b-digital-marketing",
+          "outsource-digital-marketing",
           "seo-ecommerce",
           "multilingual-seo",
           "digital-marketing-consulting"
@@ -453,6 +467,7 @@
           "israel",
           "italy",
           "japan",
+          "luxembourg",
           "malaysia",
           "malta",
           "netherlands",
@@ -474,7 +489,8 @@
           "dutch",
           "greek",
           "indonesian",
-          "italian"
+          "italian",
+          "swedish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -497,10 +513,10 @@
       "featured": false,
       "icon": "monitor",
       "scope_count": 22,
-      "service_count": 9,
+      "service_count": 10,
       "expert_count": 3,
       "case_count": 1,
-      "solution_count": 3,
+      "solution_count": 5,
       "facets": {
         "domains": [
           "search-marketing",
@@ -547,6 +563,8 @@
         ],
         "solutions": [
           "digital-marketing-consulting",
+          "b2b-digital-marketing",
+          "outsource-digital-marketing",
           "multilingual-seo",
           "seo-ecommerce"
         ],
@@ -559,6 +577,7 @@
           "seo",
           "ppc",
           "cro",
+          "email",
           "social-media"
         ],
         "countries": [
@@ -585,6 +604,7 @@
           "israel",
           "italy",
           "japan",
+          "luxembourg",
           "malaysia",
           "malta",
           "netherlands",
@@ -608,6 +628,7 @@
           "greek",
           "indonesian",
           "italian",
+          "swedish",
           "thai"
         ],
         "blog-posts": [
@@ -674,9 +695,11 @@
       "bamboo-ppc-landing-pages": "Bamboo Group"
     },
     "solutions": {
+      "b2b-digital-marketing": "B2B 디지털 마케팅",
       "seo-ecommerce": "쇼핑몰 SEO",
       "multilingual-seo": "다국어 SEO",
-      "digital-marketing-consulting": "디지털 마케팅 컨설팅"
+      "digital-marketing-consulting": "디지털 마케팅 컨설팅",
+      "outsource-digital-marketing": "디지털 마케팅 외주"
     },
     "services": {
       "content": "콘텐츠 마케팅",
@@ -688,6 +711,7 @@
       "app-user-acquisition": "앱 사용자 획득",
       "app-conversion-retention": "앱 전환·리텐션",
       "cro": "CRO",
+      "email": "이메일 마케팅",
       "marketplace-management": "마켓플레이스 운영"
     },
     "countries": {
@@ -723,6 +747,7 @@
       "thailand": "태국",
       "finland": "핀란드",
       "indonesia": "인도네시아",
+      "luxembourg": "룩셈부르크",
       "malaysia": "말레이시아",
       "malta": "몰타",
       "singapore": "싱가포르"
@@ -735,6 +760,7 @@
       "dutch": "네덜란드어",
       "greek": "그리스어",
       "italian": "이탈리아어",
+      "swedish": "스웨덴어",
       "thai": "태국어",
       "croatian": "크로아티아어",
       "indonesian": "인도네시아어"

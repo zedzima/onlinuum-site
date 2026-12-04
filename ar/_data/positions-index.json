@@ -58,7 +58,8 @@
           "paid-social-for-apps"
         ],
         "solutions": [
-          "digital-marketing-consulting"
+          "digital-marketing-consulting",
+          "outsource-digital-marketing"
         ],
         "services": [
           "aso",
@@ -166,7 +167,9 @@
           "brand-marketing"
         ],
         "solutions": [
-          "digital-marketing-consulting"
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "outsource-digital-marketing"
         ],
         "services": [
           "seo",
@@ -287,7 +290,9 @@
         ],
         "solutions": [
           "digital-marketing-consulting",
-          "multilingual-seo"
+          "multilingual-seo",
+          "b2b-digital-marketing",
+          "outsource-digital-marketing"
         ],
         "services": [
           "seo",
@@ -317,6 +322,7 @@
           "italian",
           "dutch",
           "polish",
+          "swedish",
           "japanese",
           "arabic",
           "english"
@@ -425,7 +431,9 @@
           "telegram-ads"
         ],
         "solutions": [
-          "digital-marketing-consulting"
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "outsource-digital-marketing"
         ],
         "services": [
           "ppc"
@@ -543,7 +551,9 @@
         ],
         "solutions": [
           "multilingual-seo",
+          "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "outsource-digital-marketing",
           "seo-ecommerce"
         ],
         "services": [
@@ -580,6 +590,7 @@
           "israel",
           "italy",
           "japan",
+          "luxembourg",
           "malaysia",
           "malta",
           "netherlands",
@@ -606,6 +617,7 @@
           "hebrew",
           "italian",
           "korean",
+          "swedish",
           "thai"
         ],
         "blog-posts": [
@@ -706,7 +718,9 @@
           "social-media-audit-strategy"
         ],
         "solutions": [
-          "digital-marketing-consulting"
+          "digital-marketing-consulting",
+          "outsource-digital-marketing",
+          "b2b-digital-marketing"
         ],
         "services": [
           "social-media",
@@ -807,6 +821,8 @@
     },
     "solutions": {
       "digital-marketing-consulting": "استشارات التسويق الرقمي",
+      "outsource-digital-marketing": "التسويق الرقمي بمصادر خارجية",
+      "b2b-digital-marketing": "التسويق الرقمي لقطاع B2B",
       "multilingual-seo": "multilingual SEO",
       "seo-ecommerce": "السيو للمتاجر الإلكترونية"
     },
@@ -856,6 +872,7 @@
       "greece": "اليونان",
       "ireland": "أيرلندا",
       "israel": "إسرائيل",
+      "luxembourg": "لوكسمبورغ",
       "malta": "مالطا",
       "new-zealand": "نيوزيلندا",
       "romania": "رومانيا",
@@ -871,6 +888,7 @@
       "italian": "الإيطالية",
       "dutch": "الهولندية",
       "arabic": "العربية",
+      "swedish": "السويدية",
       "japanese": "اليابانية",
       "indonesian": "الإندونيسية",
       "croatian": "الكرواتية",

@@ -1,6 +1,137 @@
 {
   "solutions": [
     {
+      "slug": "b2b-digital-marketing",
+      "url": "/solutions/b2b-digital-marketing",
+      "title": "Generowanie leadów i demand generation na wielu rynkach",
+      "description": "Generowanie leadów i demand generation B2B w wielu językach: natywne teksty outbound i inbound na każdy rynek, jeden lejek, jeden raport przychodu.",
+      "menu": "Marketing internetowy B2B",
+      "featured": true,
+      "scope": "seo-research",
+      "industry": "saas",
+      "starting_price": 2500.0,
+      "expert_count": 3,
+      "case_count": 1,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "performance-marketing",
+          "web-marketing",
+          "community-marketing",
+          "product-marketing",
+          "brand-marketing",
+          "marketing-operations",
+          "app-marketing"
+        ],
+        "scopes": [
+          "seo-research",
+          "technical-seo",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "app-store-cro",
+          "app-retention",
+          "content-strategy",
+          "content-writing",
+          "google-ads-search",
+          "local-services-ads",
+          "ppc-audit",
+          "seo-audit",
+          "social-media-audit-strategy",
+          "telegram-ads",
+          "telegram-channel-placements",
+          "video-content-production",
+          "youtube-ads",
+          "youtube-channel-management",
+          "youtube-creator-pilot"
+        ],
+        "experts": [
+          "dima-gerko",
+          "vitali-bakun",
+          "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "bamboo-ppc-landing-pages"
+        ],
+        "services": [
+          "content",
+          "aso",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing",
+          "ecommerce"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "indonesia",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "luxembourg",
+          "malaysia",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan",
+          "thailand"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "arabic",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "swedish",
+          "thai"
+        ],
+        "positions": [
+          "seo-expert",
+          "business-development-manager",
+          "marketing-consultant",
+          "ppc-specialist",
+          "social-media-manager"
+        ]
+      }
+    },
+    {
       "slug": "digital-marketing-consulting",
       "url": "/solutions/digital-marketing-consulting",
       "title": "Doradztwo marketingowe: konsultacje z ekspertem",
@@ -89,6 +220,7 @@
           "israel",
           "italy",
           "japan",
+          "luxembourg",
           "malaysia",
           "malta",
           "netherlands",
@@ -112,6 +244,7 @@
           "greek",
           "indonesian",
           "italian",
+          "swedish",
           "thai"
         ],
         "blog-posts": [
@@ -191,6 +324,7 @@
           "israel",
           "italy",
           "japan",
+          "luxembourg",
           "malaysia",
           "malta",
           "netherlands",
@@ -214,6 +348,7 @@
           "greek",
           "indonesian",
           "italian",
+          "swedish",
           "thai"
         ],
         "blog-posts": [
@@ -223,6 +358,131 @@
         "positions": [
           "seo-expert",
           "marketing-consultant"
+        ]
+      }
+    },
+    {
+      "slug": "outsource-digital-marketing",
+      "url": "/solutions/outsource-digital-marketing",
+      "title": "Outsourcing marketingu do wskazanych specjalistów",
+      "description": "Outsourcing marketingu do wskazanych z nazwiska seniorów: pakiety o stałej cenie, w językach Państwa sprzedaży, jako rozszerzenie zespołu wewnętrznego.",
+      "menu": "Outsourcing marketingu",
+      "featured": false,
+      "scope": "seo-research",
+      "industry": "saas",
+      "starting_price": 2000.0,
+      "expert_count": 2,
+      "case_count": 0,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "performance-marketing",
+          "marketing-operations",
+          "web-marketing",
+          "community-marketing",
+          "product-marketing",
+          "brand-marketing",
+          "app-marketing"
+        ],
+        "scopes": [
+          "seo-research",
+          "technical-seo",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "app-store-cro",
+          "app-retention",
+          "content-strategy",
+          "content-writing",
+          "google-ads-search",
+          "google-shopping",
+          "local-services-ads",
+          "ppc-audit",
+          "seo-audit",
+          "telegram-ads",
+          "telegram-channel-placements",
+          "youtube-ads"
+        ],
+        "experts": [
+          "dima-gerko",
+          "vitali-bakun"
+        ],
+        "services": [
+          "content",
+          "aso",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "saas",
+          "ecommerce",
+          "manufacturing",
+          "fintech",
+          "automotive"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "indonesia",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "luxembourg",
+          "malaysia",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan",
+          "thailand"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "arabic",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "swedish",
+          "thai"
+        ],
+        "positions": [
+          "seo-expert",
+          "aso-specialist",
+          "business-development-manager",
+          "marketing-consultant",
+          "ppc-specialist",
+          "social-media-manager"
         ]
       }
     },
@@ -294,6 +554,7 @@
           "israel",
           "italy",
           "japan",
+          "luxembourg",
           "malaysia",
           "malta",
           "netherlands",
@@ -317,6 +578,7 @@
           "greek",
           "indonesian",
           "italian",
+          "swedish",
           "thai"
         ],
         "blog-posts": [
@@ -333,12 +595,12 @@
     "domains": {
       "search-marketing": "Marketing w wyszukiwarkach",
       "growth-marketing": "Growth marketing",
-      "marketing-operations": "Operacje marketingowe",
-      "web-marketing": "Marketing WWW",
       "performance-marketing": "Marketing efektywnościowy",
-      "product-marketing": "Marketing produktu",
+      "web-marketing": "Marketing WWW",
       "community-marketing": "Marketing społecznościowy",
+      "product-marketing": "Marketing produktu",
       "brand-marketing": "Marketing marki",
+      "marketing-operations": "Operacje marketingowe",
       "app-marketing": "Marketing aplikacji"
     },
     "scopes": {
@@ -352,21 +614,27 @@
       "app-store-cro": "CRO karty aplikacji",
       "app-retention": "Retencja aplikacji",
       "content-strategy": "Strategia treści",
+      "content-writing": "Copywriting SEO",
       "google-ads-search": "Reklama w Google",
-      "google-shopping": "Google Shopping",
       "local-services-ads": "Prowadzenie Local Services Ads",
       "ppc-audit": "Audyt Google Ads",
       "seo-audit": "Kompleksowy audyt SEO",
       "social-media-audit-strategy": "Audyt i strategia social media",
       "telegram-ads": "Reklama na Telegramie",
       "telegram-channel-placements": "Publikacje natywne w kanałach Telegram",
+      "video-content-production": "Produkcja treści wideo",
       "youtube-ads": "YouTube Ads",
-      "youtube-creator-pilot": "Pilotaż z twórcami YouTube"
+      "youtube-channel-management": "Prowadzenie kanału na YouTube",
+      "youtube-creator-pilot": "Pilotaż z twórcami YouTube",
+      "google-shopping": "Google Shopping"
     },
     "experts": {
       "dima-gerko": "Dima Gerko",
       "vitali-bakun": "Vitali Bakun",
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
+    },
+    "cases": {
+      "bamboo-ppc-landing-pages": "Bamboo Group"
     },
     "services": {
       "content": "Content marketing",
@@ -380,10 +648,10 @@
     },
     "industries": {
       "saas": "SaaS",
-      "ecommerce": "Sklepy internetowe",
       "fintech": "Fintech i usługi finansowe",
       "automotive": "Motoryzacja",
-      "manufacturing": "Przemysł i produkcja"
+      "manufacturing": "Przemysł i produkcja",
+      "ecommerce": "Sklepy internetowe"
     },
     "countries": {
       "germany": "Niemcy",
@@ -409,6 +677,7 @@
       "israel": "Izrael",
       "italy": "Włochy",
       "japan": "Japonia",
+      "luxembourg": "Luksemburg",
       "malaysia": "Malezja",
       "malta": "Malta",
       "netherlands": "Holandia",
@@ -432,20 +701,21 @@
       "greek": "Grecki",
       "indonesian": "Indonezyjski",
       "italian": "Włoski",
+      "swedish": "Szwedzki",
       "thai": "Tajski"
+    },
+    "positions": {
+      "seo-expert": "Specjalista SEO",
+      "business-development-manager": "Business development manager",
+      "marketing-consultant": "Doradca marketingowy",
+      "ppc-specialist": "Specjalista Google Ads",
+      "social-media-manager": "Social media manager",
+      "aso-specialist": "Specjalista ASO"
     },
     "blog-posts": {
       "how-ai-chooses-sources": "Jak AI wybiera źródła",
       "seo-packages-comparison": "Porównanie pakietów SEO",
       "why-seo-matters-in-2026": "Czy SEO opłaca się w 2026"
-    },
-    "positions": {
-      "seo-expert": "Specjalista SEO",
-      "aso-specialist": "Specjalista ASO",
-      "business-development-manager": "Business development manager",
-      "marketing-consultant": "Doradca marketingowy",
-      "ppc-specialist": "Specjalista Google Ads",
-      "social-media-manager": "Social media manager"
     }
   }
 }

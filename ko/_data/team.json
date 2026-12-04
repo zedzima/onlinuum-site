@@ -37,6 +37,7 @@
           "technical-seo"
         ],
         "solutions": [
+          "b2b-digital-marketing",
           "seo-ecommerce"
         ],
         "services": [
@@ -129,8 +130,10 @@
         ],
         "solutions": [
           "seo-ecommerce",
+          "b2b-digital-marketing",
           "digital-marketing-consulting",
-          "multilingual-seo"
+          "multilingual-seo",
+          "outsource-digital-marketing"
         ],
         "services": [
           "content",
@@ -239,6 +242,8 @@
           "bamboo-ppc-landing-pages"
         ],
         "solutions": [
+          "b2b-digital-marketing",
+          "outsource-digital-marketing",
           "digital-marketing-consulting",
           "seo-ecommerce"
         ],
@@ -285,7 +290,8 @@
           "dutch",
           "greek",
           "italian",
-          "spanish"
+          "spanish",
+          "swedish"
         ]
       }
     }
@@ -322,9 +328,11 @@
       "youtube-ads": "유튜브 광고"
     },
     "solutions": {
+      "b2b-digital-marketing": "B2B 디지털 마케팅",
       "seo-ecommerce": "쇼핑몰 SEO",
       "digital-marketing-consulting": "디지털 마케팅 컨설팅",
-      "multilingual-seo": "다국어 SEO"
+      "multilingual-seo": "다국어 SEO",
+      "outsource-digital-marketing": "디지털 마케팅 외주"
     },
     "services": {
       "content": "콘텐츠 마케팅",
@@ -377,7 +385,8 @@
       "dutch": "네덜란드어",
       "greek": "그리스어",
       "italian": "이탈리아어",
-      "spanish": "스페인어"
+      "spanish": "스페인어",
+      "swedish": "스웨덴어"
     },
     "positions": {
       "seo-expert": "SEO 채용"
