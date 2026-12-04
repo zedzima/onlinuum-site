@@ -38,7 +38,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -68,6 +69,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -80,6 +82,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -126,7 +129,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -157,6 +161,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -169,6 +174,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -214,7 +220,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -245,6 +252,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -257,6 +265,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -273,7 +282,7 @@
       "description": "Çok dilli ekipler için içerik pazarlama ajansı: anadili konuşan yazarlar, tek editoryal standart, altı sabit fiyatlı paket. Starter aylık 600 $'dan.",
       "menu": "İçerik Pazarlama",
       "featured": false,
-      "scope_count": 3,
+      "scope_count": 4,
       "expert_count": 2,
       "starting_price": 600.0,
       "from_price": 600.0,
@@ -298,7 +307,8 @@
         "scopes": [
           "seo-research",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -308,6 +318,7 @@
           "b2b-digital-marketing",
           "outsource-digital-marketing",
           "digital-marketing-consulting",
+          "global-seo",
           "seo-ecommerce"
         ],
         "industries": [
@@ -315,7 +326,8 @@
           "fintech",
           "saas",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -348,6 +360,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -366,6 +379,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai",
           "turkish"
@@ -387,7 +401,7 @@
       "description": "CRO analizi ve conversion rate optimization: UX audit, satış hunisi analizi ve A/B testi; her test gelir artışıyla ölçülür. 500 $'dan başlar.",
       "menu": "CRO",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 500.0,
       "from_price": 500.0,
@@ -406,6 +420,9 @@
           "performance-marketing",
           "product-marketing",
           "web-marketing"
+        ],
+        "scopes": [
+          "copywriting"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -440,6 +457,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -456,6 +474,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai",
           "turkish"
@@ -469,7 +488,7 @@
       "description": "E-ticaret ve SaaS için e-posta pazarlama: yaşam döngüsü akışları ve teslim edilebilirlik düzeltmeleri. Starter planı aylık 400 $'dan, analizle başlar.",
       "menu": "E-posta Pazarlama",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -487,9 +506,13 @@
           "community-marketing",
           "marketing-operations"
         ],
+        "scopes": [
+          "copywriting"
+        ],
         "industries": [
           "ecommerce",
-          "saas"
+          "saas",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -517,6 +540,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -533,6 +557,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai",
           "turkish"
@@ -596,6 +621,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -612,6 +638,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai",
           "turkish"
@@ -643,7 +670,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -671,6 +699,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -687,6 +716,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "turkish"
         ]
@@ -699,7 +729,7 @@
       "description": "Arama, Shopping ve yeniden pazarlama için dijital reklam yönetimi. Pazara göre fiyatlanan kampanyalar. Starter planı aylık 400 $'dan başlar.",
       "menu": "Performans Pazarlama",
       "featured": true,
-      "scope_count": 5,
+      "scope_count": 6,
       "expert_count": 2,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -720,7 +750,8 @@
           "google-ads-search",
           "google-shopping",
           "youtube-ads",
-          "local-services-ads"
+          "local-services-ads",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -740,7 +771,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -771,6 +803,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -788,6 +821,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai",
           "turkish"
@@ -806,7 +840,7 @@
       "description": "Paketlenmiş SEO hizmeti: teknik, içerik ve çok dilli büyüme. 1.190 $'dan analiz, döngü başına 1.990 $'dan sabit fiyatlı teslim programları.",
       "menu": "SEO Hizmeti",
       "featured": true,
-      "scope_count": 6,
+      "scope_count": 7,
       "expert_count": 2,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -828,7 +862,8 @@
           "seo-research",
           "local-seo",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -837,6 +872,7 @@
         "solutions": [
           "seo-ecommerce",
           "multilingual-seo",
+          "global-seo",
           "b2b-digital-marketing",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
@@ -846,7 +882,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -879,6 +916,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -897,6 +935,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai",
           "turkish"
@@ -947,7 +986,8 @@
         "industries": [
           "ecommerce",
           "saas",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -974,6 +1014,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -989,6 +1030,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -1021,6 +1063,7 @@
       "seo-research": "SEO Araştırması",
       "content-strategy": "İçerik Stratejisi",
       "content-writing": "İçerik Yazarlığı",
+      "copywriting": "Copywriting Hizmeti",
       "ppc-audit": "Reklam Analizi",
       "google-ads-search": "Google Ads Arama Ağı",
       "google-shopping": "Google Shopping",
@@ -1043,6 +1086,7 @@
       "digital-marketing-consulting": "Dijital Pazarlama Danışmanlığı",
       "outsource-digital-marketing": "Dijital Pazarlamada Dış Kaynak",
       "b2b-digital-marketing": "B2B Dijital Pazarlama",
+      "global-seo": "Global SEO Ajansı",
       "seo-ecommerce": "E-ticaret için SEO",
       "multilingual-seo": "Uluslararası SEO"
     },
@@ -1050,6 +1094,7 @@
       "saas": "SaaS",
       "fintech": "Fintech ve Bankacılık",
       "ecommerce": "E-ticaret",
+      "crypto": "Kripto ve Web3",
       "automotive": "Otomotiv",
       "manufacturing": "Sanayi"
     },
@@ -1081,6 +1126,7 @@
       "netherlands": "Hollanda",
       "new-zealand": "Yeni Zelanda",
       "singapore": "Singapur",
+      "slovakia": "Slovakya",
       "south-korea": "Güney Kore",
       "sweden": "İsveç",
       "switzerland": "İsviçre",
@@ -1099,6 +1145,7 @@
       "dutch": "Felemenkçe",
       "greek": "Yunanca",
       "italian": "İtalyanca",
+      "slovak": "Slovakça",
       "swedish": "İsveççe",
       "arabic": "Arapça",
       "croatian": "Hırvatça",

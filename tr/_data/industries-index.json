@@ -8,11 +8,11 @@
       "menu": "Otomotiv",
       "featured": false,
       "icon": "automotive",
-      "scope_count": 15,
+      "scope_count": 16,
       "service_count": 5,
       "expert_count": 2,
       "case_count": 1,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -29,6 +29,7 @@
           "technical-seo",
           "local-seo",
           "content-strategy",
+          "copywriting",
           "google-ads-search",
           "google-shopping",
           "local-services-ads",
@@ -52,6 +53,7 @@
           "b2b-digital-marketing",
           "seo-ecommerce",
           "multilingual-seo",
+          "global-seo",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
         ],
@@ -87,6 +89,7 @@
           "netherlands",
           "new-zealand",
           "romania",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -103,6 +106,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish",
           "thai",
           "turkish"
@@ -120,6 +124,88 @@
       }
     },
     {
+      "slug": "crypto",
+      "url": "/industries/crypto",
+      "title": "Kripto Para ve Web3 Pazarlama Ajansı",
+      "description": "Borsalar, cüzdanlar ve Web3 ürünleri için kripto para pazarlama ajansı: sertifikası halledilmiş ücretli medya, kripto PR ve topluluk büyümesi.",
+      "menu": "Kripto ve Web3",
+      "featured": false,
+      "icon": "crypto",
+      "scope_count": 14,
+      "service_count": 9,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 5,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "performance-marketing",
+          "brand-marketing",
+          "product-marketing",
+          "community-marketing",
+          "web-marketing",
+          "marketing-operations",
+          "app-marketing"
+        ],
+        "scopes": [
+          "seo-research",
+          "seo-audit",
+          "technical-seo",
+          "google-ads-search",
+          "telegram-ads",
+          "telegram-channel-placements",
+          "youtube-channel-management",
+          "content-strategy",
+          "content-writing",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "app-store-cro",
+          "app-retention"
+        ],
+        "solutions": [
+          "digital-marketing-consulting",
+          "b2b-digital-marketing",
+          "outsource-digital-marketing",
+          "multilingual-seo",
+          "global-seo"
+        ],
+        "services": [
+          "seo",
+          "content",
+          "orm",
+          "social-media",
+          "ppc",
+          "email",
+          "aso",
+          "app-user-acquisition",
+          "app-conversion-retention"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "germany",
+          "switzerland",
+          "portugal",
+          "poland",
+          "turkey",
+          "eu",
+          "luxembourg"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "turkish"
+        ],
+        "positions": [
+          "seo-expert",
+          "social-media-manager"
+        ]
+      }
+    },
+    {
       "slug": "ecommerce",
       "url": "/industries/ecommerce",
       "title": "E-ticaret Dijital Pazarlama Denetimi Alın",
@@ -127,11 +213,11 @@
       "menu": "E-ticaret",
       "featured": false,
       "icon": "ecommerce",
-      "scope_count": 23,
+      "scope_count": 24,
       "service_count": 11,
       "expert_count": 3,
       "case_count": 1,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -157,6 +243,7 @@
           "app-retention",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "google-shopping",
           "ppc-audit",
@@ -182,7 +269,8 @@
           "b2b-digital-marketing",
           "seo-ecommerce",
           "outsource-digital-marketing",
-          "multilingual-seo"
+          "multilingual-seo",
+          "global-seo"
         ],
         "services": [
           "content",
@@ -228,6 +316,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -246,6 +335,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai",
           "turkish"
@@ -273,11 +363,11 @@
       "menu": "Fintech ve Bankacılık",
       "featured": false,
       "icon": "fintech",
-      "scope_count": 19,
+      "scope_count": 20,
       "service_count": 7,
       "expert_count": 2,
       "case_count": 0,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -303,6 +393,7 @@
           "app-retention",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "ppc-audit",
           "seo-audit",
@@ -320,6 +411,7 @@
           "b2b-digital-marketing",
           "outsource-digital-marketing",
           "multilingual-seo",
+          "global-seo",
           "seo-ecommerce"
         ],
         "services": [
@@ -362,6 +454,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -379,6 +472,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "turkish"
         ],
@@ -405,11 +499,11 @@
       "menu": "Sanayi",
       "featured": false,
       "icon": "manufacturing",
-      "scope_count": 10,
+      "scope_count": 11,
       "service_count": 3,
       "expert_count": 2,
       "case_count": 0,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -427,6 +521,7 @@
           "local-seo",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "google-shopping",
           "local-services-ads",
@@ -442,6 +537,7 @@
           "outsource-digital-marketing",
           "seo-ecommerce",
           "multilingual-seo",
+          "global-seo",
           "digital-marketing-consulting"
         ],
         "services": [
@@ -480,6 +576,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -497,6 +594,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "turkish"
         ],
@@ -520,11 +618,11 @@
       "menu": "SaaS",
       "featured": false,
       "icon": "monitor",
-      "scope_count": 22,
+      "scope_count": 23,
       "service_count": 10,
       "expert_count": 3,
       "case_count": 1,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -550,6 +648,7 @@
           "app-retention",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "ppc-audit",
           "seo-audit",
@@ -574,6 +673,7 @@
           "b2b-digital-marketing",
           "outsource-digital-marketing",
           "multilingual-seo",
+          "global-seo",
           "seo-ecommerce"
         ],
         "services": [
@@ -619,6 +719,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -637,6 +738,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai",
           "turkish"
@@ -674,6 +776,7 @@
       "technical-seo": "Teknik SEO",
       "local-seo": "Yerel SEO",
       "content-strategy": "İçerik Stratejisi",
+      "copywriting": "Copywriting Hizmeti",
       "google-ads-search": "Google Ads Arama Ağı",
       "google-shopping": "Google Shopping",
       "local-services-ads": "Local Services Ads (LSA)",
@@ -685,14 +788,14 @@
       "youtube-ads": "YouTube Ads",
       "youtube-channel-management": "YouTube Kanal Yönetimi",
       "youtube-creator-pilot": "YouTube Influencer Pilot Projesi",
+      "content-writing": "İçerik Yazarlığı",
       "aso-optimization": "ASO Çalışması",
       "aso-localization": "ASO Yerelleştirme",
       "apple-search-ads": "Apple Search Ads",
-      "google-app-campaigns": "Google App Campaigns (UAC)",
-      "paid-social-for-apps": "Uygulamalar için Ücretli Sosyal Medya",
       "app-store-cro": "App Store CRO",
       "app-retention": "Kullanıcı Elde Tutma",
-      "content-writing": "İçerik Yazarlığı",
+      "google-app-campaigns": "Google App Campaigns (UAC)",
+      "paid-social-for-apps": "Uygulamalar için Ücretli Sosyal Medya",
       "social-media-audit-strategy": "Sosyal Medya Analizi ve Strateji"
     },
     "experts": {
@@ -708,6 +811,7 @@
       "b2b-digital-marketing": "B2B Dijital Pazarlama",
       "seo-ecommerce": "E-ticaret için SEO",
       "multilingual-seo": "Uluslararası SEO",
+      "global-seo": "Global SEO Ajansı",
       "digital-marketing-consulting": "Dijital Pazarlama Danışmanlığı",
       "outsource-digital-marketing": "Dijital Pazarlamada Dış Kaynak"
     },
@@ -717,11 +821,11 @@
       "orm": "İtibar Yönetimi",
       "seo": "SEO Hizmeti",
       "ppc": "Performans Pazarlama",
+      "email": "E-posta Pazarlama",
       "aso": "ASO Hizmeti",
       "app-user-acquisition": "Uygulamalar İçin User Acquisition",
       "app-conversion-retention": "Uygulama Dönüşüm ve Elde Tutma",
       "cro": "CRO",
-      "email": "E-posta Pazarlama",
       "marketplace-management": "Pazaryeri Yönetimi"
     },
     "countries": {
@@ -749,6 +853,7 @@
       "netherlands": "Hollanda",
       "new-zealand": "Yeni Zelanda",
       "romania": "Romanya",
+      "slovakia": "Slovakya",
       "slovenia": "Slovenya",
       "south-korea": "Güney Kore",
       "sweden": "İsveç",
@@ -756,9 +861,9 @@
       "taiwan": "Tayvan",
       "thailand": "Tayland",
       "turkey": "Türkiye",
+      "luxembourg": "Lüksemburg",
       "finland": "Finlandiya",
       "indonesia": "Endonezya",
-      "luxembourg": "Lüksemburg",
       "malaysia": "Malezya",
       "malta": "Malta",
       "singapore": "Singapur"
@@ -771,6 +876,7 @@
       "dutch": "Felemenkçe",
       "greek": "Yunanca",
       "italian": "İtalyanca",
+      "slovak": "Slovakça",
       "swedish": "İsveççe",
       "thai": "Tayca",
       "turkish": "Türkçe",
@@ -786,9 +892,9 @@
       "seo-expert": "SEO Uzmanı",
       "marketing-consultant": "Pazarlama Danışmanı",
       "ppc-specialist": "Google Ads Uzmanı",
+      "social-media-manager": "Sosyal Medya Uzmanı",
       "aso-specialist": "ASO Uzmanı",
-      "business-development-manager": "İş Geliştirme Yöneticisi",
-      "social-media-manager": "Sosyal Medya Uzmanı"
+      "business-development-manager": "İş Geliştirme Yöneticisi"
     }
   }
 }

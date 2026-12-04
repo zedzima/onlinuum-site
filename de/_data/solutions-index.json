@@ -36,6 +36,7 @@
           "app-retention",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "local-services-ads",
           "ppc-audit",
@@ -69,7 +70,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -102,6 +104,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -120,6 +123,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -195,7 +199,8 @@
           "ecommerce",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -228,6 +233,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -246,6 +252,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -259,6 +266,113 @@
           "marketing-consultant",
           "ppc-specialist",
           "social-media-manager"
+        ]
+      }
+    },
+    {
+      "slug": "global-seo",
+      "url": "/solutions/global-seo",
+      "title": "Global-SEO-Strategie: ein System für alle Märkte",
+      "description": "Global SEO für Unternehmen, die in viele Länder und Sprachen expandieren: eine Methodik, Muttersprachler je Markt. Beratung buchen.",
+      "menu": "Globales SEO",
+      "featured": true,
+      "scope": "technical-seo",
+      "industry": "ecommerce",
+      "starting_price": null,
+      "expert_count": 2,
+      "case_count": 0,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "web-marketing",
+          "growth-marketing",
+          "community-marketing",
+          "product-marketing",
+          "brand-marketing"
+        ],
+        "scopes": [
+          "technical-seo",
+          "seo-research",
+          "content-strategy",
+          "seo-audit"
+        ],
+        "experts": [
+          "dima-gerko",
+          "alaaddin-saracyakupoglu"
+        ],
+        "services": [
+          "content",
+          "seo"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing",
+          "crypto"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "spain",
+          "portugal",
+          "poland",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "indonesia",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "luxembourg",
+          "malaysia",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovakia",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan",
+          "thailand"
+        ],
+        "languages": [
+          "english",
+          "german",
+          "spanish",
+          "polish",
+          "arabic",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "slovak",
+          "swedish",
+          "thai"
+        ],
+        "blog-posts": [
+          "seo-packages-comparison",
+          "why-seo-matters-in-2026"
+        ],
+        "positions": [
+          "seo-expert",
+          "marketing-consultant"
         ]
       }
     },
@@ -287,6 +401,7 @@
           "technical-seo",
           "seo-research",
           "content-strategy",
+          "copywriting",
           "seo-audit"
         ],
         "experts": [
@@ -300,7 +415,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -333,6 +449,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -351,6 +468,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -400,6 +518,7 @@
           "app-retention",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "google-shopping",
           "local-services-ads",
@@ -426,7 +545,8 @@
           "ecommerce",
           "manufacturing",
           "fintech",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -459,6 +579,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -477,6 +598,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -565,6 +687,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -583,6 +706,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -620,6 +744,7 @@
       "app-retention": "App-Retention",
       "content-strategy": "Content-Strategie",
       "content-writing": "Texterstellung",
+      "copywriting": "Werbetexten",
       "google-ads-search": "Google Ads Suchkampagnen",
       "local-services-ads": "Local Services Ads Betreuung",
       "ppc-audit": "Google Ads Audit",
@@ -656,7 +781,8 @@
       "fintech": "Fintech und Banken",
       "automotive": "Automobilbranche",
       "manufacturing": "Fertigung",
-      "ecommerce": "E-Commerce"
+      "ecommerce": "E-Commerce",
+      "crypto": "Krypto"
     },
     "countries": {
       "germany": "Deutschland",
@@ -689,6 +815,7 @@
       "new-zealand": "Neuseeland",
       "romania": "Rumänien",
       "singapore": "Singapur",
+      "slovakia": "Slowakei",
       "slovenia": "Slowenien",
       "south-korea": "Südkorea",
       "sweden": "Schweden",
@@ -707,6 +834,7 @@
       "greek": "Griechisch",
       "indonesian": "Indonesisch",
       "italian": "Italienisch",
+      "slovak": "Slowakisch",
       "swedish": "Schwedisch",
       "thai": "Thailändisch"
     },

@@ -38,7 +38,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -68,6 +69,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -80,6 +82,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -126,7 +129,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -157,6 +161,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -169,6 +174,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -214,7 +220,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -245,6 +252,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -257,6 +265,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -273,7 +282,7 @@
       "description": "Agencja content marketingowa dla firm publikujących w wielu językach: natywni redaktorzy, jeden standard, sześć pakietów. Starter od 600 USD/mies.",
       "menu": "Content marketing",
       "featured": false,
-      "scope_count": 3,
+      "scope_count": 4,
       "expert_count": 2,
       "starting_price": 600.0,
       "from_price": 600.0,
@@ -298,7 +307,8 @@
         "scopes": [
           "seo-research",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -308,6 +318,7 @@
           "b2b-digital-marketing",
           "outsource-digital-marketing",
           "digital-marketing-consulting",
+          "global-seo",
           "seo-ecommerce"
         ],
         "industries": [
@@ -315,7 +326,8 @@
           "fintech",
           "saas",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -348,6 +360,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -365,6 +378,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -385,7 +399,7 @@
       "description": "Optymalizacja konwersji i analiza CRO: audyt UX, analiza lejka i testy A/B, a każdy test mierzony wzrostem przychodu. Od 500 USD.",
       "menu": "Optymalizacja konwersji",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 500.0,
       "from_price": 500.0,
@@ -404,6 +418,9 @@
           "performance-marketing",
           "product-marketing",
           "web-marketing"
+        ],
+        "scopes": [
+          "copywriting"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -438,6 +455,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -453,6 +471,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -465,7 +484,7 @@
       "description": "Email marketing dla e-commerce i SaaS: sekwencje cyklu życia klienta i dostarczalność maili. Starter od 400 USD/mies., na start audyt dostarczalności.",
       "menu": "Email marketing",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -483,9 +502,13 @@
           "community-marketing",
           "marketing-operations"
         ],
+        "scopes": [
+          "copywriting"
+        ],
         "industries": [
           "ecommerce",
-          "saas"
+          "saas",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -513,6 +536,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -528,6 +552,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -590,6 +615,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -605,6 +631,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -635,7 +662,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -663,6 +691,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -678,6 +707,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish"
         ]
       }
@@ -689,7 +719,7 @@
       "description": "Prowadzenie kampanii Google Ads: wyszukiwarka, Shopping i remarketing. Kampanie osobno dla każdego rynku, Starter od 400 USD/mies.",
       "menu": "Google Ads",
       "featured": true,
-      "scope_count": 5,
+      "scope_count": 6,
       "expert_count": 2,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -710,7 +740,8 @@
           "google-ads-search",
           "google-shopping",
           "youtube-ads",
-          "local-services-ads"
+          "local-services-ads",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -730,7 +761,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -761,6 +793,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -777,6 +810,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -794,7 +828,7 @@
       "description": "Usługi SEO o stałym zakresie i cenie: pozycjonowanie stron internetowych, SEO techniczne, treści. Audyt od 1 190 USD, cykl od 1 990 USD.",
       "menu": "Pozycjonowanie",
       "featured": true,
-      "scope_count": 6,
+      "scope_count": 7,
       "expert_count": 2,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -816,7 +850,8 @@
           "seo-research",
           "local-seo",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -825,6 +860,7 @@
         "solutions": [
           "seo-ecommerce",
           "multilingual-seo",
+          "global-seo",
           "b2b-digital-marketing",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
@@ -834,7 +870,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -867,6 +904,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -884,6 +922,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -933,7 +972,8 @@
         "industries": [
           "ecommerce",
           "saas",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -960,6 +1000,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -975,6 +1016,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -1007,6 +1049,7 @@
       "seo-research": "Analiza SEO",
       "content-strategy": "Strategia treści",
       "content-writing": "Copywriting SEO",
+      "copywriting": "Copywriting sprzedażowy",
       "ppc-audit": "Audyt Google Ads",
       "google-ads-search": "Reklama w Google",
       "google-shopping": "Google Shopping",
@@ -1029,6 +1072,7 @@
       "digital-marketing-consulting": "Doradztwo marketingowe",
       "outsource-digital-marketing": "Outsourcing marketingu",
       "b2b-digital-marketing": "Marketing internetowy B2B",
+      "global-seo": "Globalne SEO",
       "seo-ecommerce": "SEO dla e-commerce",
       "multilingual-seo": "Pozycjonowanie zagraniczne"
     },
@@ -1036,6 +1080,7 @@
       "saas": "SaaS",
       "fintech": "Fintech i usługi finansowe",
       "ecommerce": "Sklepy internetowe",
+      "crypto": "Kryptowaluty",
       "automotive": "Motoryzacja",
       "manufacturing": "Przemysł i produkcja"
     },
@@ -1067,6 +1112,7 @@
       "netherlands": "Holandia",
       "new-zealand": "Nowa Zelandia",
       "singapore": "Singapur",
+      "slovakia": "Słowacja",
       "south-korea": "Korea Południowa",
       "sweden": "Szwecja",
       "switzerland": "Szwajcaria",
@@ -1084,6 +1130,7 @@
       "dutch": "Niderlandzki",
       "greek": "Grecki",
       "italian": "Włoski",
+      "slovak": "Słowacki",
       "swedish": "Szwedzki",
       "arabic": "Arabski",
       "croatian": "Chorwacki",

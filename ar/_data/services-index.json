@@ -38,7 +38,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -68,6 +69,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -81,6 +83,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -127,7 +130,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -158,6 +162,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -171,6 +176,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -216,7 +222,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -247,6 +254,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -260,6 +268,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -276,7 +285,7 @@
       "description": "وكالة التسويق بالمحتوى للفرق التي تنشر بعدة لغات: كتاب محليون، معيار تحريري واحد، ستة نطاقات بسعر ثابت. باقة Starter من $600 شهريًا.",
       "menu": "التسويق بالمحتوى",
       "featured": false,
-      "scope_count": 3,
+      "scope_count": 4,
       "expert_count": 2,
       "starting_price": 600.0,
       "from_price": 600.0,
@@ -301,7 +310,8 @@
         "scopes": [
           "seo-research",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -311,6 +321,7 @@
           "b2b-digital-marketing",
           "outsource-digital-marketing",
           "digital-marketing-consulting",
+          "global-seo",
           "seo-ecommerce"
         ],
         "industries": [
@@ -318,7 +329,8 @@
           "fintech",
           "saas",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -351,6 +363,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -369,6 +382,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -389,7 +403,7 @@
       "description": "تحسين معدل التحويل CRO: تدقيق تجربة المستخدم وتحليل مسار التحويل واختبارات A/B، وكل اختبار يقاس بزيادة الإيرادات. من $500.",
       "menu": "تحسين معدل التحويل",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 500.0,
       "from_price": 500.0,
@@ -408,6 +422,9 @@
           "performance-marketing",
           "product-marketing",
           "web-marketing"
+        ],
+        "scopes": [
+          "copywriting"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -442,6 +459,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -458,6 +476,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -470,7 +489,7 @@
       "description": "التسويق عبر البريد الإلكتروني للمتاجر الإلكترونية وSaaS: سلاسل دورة الحياة وإصلاح وصول الرسائل. Starter من $400 شهريًا، يبدأ بتدقيق الوصول.",
       "menu": "التسويق عبر البريد الإلكتروني",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -488,9 +507,13 @@
           "community-marketing",
           "marketing-operations"
         ],
+        "scopes": [
+          "copywriting"
+        ],
         "industries": [
           "ecommerce",
-          "saas"
+          "saas",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -518,6 +541,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -534,6 +558,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -596,6 +621,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -612,6 +638,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -642,7 +669,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -670,6 +698,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -686,6 +715,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish"
         ]
       }
@@ -697,7 +727,7 @@
       "description": "الإعلانات الممولة للبحث والتسوق وإعادة الاستهداف، بحملات لكل سوق وسعر معلن. ابدأوا بباقة PPC Starter من $400 شهريًا.",
       "menu": "PPC",
       "featured": true,
-      "scope_count": 5,
+      "scope_count": 6,
       "expert_count": 2,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -718,7 +748,8 @@
           "google-ads-search",
           "google-shopping",
           "youtube-ads",
-          "local-services-ads"
+          "local-services-ads",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -738,7 +769,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -769,6 +801,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -786,6 +819,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -803,7 +837,7 @@
       "description": "خدمات تحسين محركات البحث بنطاق محدد: عمل تقني ومحتوى ونمو متعدد اللغات. تدقيق من $1,190، وبرامج تنفيذ بسعر ثابت من $1,990 لكل دورة.",
       "menu": "سيو SEO",
       "featured": true,
-      "scope_count": 6,
+      "scope_count": 7,
       "expert_count": 2,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -825,7 +859,8 @@
           "seo-research",
           "local-seo",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -834,6 +869,7 @@
         "solutions": [
           "seo-ecommerce",
           "multilingual-seo",
+          "global-seo",
           "b2b-digital-marketing",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
@@ -843,7 +879,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -876,6 +913,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -894,6 +932,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -943,7 +982,8 @@
         "industries": [
           "ecommerce",
           "saas",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -970,6 +1010,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -986,6 +1027,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -1018,6 +1060,7 @@
       "seo-research": "أبحاث السيو",
       "content-strategy": "استراتيجية المحتوى",
       "content-writing": "كتابة المحتوى",
+      "copywriting": "الكتابة الإعلانية Copywriting",
       "ppc-audit": "تدقيق PPC",
       "google-ads-search": "إعلانات جوجل للبحث",
       "google-shopping": "Google Shopping",
@@ -1040,6 +1083,7 @@
       "digital-marketing-consulting": "استشارات التسويق الرقمي",
       "outsource-digital-marketing": "التسويق الرقمي بمصادر خارجية",
       "b2b-digital-marketing": "التسويق الرقمي لقطاع B2B",
+      "global-seo": "SEO عالمي",
       "seo-ecommerce": "السيو للمتاجر الإلكترونية",
       "multilingual-seo": "multilingual SEO"
     },
@@ -1047,6 +1091,7 @@
       "saas": "SaaS",
       "fintech": "التكنولوجيا المالية",
       "ecommerce": "التجارة الإلكترونية",
+      "crypto": "العملات المشفرة",
       "automotive": "السيارات",
       "manufacturing": "الصناعة"
     },
@@ -1078,6 +1123,7 @@
       "netherlands": "هولندا",
       "new-zealand": "نيوزيلندا",
       "singapore": "سنغافورة",
+      "slovakia": "سلوفاكيا",
       "south-korea": "كوريا الجنوبية",
       "sweden": "السويد",
       "switzerland": "سويسرا",
@@ -1096,6 +1142,7 @@
       "dutch": "الهولندية",
       "greek": "اليونانية",
       "italian": "الإيطالية",
+      "slovak": "السلوفاكية",
       "swedish": "السويدية",
       "arabic": "العربية",
       "croatian": "الكرواتية",

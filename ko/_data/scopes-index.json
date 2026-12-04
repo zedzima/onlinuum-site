@@ -32,7 +32,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -74,6 +75,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -115,7 +117,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -157,6 +160,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -198,7 +202,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -240,6 +245,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -281,7 +287,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -324,6 +331,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -366,7 +374,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -409,6 +418,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -447,6 +457,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "global-seo",
           "multilingual-seo",
           "outsource-digital-marketing"
         ],
@@ -460,7 +471,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -471,6 +483,7 @@
           "poland",
           "portugal",
           "spain",
+          "slovakia",
           "slovenia"
         ],
         "languages": [
@@ -524,19 +537,87 @@
           "saas",
           "fintech",
           "ecommerce",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "usa",
           "uk",
           "germany",
           "france",
+          "slovakia",
           "slovenia"
         ],
         "languages": [
           "english",
           "spanish",
           "croatian"
+        ]
+      },
+      "case_count": 0,
+      "article_count": 0
+    },
+    {
+      "slug": "copywriting",
+      "url": "/scopes/copywriting",
+      "title": "카피라이팅 서비스: 웹사이트·세일즈 페이지·이메일 카피",
+      "description": "웹사이트, 세일즈 페이지, 이메일, 광고를 위한 카피라이팅. 산출물별 고정 가격, 원어민 작가, 수정 1회 포함. 웹사이트 카피 $800부터.",
+      "menu": "카피라이팅",
+      "featured": true,
+      "from_price": 250,
+      "delivery": "one-time",
+      "expert_count": 3,
+      "industry_count": 8,
+      "country_count": 8,
+      "language_count": 7,
+      "task_count": 7,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "web-marketing",
+          "brand-marketing",
+          "product-marketing",
+          "community-marketing",
+          "performance-marketing"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "multilingual-seo",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "ppc",
+          "seo"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "romania"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "croatian"
+        ],
+        "positions": [
+          "social-media-manager"
         ]
       },
       "case_count": 0,
@@ -581,7 +662,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -594,6 +676,7 @@
           "malaysia",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "thailand"
         ],
@@ -685,6 +768,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -816,6 +900,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -832,6 +917,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish"
         ],
         "blog-posts": [
@@ -969,6 +1055,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -1027,6 +1114,7 @@
           "malaysia",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "thailand"
         ],
@@ -1069,6 +1157,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "global-seo",
           "multilingual-seo",
           "outsource-digital-marketing",
           "seo-ecommerce"
@@ -1081,7 +1170,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -1146,6 +1236,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "global-seo",
           "multilingual-seo",
           "outsource-digital-marketing"
         ],
@@ -1158,7 +1249,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -1191,6 +1283,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -1208,6 +1301,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -1298,6 +1392,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "global-seo",
           "multilingual-seo",
           "outsource-digital-marketing",
           "seo-ecommerce"
@@ -1310,7 +1405,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -1343,6 +1439,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -1360,6 +1457,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -1404,7 +1502,8 @@
           "ecommerce",
           "saas",
           "fintech",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -1456,7 +1555,8 @@
           "ecommerce",
           "saas",
           "fintech",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -1596,7 +1696,8 @@
         "industries": [
           "ecommerce",
           "saas",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -1683,6 +1784,7 @@
       "digital-marketing-consulting": "디지털 마케팅 컨설팅",
       "outsource-digital-marketing": "디지털 마케팅 외주",
       "b2b-digital-marketing": "B2B 디지털 마케팅",
+      "global-seo": "글로벌 SEO",
       "multilingual-seo": "다국어 SEO",
       "seo-ecommerce": "쇼핑몰 SEO"
     },
@@ -1693,12 +1795,15 @@
       "content": "콘텐츠 마케팅",
       "seo": "SEO 대행",
       "social-media": "SNS 마케팅",
+      "cro": "CRO",
+      "email": "이메일 마케팅",
       "ppc": "검색광고"
     },
     "industries": {
       "saas": "SaaS",
       "fintech": "핀테크",
       "ecommerce": "이커머스",
+      "crypto": "코인·크립토",
       "automotive": "자동차",
       "manufacturing": "제조업"
     },
@@ -1735,9 +1840,10 @@
       "switzerland": "스위스",
       "taiwan": "대만",
       "indonesia": "인도네시아",
+      "slovakia": "슬로바키아",
       "slovenia": "슬로베니아",
-      "malaysia": "말레이시아",
       "romania": "루마니아",
+      "malaysia": "말레이시아",
       "thailand": "태국"
     },
     "languages": {
@@ -1747,6 +1853,7 @@
       "dutch": "네덜란드어",
       "greek": "그리스어",
       "italian": "이탈리아어",
+      "slovak": "슬로바키아어",
       "swedish": "스웨덴어",
       "arabic": "아랍어",
       "croatian": "크로아티아어",

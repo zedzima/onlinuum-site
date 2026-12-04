@@ -38,7 +38,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -68,6 +69,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -80,6 +82,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -126,7 +129,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -157,6 +161,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -169,6 +174,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -214,7 +220,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -245,6 +252,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -257,6 +265,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -273,7 +282,7 @@
       "description": "多言語で発信するチームのためのコンテンツマーケティングです。ネイティブの書き手、一つの編集基準、固定料金の6つのメニュー。Starter は月額 $600 から。",
       "menu": "コンテンツマーケティング",
       "featured": false,
-      "scope_count": 3,
+      "scope_count": 4,
       "expert_count": 2,
       "starting_price": 600.0,
       "from_price": 600.0,
@@ -298,7 +307,8 @@
         "scopes": [
           "seo-research",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -308,6 +318,7 @@
           "b2b-digital-marketing",
           "outsource-digital-marketing",
           "digital-marketing-consulting",
+          "global-seo",
           "seo-ecommerce"
         ],
         "industries": [
@@ -315,7 +326,8 @@
           "fintech",
           "saas",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -348,6 +360,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -365,6 +378,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -385,7 +399,7 @@
       "description": "CVR 改善のためのCRO分析。UX診断、ファネル分析、ABテストを行い、すべてのテストを売上の伸びで測ります。$500から。",
       "menu": "CRO（CVR改善）",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 500.0,
       "from_price": 500.0,
@@ -404,6 +418,9 @@
           "performance-marketing",
           "product-marketing",
           "web-marketing"
+        ],
+        "scopes": [
+          "copywriting"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -438,6 +455,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -453,6 +471,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -465,7 +484,7 @@
       "description": "EC・SaaS向けメールマーケティング。ライフサイクルに沿ったステップメールと到達率の改善。Starterは月額$400から、到達率の診断から始めます。",
       "menu": "メールマーケティング",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -483,9 +502,13 @@
           "community-marketing",
           "marketing-operations"
         ],
+        "scopes": [
+          "copywriting"
+        ],
         "industries": [
           "ecommerce",
-          "saas"
+          "saas",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -513,6 +536,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -528,6 +552,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -590,6 +615,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -605,6 +631,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -635,7 +662,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -663,6 +691,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -678,6 +707,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish"
         ]
       }
@@ -689,7 +719,7 @@
       "description": "検索広告、ショッピング広告、リマーケティングまで、リスティング広告の運用代行を固定料金で。市場ごとに設計し、Starter は月額 $400 から始められます。",
       "menu": "リスティング広告",
       "featured": true,
-      "scope_count": 5,
+      "scope_count": 6,
       "expert_count": 2,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -710,7 +740,8 @@
           "google-ads-search",
           "google-shopping",
           "youtube-ads",
-          "local-services-ads"
+          "local-services-ads",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -730,7 +761,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -761,6 +793,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -777,6 +810,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -794,7 +828,7 @@
       "description": "パッケージ化されたSEO対策です。テクニカル・コンテンツ・多言語の成長を一つの体制で。SEO診断は $1,190 から、固定料金の実行プログラムは1サイクル $1,990 から。",
       "menu": "SEO対策",
       "featured": true,
-      "scope_count": 6,
+      "scope_count": 7,
       "expert_count": 2,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -816,7 +850,8 @@
           "seo-research",
           "local-seo",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -825,6 +860,7 @@
         "solutions": [
           "seo-ecommerce",
           "multilingual-seo",
+          "global-seo",
           "b2b-digital-marketing",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
@@ -834,7 +870,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -867,6 +904,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -884,6 +922,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -933,7 +972,8 @@
         "industries": [
           "ecommerce",
           "saas",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -960,6 +1000,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -975,6 +1016,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -1007,6 +1049,7 @@
       "seo-research": "キーワード選定",
       "content-strategy": "コンテンツ戦略",
       "content-writing": "記事作成代行",
+      "copywriting": "コピーライティング",
       "ppc-audit": "広告アカウント診断",
       "google-ads-search": "Google広告・検索広告",
       "google-shopping": "Googleショッピング広告",
@@ -1029,6 +1072,7 @@
       "digital-marketing-consulting": "マーケティングコンサルティング",
       "outsource-digital-marketing": "マーケティングの外注",
       "b2b-digital-marketing": "BtoBデジタルマーケティング",
+      "global-seo": "グローバルSEO",
       "seo-ecommerce": "ECサイトのSEO対策",
       "multilingual-seo": "多言語SEO"
     },
@@ -1036,6 +1080,7 @@
       "saas": "SaaS",
       "fintech": "フィンテック",
       "ecommerce": "EC",
+      "crypto": "仮想通貨",
       "automotive": "自動車",
       "manufacturing": "製造業"
     },
@@ -1067,6 +1112,7 @@
       "netherlands": "オランダ",
       "new-zealand": "ニュージーランド",
       "singapore": "シンガポール",
+      "slovakia": "スロバキア",
       "south-korea": "韓国",
       "sweden": "スウェーデン",
       "switzerland": "スイス",
@@ -1084,6 +1130,7 @@
       "dutch": "オランダ語",
       "greek": "ギリシャ語",
       "italian": "イタリア語",
+      "slovak": "スロバキア語",
       "swedish": "スウェーデン語",
       "arabic": "アラビア語",
       "croatian": "クロアチア語",

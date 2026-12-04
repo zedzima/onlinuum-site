@@ -8,11 +8,11 @@
       "menu": "Automoción",
       "featured": false,
       "icon": "automotive",
-      "scope_count": 15,
+      "scope_count": 16,
       "service_count": 5,
       "expert_count": 2,
       "case_count": 1,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -29,6 +29,7 @@
           "technical-seo",
           "local-seo",
           "content-strategy",
+          "copywriting",
           "google-ads-search",
           "google-shopping",
           "local-services-ads",
@@ -52,6 +53,7 @@
           "b2b-digital-marketing",
           "seo-ecommerce",
           "multilingual-seo",
+          "global-seo",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
         ],
@@ -87,6 +89,7 @@
           "netherlands",
           "new-zealand",
           "romania",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -102,6 +105,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -118,6 +122,86 @@
       }
     },
     {
+      "slug": "crypto",
+      "url": "/industries/crypto",
+      "title": "Agencia de Marketing de Criptomonedas para Web3 y DeFi",
+      "description": "Agencia de marketing de criptomonedas para exchanges, monederos y proyectos Web3: medios de pago con certificación incluida, PR cripto y comunidad.",
+      "menu": "Cripto",
+      "featured": false,
+      "icon": "crypto",
+      "scope_count": 14,
+      "service_count": 9,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 5,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "performance-marketing",
+          "brand-marketing",
+          "product-marketing",
+          "community-marketing",
+          "web-marketing",
+          "marketing-operations",
+          "app-marketing"
+        ],
+        "scopes": [
+          "seo-research",
+          "seo-audit",
+          "technical-seo",
+          "google-ads-search",
+          "telegram-ads",
+          "telegram-channel-placements",
+          "youtube-channel-management",
+          "content-strategy",
+          "content-writing",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "app-store-cro",
+          "app-retention"
+        ],
+        "solutions": [
+          "digital-marketing-consulting",
+          "b2b-digital-marketing",
+          "outsource-digital-marketing",
+          "multilingual-seo",
+          "global-seo"
+        ],
+        "services": [
+          "seo",
+          "content",
+          "orm",
+          "social-media",
+          "ppc",
+          "email",
+          "aso",
+          "app-user-acquisition",
+          "app-conversion-retention"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "germany",
+          "switzerland",
+          "portugal",
+          "poland",
+          "eu",
+          "luxembourg"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish"
+        ],
+        "positions": [
+          "seo-expert",
+          "social-media-manager"
+        ]
+      }
+    },
+    {
       "slug": "ecommerce",
       "url": "/industries/ecommerce",
       "title": "Agencia Ecommerce: Marketing Digital para Tiendas",
@@ -125,11 +209,11 @@
       "menu": "Ecommerce",
       "featured": false,
       "icon": "ecommerce",
-      "scope_count": 23,
+      "scope_count": 24,
       "service_count": 11,
       "expert_count": 3,
       "case_count": 1,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -155,6 +239,7 @@
           "app-retention",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "google-shopping",
           "ppc-audit",
@@ -180,7 +265,8 @@
           "b2b-digital-marketing",
           "seo-ecommerce",
           "outsource-digital-marketing",
-          "multilingual-seo"
+          "multilingual-seo",
+          "global-seo"
         ],
         "services": [
           "content",
@@ -226,6 +312,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -243,6 +330,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -269,11 +357,11 @@
       "menu": "Sector fintech",
       "featured": false,
       "icon": "fintech",
-      "scope_count": 19,
+      "scope_count": 20,
       "service_count": 7,
       "expert_count": 2,
       "case_count": 0,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -299,6 +387,7 @@
           "app-retention",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "ppc-audit",
           "seo-audit",
@@ -316,6 +405,7 @@
           "b2b-digital-marketing",
           "outsource-digital-marketing",
           "multilingual-seo",
+          "global-seo",
           "seo-ecommerce"
         ],
         "services": [
@@ -358,6 +448,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -374,6 +465,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish"
         ],
         "blog-posts": [
@@ -399,11 +491,11 @@
       "menu": "Industria",
       "featured": false,
       "icon": "manufacturing",
-      "scope_count": 10,
+      "scope_count": 11,
       "service_count": 3,
       "expert_count": 2,
       "case_count": 0,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -421,6 +513,7 @@
           "local-seo",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "google-shopping",
           "local-services-ads",
@@ -436,6 +529,7 @@
           "outsource-digital-marketing",
           "seo-ecommerce",
           "multilingual-seo",
+          "global-seo",
           "digital-marketing-consulting"
         ],
         "services": [
@@ -474,6 +568,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -490,6 +585,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish"
         ],
         "blog-posts": [
@@ -512,11 +608,11 @@
       "menu": "SaaS",
       "featured": false,
       "icon": "monitor",
-      "scope_count": 22,
+      "scope_count": 23,
       "service_count": 10,
       "expert_count": 3,
       "case_count": 1,
-      "solution_count": 5,
+      "solution_count": 6,
       "facets": {
         "domains": [
           "search-marketing",
@@ -542,6 +638,7 @@
           "app-retention",
           "content-strategy",
           "content-writing",
+          "copywriting",
           "google-ads-search",
           "ppc-audit",
           "seo-audit",
@@ -566,6 +663,7 @@
           "b2b-digital-marketing",
           "outsource-digital-marketing",
           "multilingual-seo",
+          "global-seo",
           "seo-ecommerce"
         ],
         "services": [
@@ -611,6 +709,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -628,6 +727,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -664,6 +764,7 @@
       "technical-seo": "SEO técnico",
       "local-seo": "SEO local",
       "content-strategy": "Estrategia de contenidos",
+      "copywriting": "Copywriting de conversión",
       "google-ads-search": "Búsqueda en Google Ads",
       "google-shopping": "Google Shopping",
       "local-services-ads": "Anuncios de servicios locales",
@@ -675,14 +776,14 @@
       "youtube-ads": "YouTube Ads",
       "youtube-channel-management": "Gestión de canales de YouTube",
       "youtube-creator-pilot": "Piloto con creadores de YouTube",
+      "content-writing": "Redacción de contenidos",
       "aso-optimization": "Posicionamiento de apps",
       "aso-localization": "Localización ASO",
       "apple-search-ads": "Apple Search Ads",
-      "google-app-campaigns": "Google App Campaigns (UAC)",
-      "paid-social-for-apps": "Paid social para apps",
       "app-store-cro": "CRO en App Store",
       "app-retention": "Retención de usuarios",
-      "content-writing": "Redacción de contenidos",
+      "google-app-campaigns": "Google App Campaigns (UAC)",
+      "paid-social-for-apps": "Paid social para apps",
       "social-media-audit-strategy": "Auditoría y estrategia de redes sociales"
     },
     "experts": {
@@ -698,6 +799,7 @@
       "b2b-digital-marketing": "Marketing B2B",
       "seo-ecommerce": "SEO ecommerce",
       "multilingual-seo": "SEO internacional",
+      "global-seo": "SEO global",
       "digital-marketing-consulting": "Consultoría de marketing digital",
       "outsource-digital-marketing": "Outsourcing de marketing"
     },
@@ -707,11 +809,11 @@
       "orm": "Reputación online",
       "seo": "SEO",
       "ppc": "PPC",
+      "email": "Email marketing",
       "aso": "ASO",
       "app-user-acquisition": "User acquisition para apps",
       "app-conversion-retention": "Conversión y retención de apps",
       "cro": "CRO",
-      "email": "Email marketing",
       "marketplace-management": "Gestión de marketplaces"
     },
     "countries": {
@@ -739,15 +841,16 @@
       "netherlands": "Países Bajos",
       "new-zealand": "Nueva Zelanda",
       "romania": "Rumanía",
+      "slovakia": "Eslovaquia",
       "slovenia": "Eslovenia",
       "south-korea": "Corea del Sur",
       "sweden": "Suecia",
       "switzerland": "Suiza",
       "taiwan": "Taiwán",
       "thailand": "Tailandia",
+      "luxembourg": "Luxemburgo",
       "finland": "Finlandia",
       "indonesia": "Indonesia",
-      "luxembourg": "Luxemburgo",
       "malaysia": "Malasia",
       "malta": "Malta",
       "singapore": "Singapur"
@@ -760,6 +863,7 @@
       "dutch": "Neerlandés",
       "greek": "Griego",
       "italian": "Italiano",
+      "slovak": "Eslovaco",
       "swedish": "Sueco",
       "thai": "Tailandés",
       "croatian": "Croata",
@@ -774,9 +878,9 @@
       "seo-expert": "Especialista SEO",
       "marketing-consultant": "Consultor de marketing",
       "ppc-specialist": "Especialista SEM",
+      "social-media-manager": "Social media manager",
       "aso-specialist": "ASO manager",
-      "business-development-manager": "Responsable de desarrollo de negocio",
-      "social-media-manager": "Social media manager"
+      "business-development-manager": "Responsable de desarrollo de negocio"
     }
   }
 }

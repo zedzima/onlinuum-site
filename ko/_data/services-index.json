@@ -38,7 +38,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -68,6 +69,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -80,6 +82,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -126,7 +129,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -157,6 +161,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -169,6 +174,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -214,7 +220,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -245,6 +252,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -257,6 +265,7 @@
           "dutch",
           "greek",
           "italian",
+          "slovak",
           "swedish"
         ],
         "positions": [
@@ -273,7 +282,7 @@
       "description": "여러 언어로 발행하는 팀을 위한 콘텐츠 마케팅 대행사입니다. 원어민 작가, 하나의 편집 기준, 고정 가격 모듈 6종. Starter는 $600/월부터.",
       "menu": "콘텐츠 마케팅",
       "featured": false,
-      "scope_count": 3,
+      "scope_count": 4,
       "expert_count": 2,
       "starting_price": 600.0,
       "from_price": 600.0,
@@ -298,7 +307,8 @@
         "scopes": [
           "seo-research",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -308,6 +318,7 @@
           "b2b-digital-marketing",
           "outsource-digital-marketing",
           "digital-marketing-consulting",
+          "global-seo",
           "seo-ecommerce"
         ],
         "industries": [
@@ -315,7 +326,8 @@
           "fintech",
           "saas",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -348,6 +360,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -365,6 +378,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -385,7 +399,7 @@
       "description": "CRO 분석과 전환율 최적화: UX 점검, 퍼널 분석, A/B 테스트를 진행하고 모든 테스트를 매출 증가로 측정합니다. $500부터 시작합니다.",
       "menu": "CRO",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 500.0,
       "from_price": 500.0,
@@ -404,6 +418,9 @@
           "performance-marketing",
           "product-marketing",
           "web-marketing"
+        ],
+        "scopes": [
+          "copywriting"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -438,6 +455,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -453,6 +471,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -465,7 +484,7 @@
       "description": "이커머스와 SaaS를 위한 이메일 마케팅: 라이프사이클 시퀀스와 도달률 개선. Starter $400/월부터, 도달률 점검으로 시작합니다.",
       "menu": "이메일 마케팅",
       "featured": false,
-      "scope_count": 0,
+      "scope_count": 1,
       "expert_count": 0,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -483,9 +502,13 @@
           "community-marketing",
           "marketing-operations"
         ],
+        "scopes": [
+          "copywriting"
+        ],
         "industries": [
           "ecommerce",
-          "saas"
+          "saas",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -513,6 +536,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -528,6 +552,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -590,6 +615,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -605,6 +631,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ]
@@ -635,7 +662,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -663,6 +691,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -678,6 +707,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish"
         ]
       }
@@ -689,7 +719,7 @@
       "description": "검색광고와 쇼핑, 리마케팅을 다루는 PPC 대행 서비스입니다. 시장별로 가격이 공개되며 PPC Starter는 $400/월부터 시작합니다.",
       "menu": "검색광고",
       "featured": true,
-      "scope_count": 5,
+      "scope_count": 6,
       "expert_count": 2,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -710,7 +740,8 @@
           "google-ads-search",
           "google-shopping",
           "youtube-ads",
-          "local-services-ads"
+          "local-services-ads",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -730,7 +761,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -761,6 +793,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -777,6 +810,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -794,7 +828,7 @@
       "description": "상품화된 SEO 대행사 서비스. 기술, 콘텐츠, 해외 시장 성장을 한 체계로 다룹니다. 점검 $1,190부터, 고정 가격 실행 프로그램은 사이클당 $1,990부터.",
       "menu": "SEO 대행",
       "featured": true,
-      "scope_count": 6,
+      "scope_count": 7,
       "expert_count": 2,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -816,7 +850,8 @@
           "seo-research",
           "local-seo",
           "content-strategy",
-          "content-writing"
+          "content-writing",
+          "copywriting"
         ],
         "experts": [
           "dima-gerko",
@@ -825,6 +860,7 @@
         "solutions": [
           "seo-ecommerce",
           "multilingual-seo",
+          "global-seo",
           "b2b-digital-marketing",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
@@ -834,7 +870,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -867,6 +904,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -884,6 +922,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -933,7 +972,8 @@
         "industries": [
           "ecommerce",
           "saas",
-          "automotive"
+          "automotive",
+          "crypto"
         ],
         "countries": [
           "usa",
@@ -960,6 +1000,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -975,6 +1016,7 @@
           "greek",
           "indonesian",
           "italian",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -1007,6 +1049,7 @@
       "seo-research": "SEO 키워드 분석",
       "content-strategy": "콘텐츠 기획",
       "content-writing": "블로그 대행",
+      "copywriting": "카피라이팅",
       "ppc-audit": "광고 성과 분석",
       "google-ads-search": "구글 검색광고",
       "google-shopping": "구글 쇼핑",
@@ -1029,6 +1072,7 @@
       "digital-marketing-consulting": "디지털 마케팅 컨설팅",
       "outsource-digital-marketing": "디지털 마케팅 외주",
       "b2b-digital-marketing": "B2B 디지털 마케팅",
+      "global-seo": "글로벌 SEO",
       "seo-ecommerce": "쇼핑몰 SEO",
       "multilingual-seo": "다국어 SEO"
     },
@@ -1036,6 +1080,7 @@
       "saas": "SaaS",
       "fintech": "핀테크",
       "ecommerce": "이커머스",
+      "crypto": "코인·크립토",
       "automotive": "자동차",
       "manufacturing": "제조업"
     },
@@ -1067,6 +1112,7 @@
       "netherlands": "네덜란드",
       "new-zealand": "뉴질랜드",
       "singapore": "싱가포르",
+      "slovakia": "슬로바키아",
       "south-korea": "대한민국",
       "sweden": "스웨덴",
       "switzerland": "스위스",
@@ -1084,6 +1130,7 @@
       "dutch": "네덜란드어",
       "greek": "그리스어",
       "italian": "이탈리아어",
+      "slovak": "슬로바키아어",
       "swedish": "스웨덴어",
       "arabic": "아랍어",
       "croatian": "크로아티아어",

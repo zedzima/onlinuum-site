@@ -290,6 +290,7 @@
         ],
         "solutions": [
           "digital-marketing-consulting",
+          "global-seo",
           "multilingual-seo",
           "b2b-digital-marketing",
           "outsource-digital-marketing"
@@ -550,6 +551,7 @@
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
+          "global-seo",
           "multilingual-seo",
           "b2b-digital-marketing",
           "digital-marketing-consulting",
@@ -564,7 +566,8 @@
           "ecommerce",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "crypto"
         ],
         "countries": [
           "germany",
@@ -597,6 +600,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovakia",
           "slovenia",
           "south-korea",
           "sweden",
@@ -617,6 +621,7 @@
           "hebrew",
           "italian",
           "korean",
+          "slovak",
           "swedish",
           "thai"
         ],
@@ -715,6 +720,7 @@
           "youtube-creator-pilot",
           "youtube-channel-management",
           "content-strategy",
+          "copywriting",
           "social-media-audit-strategy"
         ],
         "solutions": [
@@ -729,6 +735,7 @@
         "industries": [
           "ecommerce",
           "saas",
+          "crypto",
           "fintech"
         ],
         "countries": [
@@ -817,12 +824,14 @@
       "telegram-channel-placements": "المواضع المدمجة في قنوات تليجرام",
       "youtube-creator-pilot": "تجربة صناع المحتوى على YouTube",
       "youtube-channel-management": "إدارة قناة YouTube",
+      "copywriting": "الكتابة الإعلانية Copywriting",
       "social-media-audit-strategy": "تدقيق السوشيال ميديا واستراتيجيتها"
     },
     "solutions": {
       "digital-marketing-consulting": "استشارات التسويق الرقمي",
       "outsource-digital-marketing": "التسويق الرقمي بمصادر خارجية",
       "b2b-digital-marketing": "التسويق الرقمي لقطاع B2B",
+      "global-seo": "SEO عالمي",
       "multilingual-seo": "multilingual SEO",
       "seo-ecommerce": "السيو للمتاجر الإلكترونية"
     },
@@ -840,7 +849,8 @@
       "fintech": "التكنولوجيا المالية",
       "ecommerce": "التجارة الإلكترونية",
       "manufacturing": "الصناعة",
-      "automotive": "السيارات"
+      "automotive": "السيارات",
+      "crypto": "العملات المشفرة"
     },
     "countries": {
       "germany": "ألمانيا",
@@ -876,6 +886,7 @@
       "malta": "مالطا",
       "new-zealand": "نيوزيلندا",
       "romania": "رومانيا",
+      "slovakia": "سلوفاكيا",
       "slovenia": "سلوفينيا",
       "south-korea": "كوريا الجنوبية",
       "switzerland": "سويسرا",
@@ -895,6 +906,7 @@
       "greek": "اليونانية",
       "hebrew": "العبرية",
       "korean": "الكورية",
+      "slovak": "السلوفاكية",
       "thai": "التايلاندية"
     },
     "experts": {
