@@ -136,6 +136,7 @@
           "content",
           "seo",
           "ppc",
+          "app-conversion-retention",
           "app-user-acquisition",
           "aso"
         ],
@@ -147,6 +148,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "austria",
           "usa",
           "uk",
@@ -160,6 +162,7 @@
           "czechia",
           "eu",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
@@ -171,6 +174,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "uae"
         ],
@@ -251,6 +255,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "portugal",
           "poland",
@@ -261,6 +266,7 @@
           "eu",
           "france",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
@@ -272,6 +278,7 @@
           "spain",
           "sweden",
           "switzerland",
+          "taiwan",
           "uk"
         ],
         "languages": [
@@ -324,6 +331,7 @@
       "content": "التسويق بالمحتوى",
       "seo": "سيو SEO",
       "ppc": "PPC",
+      "app-conversion-retention": "تحويل التطبيقات والاحتفاظ",
       "app-user-acquisition": "اكتساب مستخدمي التطبيقات",
       "aso": "تحسين متجر التطبيقات ASO",
       "marketplace-management": "إدارة منصات البيع"
@@ -339,6 +347,7 @@
       "eu": "الاتحاد الأوروبي",
       "uk": "المملكة المتحدة",
       "usa": "الولايات المتحدة",
+      "germany": "ألمانيا",
       "austria": "النمسا",
       "france": "فرنسا",
       "poland": "بولندا",
@@ -349,6 +358,7 @@
       "china": "الصين",
       "czechia": "التشيك",
       "greece": "اليونان",
+      "indonesia": "إندونيسيا",
       "ireland": "أيرلندا",
       "israel": "إسرائيل",
       "italy": "إيطاليا",
@@ -360,6 +370,7 @@
       "south-korea": "كوريا الجنوبية",
       "sweden": "السويد",
       "switzerland": "سويسرا",
+      "taiwan": "تايوان",
       "thailand": "تايلاند",
       "uae": "الإمارات"
     },

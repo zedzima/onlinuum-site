@@ -62,7 +62,8 @@
         ],
         "services": [
           "aso",
-          "app-user-acquisition"
+          "app-user-acquisition",
+          "app-conversion-retention"
         ],
         "industries": [
           "saas",
@@ -70,6 +71,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -179,6 +181,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -298,6 +301,7 @@
           "automotive"
         ],
         "countries": [
+          "germany",
           "france",
           "spain",
           "italy",
@@ -434,9 +438,11 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "singapore",
           "thailand"
@@ -548,6 +554,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "austria",
           "uk",
           "france",
@@ -565,11 +572,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -578,6 +587,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -706,6 +716,7 @@
         "countries": [
           "thailand",
           "israel",
+          "germany",
           "poland",
           "spain",
           "uk",
@@ -797,6 +808,7 @@
     "services": {
       "aso": "ASO 최적화",
       "app-user-acquisition": "앱 사용자 획득",
+      "app-conversion-retention": "앱 전환·리텐션",
       "seo": "SEO 대행",
       "ppc": "검색광고",
       "content": "콘텐츠 마케팅",
@@ -810,6 +822,7 @@
       "automotive": "자동차"
     },
     "countries": {
+      "germany": "독일",
       "usa": "미국",
       "uk": "영국",
       "france": "프랑스",
@@ -821,6 +834,7 @@
       "netherlands": "네덜란드",
       "sweden": "스웨덴",
       "japan": "일본",
+      "indonesia": "인도네시아",
       "malaysia": "말레이시아",
       "singapore": "싱가포르",
       "thailand": "태국",
@@ -836,11 +850,13 @@
       "greece": "그리스",
       "ireland": "아일랜드",
       "israel": "이스라엘",
+      "malta": "몰타",
       "new-zealand": "뉴질랜드",
       "romania": "루마니아",
       "slovenia": "슬로베니아",
       "south-korea": "대한민국",
-      "switzerland": "스위스"
+      "switzerland": "스위스",
+      "taiwan": "대만"
     },
     "languages": {
       "english": "영어",

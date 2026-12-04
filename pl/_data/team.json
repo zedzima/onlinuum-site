@@ -136,6 +136,7 @@
           "content",
           "seo",
           "ppc",
+          "app-conversion-retention",
           "app-user-acquisition",
           "aso"
         ],
@@ -147,6 +148,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "austria",
           "usa",
           "uk",
@@ -160,6 +162,7 @@
           "czechia",
           "eu",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
@@ -171,6 +174,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -250,6 +254,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "portugal",
           "poland",
@@ -260,6 +265,7 @@
           "eu",
           "france",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
@@ -271,6 +277,7 @@
           "spain",
           "sweden",
           "switzerland",
+          "taiwan",
           "uk"
         ],
         "languages": [
@@ -323,6 +330,7 @@
       "content": "Content marketing",
       "seo": "Pozycjonowanie",
       "ppc": "Google Ads",
+      "app-conversion-retention": "Konwersja i retencja aplikacji",
       "app-user-acquisition": "Pozyskiwanie użytkowników aplikacji",
       "aso": "ASO aplikacji",
       "marketplace-management": "Obsługa marketplace"
@@ -338,6 +346,7 @@
       "eu": "Unia Europejska",
       "uk": "Wielka Brytania",
       "usa": "USA",
+      "germany": "Niemcy",
       "austria": "Austria",
       "france": "Francja",
       "poland": "Polska",
@@ -348,6 +357,7 @@
       "china": "Chiny",
       "czechia": "Czechy",
       "greece": "Grecja",
+      "indonesia": "Indonezja",
       "ireland": "Irlandia",
       "israel": "Izrael",
       "italy": "Włochy",
@@ -359,6 +369,7 @@
       "south-korea": "Korea Południowa",
       "sweden": "Szwecja",
       "switzerland": "Szwajcaria",
+      "taiwan": "Tajwan",
       "thailand": "Tajlandia"
     },
     "languages": {

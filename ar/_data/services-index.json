@@ -1,6 +1,90 @@
 {
   "services": [
     {
+      "slug": "app-conversion-retention",
+      "url": "/services/app-conversion-retention",
+      "title": "App Conversion & Retention: تحويل صفحة المتجر والاحتفاظ",
+      "description": "خدمات App Conversion والاحتفاظ: تحسين تحويل صفحة المتجر، واختبار لقطات الشاشة، والتهيئة الأولى، وتحقيق الدخل من الاشتراكات. اطلعوا على الأسعار.",
+      "menu": "تحويل التطبيقات والاحتفاظ",
+      "featured": true,
+      "scope_count": 2,
+      "expert_count": 1,
+      "starting_price": 600.0,
+      "from_price": 600.0,
+      "industry_count": 5,
+      "country_count": 8,
+      "language_count": 7,
+      "domains": [
+        "app-marketing",
+        "growth-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "app-marketing",
+          "growth-marketing"
+        ],
+        "scopes": [
+          "app-store-cro",
+          "app-retention"
+        ],
+        "experts": [
+          "dima-gerko"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "industries": [
+          "saas",
+          "fintech",
+          "ecommerce"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "singapore",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan",
+          "uae"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "dutch",
+          "greek",
+          "italian"
+        ],
+        "positions": [
+          "aso-specialist"
+        ]
+      }
+    },
+    {
       "slug": "app-user-acquisition",
       "url": "/services/app-user-acquisition",
       "title": "App User Acquisition: Apple Ads و Google UAC",
@@ -40,6 +124,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -57,16 +142,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "uae"
         ],
         "languages": [
@@ -121,6 +209,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -138,16 +227,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "uae"
         ],
         "languages": [
@@ -215,6 +307,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -232,11 +325,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -245,6 +340,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "uae"
         ],
@@ -307,6 +403,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -317,11 +414,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -330,6 +429,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "uae"
         ],
@@ -378,6 +478,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "belgium",
           "bulgaria",
@@ -389,11 +490,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -402,6 +505,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "uae"
         ],
@@ -447,6 +551,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -457,11 +562,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -470,6 +577,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "uae"
         ],
@@ -535,6 +643,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
@@ -548,11 +657,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -561,6 +672,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "uae"
         ],
@@ -630,6 +742,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -647,11 +760,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -660,6 +775,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "uae"
         ],
@@ -726,6 +842,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -736,11 +853,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
@@ -748,6 +867,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "uae"
         ],
@@ -770,15 +890,17 @@
   "labels": {
     "domains": {
       "app-marketing": "تسويق التطبيقات",
+      "growth-marketing": "تسويق النمو",
       "performance-marketing": "تسويق الأداء",
       "search-marketing": "التسويق عبر محركات البحث",
       "community-marketing": "التسويق المجتمعي",
       "product-marketing": "تسويق المنتجات",
       "brand-marketing": "تسويق العلامة التجارية",
-      "web-marketing": "تسويق المواقع",
-      "growth-marketing": "تسويق النمو"
+      "web-marketing": "تسويق المواقع"
     },
     "scopes": {
+      "app-store-cro": "App Store CRO",
+      "app-retention": "الاحتفاظ بمستخدمي التطبيقات",
       "apple-search-ads": "Apple Search Ads",
       "google-app-campaigns": "حملات التطبيقات في Google",
       "paid-social-for-apps": "إعلانات التواصل للتطبيقات",
@@ -818,6 +940,7 @@
       "manufacturing": "الصناعة"
     },
     "countries": {
+      "germany": "ألمانيا",
       "usa": "الولايات المتحدة",
       "uk": "المملكة المتحدة",
       "france": "فرنسا",
@@ -839,13 +962,16 @@
       "israel": "إسرائيل",
       "italy": "إيطاليا",
       "japan": "اليابان",
+      "malta": "مالطا",
       "netherlands": "هولندا",
       "new-zealand": "نيوزيلندا",
       "singapore": "سنغافورة",
       "south-korea": "كوريا الجنوبية",
       "sweden": "السويد",
       "switzerland": "سويسرا",
+      "taiwan": "تايوان",
       "uae": "الإمارات",
+      "indonesia": "إندونيسيا",
       "malaysia": "ماليزيا",
       "romania": "رومانيا",
       "slovenia": "سلوفينيا",

@@ -1,6 +1,89 @@
 {
   "services": [
     {
+      "slug": "app-conversion-retention",
+      "url": "/services/app-conversion-retention",
+      "title": "Uygulama Dönüşüm ve Elde Tutma: Lifecycle Marketing",
+      "description": "Uygulama dönüşüm ve elde tutma: mağaza sayfası CRO, ekran görüntüsü testleri, onboarding süreci ve lifecycle marketing. Fiyatları görün.",
+      "menu": "Uygulama Dönüşüm ve Elde Tutma",
+      "featured": true,
+      "scope_count": 2,
+      "expert_count": 1,
+      "starting_price": 600.0,
+      "from_price": 600.0,
+      "industry_count": 5,
+      "country_count": 8,
+      "language_count": 7,
+      "domains": [
+        "app-marketing",
+        "growth-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "app-marketing",
+          "growth-marketing"
+        ],
+        "scopes": [
+          "app-store-cro",
+          "app-retention"
+        ],
+        "experts": [
+          "dima-gerko"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "industries": [
+          "saas",
+          "fintech",
+          "ecommerce"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "singapore",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "dutch",
+          "greek",
+          "italian"
+        ],
+        "positions": [
+          "aso-specialist"
+        ]
+      }
+    },
+    {
       "slug": "app-user-acquisition",
       "url": "/services/app-user-acquisition",
       "title": "User Acquisition: Apple Ads ve Google App Campaigns",
@@ -40,6 +123,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -57,16 +141,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -120,6 +207,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -137,16 +225,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -213,6 +304,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -230,11 +322,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -243,6 +337,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "turkey"
         ],
@@ -306,6 +401,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -316,11 +412,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -329,6 +427,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "turkey"
         ],
@@ -378,6 +477,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "belgium",
           "bulgaria",
@@ -389,11 +489,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -402,6 +504,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "turkey"
         ],
@@ -448,6 +551,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -458,11 +562,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -471,6 +577,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "turkey"
         ],
@@ -537,6 +644,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
@@ -550,11 +658,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -563,6 +673,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "turkey"
         ],
@@ -633,6 +744,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -650,11 +762,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -663,6 +777,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "turkey"
         ],
@@ -730,6 +845,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -740,11 +856,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
@@ -752,6 +870,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -773,15 +892,17 @@
   "labels": {
     "domains": {
       "app-marketing": "Mobil Uygulama Pazarlama",
+      "growth-marketing": "Growth Marketing (Büyüme)",
       "performance-marketing": "Performans Pazarlama",
       "search-marketing": "Arama Motoru Pazarlaması",
       "community-marketing": "Topluluk Pazarlaması",
       "product-marketing": "Ürün Pazarlaması",
       "brand-marketing": "Marka Pazarlaması",
-      "web-marketing": "Web Pazarlama",
-      "growth-marketing": "Growth Marketing (Büyüme)"
+      "web-marketing": "Web Pazarlama"
     },
     "scopes": {
+      "app-store-cro": "App Store CRO",
+      "app-retention": "Kullanıcı Elde Tutma",
       "apple-search-ads": "Apple Search Ads",
       "google-app-campaigns": "Google App Campaigns (UAC)",
       "paid-social-for-apps": "Uygulamalar için Ücretli Sosyal Medya",
@@ -821,6 +942,7 @@
       "manufacturing": "Sanayi"
     },
     "countries": {
+      "germany": "Almanya",
       "usa": "ABD",
       "uk": "Birleşik Krallık",
       "france": "France",
@@ -842,12 +964,15 @@
       "israel": "İsrail",
       "italy": "İtalya",
       "japan": "Japonya",
+      "malta": "Malta",
       "netherlands": "Hollanda",
       "new-zealand": "Yeni Zelanda",
       "singapore": "Singapur",
       "south-korea": "Güney Kore",
       "sweden": "İsveç",
       "switzerland": "İsviçre",
+      "taiwan": "Tayvan",
+      "indonesia": "Endonezya",
       "malaysia": "Malezya",
       "romania": "Romanya",
       "slovenia": "Slovenya",

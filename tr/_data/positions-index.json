@@ -62,7 +62,8 @@
         ],
         "services": [
           "aso",
-          "app-user-acquisition"
+          "app-user-acquisition",
+          "app-conversion-retention"
         ],
         "industries": [
           "saas",
@@ -70,6 +71,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -179,6 +181,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -298,6 +301,7 @@
           "automotive"
         ],
         "countries": [
+          "germany",
           "france",
           "spain",
           "italy",
@@ -436,9 +440,11 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "singapore",
           "thailand"
@@ -550,6 +556,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "austria",
           "uk",
           "france",
@@ -567,11 +574,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -580,6 +589,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "turkey"
         ],
@@ -711,6 +721,7 @@
           "thailand",
           "turkey",
           "israel",
+          "germany",
           "poland",
           "spain",
           "uk",
@@ -803,6 +814,7 @@
     "services": {
       "aso": "ASO Hizmeti",
       "app-user-acquisition": "Uygulamalar İçin User Acquisition",
+      "app-conversion-retention": "Uygulama Dönüşüm ve Elde Tutma",
       "seo": "SEO Hizmeti",
       "ppc": "Performans Pazarlama",
       "content": "İçerik Pazarlama",
@@ -816,6 +828,7 @@
       "automotive": "Otomotiv"
     },
     "countries": {
+      "germany": "Almanya",
       "usa": "ABD",
       "uk": "Birleşik Krallık",
       "france": "France",
@@ -828,6 +841,7 @@
       "sweden": "İsveç",
       "turkey": "Türkiye",
       "japan": "Japonya",
+      "indonesia": "Endonezya",
       "malaysia": "Malezya",
       "singapore": "Singapur",
       "thailand": "Tayland",
@@ -843,11 +857,13 @@
       "greece": "Yunanistan",
       "ireland": "İrlanda",
       "israel": "İsrail",
+      "malta": "Malta",
       "new-zealand": "Yeni Zelanda",
       "romania": "Romanya",
       "slovenia": "Slovenya",
       "south-korea": "Güney Kore",
-      "switzerland": "İsviçre"
+      "switzerland": "İsviçre",
+      "taiwan": "Tayvan"
     },
     "languages": {
       "english": "İngilizce",

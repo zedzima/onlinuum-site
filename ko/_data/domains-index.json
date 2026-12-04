@@ -8,7 +8,7 @@
       "menu": "앱 마케팅",
       "featured": true,
       "icon": "smartphone",
-      "service_count": 2,
+      "service_count": 3,
       "scope_count": 7,
       "solution_count": 1,
       "case_count": 0,
@@ -31,7 +31,8 @@
         ],
         "services": [
           "aso",
-          "app-user-acquisition"
+          "app-user-acquisition",
+          "app-conversion-retention"
         ],
         "industries": [
           "saas",
@@ -41,6 +42,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "austria",
           "france",
           "poland",
@@ -56,16 +58,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -127,6 +132,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "austria",
           "poland",
@@ -142,11 +148,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -155,6 +163,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -220,6 +229,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "austria",
           "poland",
@@ -235,16 +245,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -269,7 +282,7 @@
       "menu": "그로스 마케팅",
       "featured": true,
       "icon": "trending-up",
-      "service_count": 1,
+      "service_count": 2,
       "scope_count": 2,
       "solution_count": 3,
       "case_count": 0,
@@ -289,7 +302,8 @@
           "multilingual-seo"
         ],
         "services": [
-          "cro"
+          "cro",
+          "app-conversion-retention"
         ],
         "industries": [
           "manufacturing",
@@ -301,6 +315,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "austria",
           "france",
           "poland",
@@ -316,11 +331,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -329,6 +346,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -380,6 +398,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -390,11 +409,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -403,6 +424,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -468,6 +490,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
@@ -481,11 +504,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -494,6 +519,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -554,6 +580,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -571,11 +598,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -584,6 +613,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -653,6 +683,7 @@
           "fintech"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -670,11 +701,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -683,6 +716,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -757,6 +791,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -774,11 +809,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -787,6 +824,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -853,6 +891,7 @@
     "services": {
       "aso": "ASO 최적화",
       "app-user-acquisition": "앱 사용자 획득",
+      "app-conversion-retention": "앱 전환·리텐션",
       "social-media": "SNS 마케팅",
       "content": "콘텐츠 마케팅",
       "orm": "평판 관리",
@@ -871,6 +910,7 @@
     "countries": {
       "usa": "미국",
       "uk": "영국",
+      "germany": "독일",
       "austria": "오스트리아",
       "france": "프랑스",
       "poland": "폴란드",
@@ -886,16 +926,19 @@
       "eu": "유럽연합",
       "finland": "핀란드",
       "greece": "그리스",
+      "indonesia": "인도네시아",
       "ireland": "아일랜드",
       "israel": "이스라엘",
       "italy": "이탈리아",
       "japan": "일본",
+      "malta": "몰타",
       "netherlands": "네덜란드",
       "new-zealand": "뉴질랜드",
       "singapore": "싱가포르",
       "south-korea": "대한민국",
       "sweden": "스웨덴",
       "switzerland": "스위스",
+      "taiwan": "대만",
       "malaysia": "말레이시아",
       "romania": "루마니아",
       "slovenia": "슬로베니아",

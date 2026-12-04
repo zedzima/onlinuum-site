@@ -1,6 +1,89 @@
 {
   "services": [
     {
+      "slug": "app-conversion-retention",
+      "url": "/services/app-conversion-retention",
+      "title": "앱 전환과 리텐션 마케팅: 스토어 CRO",
+      "description": "앱 전환과 리텐션 마케팅 서비스: 스토어 페이지 CRO, 스크린샷 테스트, 온보딩, 구독 수익화. 가격을 확인하십시오.",
+      "menu": "앱 전환·리텐션",
+      "featured": true,
+      "scope_count": 2,
+      "expert_count": 1,
+      "starting_price": 600.0,
+      "from_price": 600.0,
+      "industry_count": 5,
+      "country_count": 8,
+      "language_count": 7,
+      "domains": [
+        "app-marketing",
+        "growth-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "app-marketing",
+          "growth-marketing"
+        ],
+        "scopes": [
+          "app-store-cro",
+          "app-retention"
+        ],
+        "experts": [
+          "dima-gerko"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "industries": [
+          "saas",
+          "fintech",
+          "ecommerce"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "singapore",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "dutch",
+          "greek",
+          "italian"
+        ],
+        "positions": [
+          "aso-specialist"
+        ]
+      }
+    },
+    {
       "slug": "app-user-acquisition",
       "url": "/services/app-user-acquisition",
       "title": "모바일 앱 광고 운영: Apple Ads와 구글 UAC",
@@ -40,6 +123,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -57,16 +141,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -120,6 +207,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -137,16 +225,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -213,6 +304,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -230,11 +322,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -243,6 +337,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -304,6 +399,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -314,11 +410,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -327,6 +425,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -374,6 +473,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "belgium",
           "bulgaria",
@@ -385,11 +485,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -398,6 +500,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -442,6 +545,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -452,11 +556,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -465,6 +571,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -529,6 +636,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
@@ -542,11 +650,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -555,6 +665,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -623,6 +734,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -640,11 +752,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -653,6 +767,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -718,6 +833,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -728,11 +844,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
@@ -740,6 +858,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -761,15 +880,17 @@
   "labels": {
     "domains": {
       "app-marketing": "앱 마케팅",
+      "growth-marketing": "그로스 마케팅",
       "performance-marketing": "퍼포먼스 마케팅",
       "search-marketing": "검색엔진 마케팅",
       "community-marketing": "커뮤니티 마케팅",
       "product-marketing": "프로덕트 마케팅",
       "brand-marketing": "브랜드 마케팅",
-      "web-marketing": "웹 마케팅",
-      "growth-marketing": "그로스 마케팅"
+      "web-marketing": "웹 마케팅"
     },
     "scopes": {
+      "app-store-cro": "앱스토어 CRO",
+      "app-retention": "앱 리텐션",
       "apple-search-ads": "Apple Search Ads",
       "google-app-campaigns": "구글 앱 캠페인",
       "paid-social-for-apps": "앱을 위한 유료 소셜",
@@ -809,6 +930,7 @@
       "manufacturing": "제조업"
     },
     "countries": {
+      "germany": "독일",
       "usa": "미국",
       "uk": "영국",
       "france": "프랑스",
@@ -830,12 +952,15 @@
       "israel": "이스라엘",
       "italy": "이탈리아",
       "japan": "일본",
+      "malta": "몰타",
       "netherlands": "네덜란드",
       "new-zealand": "뉴질랜드",
       "singapore": "싱가포르",
       "south-korea": "대한민국",
       "sweden": "스웨덴",
       "switzerland": "스위스",
+      "taiwan": "대만",
+      "indonesia": "인도네시아",
       "malaysia": "말레이시아",
       "romania": "루마니아",
       "slovenia": "슬로베니아",

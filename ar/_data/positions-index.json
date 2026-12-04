@@ -62,7 +62,8 @@
         ],
         "services": [
           "aso",
-          "app-user-acquisition"
+          "app-user-acquisition",
+          "app-conversion-retention"
         ],
         "industries": [
           "saas",
@@ -70,6 +71,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -179,6 +181,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -299,6 +302,7 @@
           "automotive"
         ],
         "countries": [
+          "germany",
           "france",
           "spain",
           "italy",
@@ -436,9 +440,11 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "singapore",
           "thailand",
@@ -551,6 +557,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "austria",
           "uk",
           "france",
@@ -568,11 +575,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -581,6 +590,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand",
           "uae"
         ],
@@ -711,6 +721,7 @@
           "thailand",
           "uae",
           "israel",
+          "germany",
           "poland",
           "spain",
           "uk",
@@ -802,6 +813,7 @@
     "services": {
       "aso": "تحسين متجر التطبيقات ASO",
       "app-user-acquisition": "اكتساب مستخدمي التطبيقات",
+      "app-conversion-retention": "تحويل التطبيقات والاحتفاظ",
       "seo": "سيو SEO",
       "ppc": "PPC",
       "content": "التسويق بالمحتوى",
@@ -815,6 +827,7 @@
       "automotive": "السيارات"
     },
     "countries": {
+      "germany": "ألمانيا",
       "usa": "الولايات المتحدة",
       "uk": "المملكة المتحدة",
       "france": "فرنسا",
@@ -827,6 +840,7 @@
       "uae": "الإمارات",
       "sweden": "السويد",
       "japan": "اليابان",
+      "indonesia": "إندونيسيا",
       "malaysia": "ماليزيا",
       "singapore": "سنغافورة",
       "thailand": "تايلاند",
@@ -842,11 +856,13 @@
       "greece": "اليونان",
       "ireland": "أيرلندا",
       "israel": "إسرائيل",
+      "malta": "مالطا",
       "new-zealand": "نيوزيلندا",
       "romania": "رومانيا",
       "slovenia": "سلوفينيا",
       "south-korea": "كوريا الجنوبية",
-      "switzerland": "سويسرا"
+      "switzerland": "سويسرا",
+      "taiwan": "تايوان"
     },
     "languages": {
       "english": "الإنجليزية",

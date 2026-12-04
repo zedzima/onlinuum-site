@@ -62,7 +62,8 @@
         ],
         "services": [
           "aso",
-          "app-user-acquisition"
+          "app-user-acquisition",
+          "app-conversion-retention"
         ],
         "industries": [
           "saas",
@@ -70,6 +71,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -179,6 +181,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -298,6 +301,7 @@
           "automotive"
         ],
         "countries": [
+          "germany",
           "france",
           "spain",
           "italy",
@@ -434,9 +438,11 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "singapore",
           "thailand"
@@ -548,6 +554,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "austria",
           "uk",
           "france",
@@ -565,11 +572,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -578,6 +587,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -706,6 +716,7 @@
         "countries": [
           "thailand",
           "israel",
+          "germany",
           "poland",
           "spain",
           "uk",
@@ -797,6 +808,7 @@
     "services": {
       "aso": "ASO",
       "app-user-acquisition": "User acquisition per app",
+      "app-conversion-retention": "Conversione e retention delle app",
       "seo": "SEO",
       "ppc": "PPC",
       "content": "Content marketing",
@@ -810,6 +822,7 @@
       "automotive": "Settore automotive"
     },
     "countries": {
+      "germany": "Germania",
       "usa": "Stati Uniti",
       "uk": "Regno Unito",
       "france": "Francia",
@@ -821,6 +834,7 @@
       "netherlands": "Paesi Bassi",
       "sweden": "Svezia",
       "japan": "Giappone",
+      "indonesia": "Indonesia",
       "malaysia": "Malesia",
       "singapore": "Singapore",
       "thailand": "Thailandia",
@@ -836,11 +850,13 @@
       "greece": "Grecia",
       "ireland": "Irlanda",
       "israel": "Israele",
+      "malta": "Malta",
       "new-zealand": "Nuova Zelanda",
       "romania": "Romania",
       "slovenia": "Slovenia",
       "south-korea": "Corea del Sud",
-      "switzerland": "Svizzera"
+      "switzerland": "Svizzera",
+      "taiwan": "Taiwan"
     },
     "languages": {
       "english": "Inglese",

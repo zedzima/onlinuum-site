@@ -24,6 +24,9 @@
         "solutions": [
           "digital-marketing-consulting"
         ],
+        "services": [
+          "app-conversion-retention"
+        ],
         "industries": [
           "saas",
           "fintech",
@@ -52,12 +55,14 @@
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -99,6 +104,9 @@
         "solutions": [
           "digital-marketing-consulting"
         ],
+        "services": [
+          "app-conversion-retention"
+        ],
         "industries": [
           "saas",
           "fintech",
@@ -127,12 +135,14 @@
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -205,12 +215,14 @@
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -283,12 +295,14 @@
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -359,16 +373,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -552,6 +569,7 @@
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "romania",
           "singapore",
@@ -628,12 +646,14 @@
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -691,6 +711,7 @@
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "romania",
           "singapore",
@@ -760,11 +781,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -773,6 +796,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -901,12 +925,14 @@
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -967,6 +993,7 @@
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "romania",
           "singapore",
@@ -1120,11 +1147,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -1133,6 +1162,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -1266,11 +1296,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -1279,6 +1311,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -1480,7 +1513,8 @@
           "germany",
           "france",
           "poland",
-          "spain"
+          "spain",
+          "indonesia"
         ],
         "languages": [
           "english",
@@ -1606,6 +1640,15 @@
       "multilingual-seo": "Mehrsprachige SEO",
       "seo-ecommerce": "SEO für Online-Shops"
     },
+    "services": {
+      "app-conversion-retention": "App-Conversion und Retention",
+      "app-user-acquisition": "User Acquisition für Apps",
+      "aso": "App-Store-Optimierung",
+      "content": "Content-Marketing",
+      "seo": "SEO-Leistungen",
+      "social-media": "Social Media Betreuung",
+      "ppc": "Google Ads"
+    },
     "industries": {
       "saas": "SaaS",
       "fintech": "Fintech und Banken",
@@ -1636,12 +1679,15 @@
       "israel": "Israel",
       "italy": "Italien",
       "japan": "Japan",
+      "malta": "Malta",
       "netherlands": "Niederlande",
       "new-zealand": "Neuseeland",
       "singapore": "Singapur",
       "south-korea": "Südkorea",
       "sweden": "Schweden",
       "switzerland": "Schweiz",
+      "taiwan": "Taiwan",
+      "indonesia": "Indonesien",
       "slovenia": "Slowenien",
       "malaysia": "Malaysia",
       "romania": "Rumänien",
@@ -1666,14 +1712,6 @@
       "seo-expert": "SEO Manager",
       "social-media-manager": "Social-Media-Manager",
       "ppc-specialist": "SEA Manager"
-    },
-    "services": {
-      "app-user-acquisition": "User Acquisition für Apps",
-      "aso": "App-Store-Optimierung",
-      "content": "Content-Marketing",
-      "seo": "SEO-Leistungen",
-      "social-media": "Social Media Betreuung",
-      "ppc": "Google Ads"
     },
     "blog-posts": {
       "seo-content-marketing": "SEO-Content-Marketing",

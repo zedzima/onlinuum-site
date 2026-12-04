@@ -150,7 +150,7 @@
       "market_country_count": 3,
       "official_countries_count": 3,
       "scope_count": 10,
-      "service_count": 9,
+      "service_count": 10,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 3,
@@ -194,6 +194,7 @@
           "aso",
           "orm",
           "app-user-acquisition",
+          "app-conversion-retention",
           "seo",
           "ppc"
         ],
@@ -232,7 +233,7 @@
       "market_country_count": 69,
       "official_countries_count": 69,
       "scope_count": 24,
-      "service_count": 9,
+      "service_count": 10,
       "expert_count": 3,
       "case_count": 1,
       "solution_count": 3,
@@ -295,6 +296,7 @@
           "aso",
           "orm",
           "app-user-acquisition",
+          "app-conversion-retention",
           "seo",
           "ppc"
         ],
@@ -334,6 +336,7 @@
           "bulgaria",
           "slovenia",
           "estonia",
+          "malta",
           "eu"
         ],
         "blog-posts": [
@@ -366,7 +369,7 @@
       "market_country_count": 22,
       "official_countries_count": 22,
       "scope_count": 23,
-      "service_count": 9,
+      "service_count": 10,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 3,
@@ -423,6 +426,7 @@
           "aso",
           "orm",
           "app-user-acquisition",
+          "app-conversion-retention",
           "seo",
           "ppc"
         ],
@@ -482,7 +486,7 @@
       "market_country_count": 2,
       "official_countries_count": 2,
       "scope_count": 10,
-      "service_count": 9,
+      "service_count": 10,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 3,
@@ -526,6 +530,7 @@
           "aso",
           "orm",
           "app-user-acquisition",
+          "app-conversion-retention",
           "seo",
           "ppc"
         ],
@@ -632,6 +637,7 @@
           "manufacturing"
         ],
         "countries": [
+          "indonesia",
           "netherlands"
         ],
         "positions": [
@@ -654,7 +660,7 @@
       "market_country_count": 9,
       "official_countries_count": 9,
       "scope_count": 10,
-      "service_count": 9,
+      "service_count": 10,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 3,
@@ -698,6 +704,7 @@
           "aso",
           "orm",
           "app-user-acquisition",
+          "app-conversion-retention",
           "seo",
           "ppc"
         ],
@@ -715,6 +722,7 @@
           "france",
           "austria",
           "canada",
+          "malta",
           "eu"
         ],
         "positions": [
@@ -796,7 +804,7 @@
       "market_country_count": 4,
       "official_countries_count": 4,
       "scope_count": 13,
-      "service_count": 4,
+      "service_count": 5,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 3,
@@ -834,6 +842,7 @@
           "content",
           "aso",
           "app-user-acquisition",
+          "app-conversion-retention",
           "seo"
         ],
         "industries": [
@@ -877,7 +886,7 @@
       "market_country_count": 24,
       "official_countries_count": 24,
       "scope_count": 17,
-      "service_count": 5,
+      "service_count": 6,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 3,
@@ -923,6 +932,7 @@
           "content",
           "aso",
           "app-user-acquisition",
+          "app-conversion-retention",
           "seo",
           "ppc"
         ],
@@ -1074,7 +1084,8 @@
       "seo": "SEO-Leistungen",
       "social-media": "Social Media Betreuung",
       "aso": "App-Store-Optimierung",
-      "app-user-acquisition": "User Acquisition für Apps"
+      "app-user-acquisition": "User Acquisition für Apps",
+      "app-conversion-retention": "App-Conversion und Retention"
     },
     "industries": {
       "ecommerce": "E-Commerce",
@@ -1113,6 +1124,8 @@
       "portugal": "Portugal",
       "bulgaria": "Bulgarien",
       "estonia": "Estland",
+      "malta": "Malta",
+      "indonesia": "Indonesien",
       "japan": "Japan",
       "south-korea": "Südkorea"
     },

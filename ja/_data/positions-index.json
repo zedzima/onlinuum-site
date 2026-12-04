@@ -62,7 +62,8 @@
         ],
         "services": [
           "aso",
-          "app-user-acquisition"
+          "app-user-acquisition",
+          "app-conversion-retention"
         ],
         "industries": [
           "saas",
@@ -70,6 +71,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -179,6 +181,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -298,6 +301,7 @@
           "automotive"
         ],
         "countries": [
+          "germany",
           "france",
           "spain",
           "italy",
@@ -434,9 +438,11 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "singapore",
           "thailand"
@@ -548,6 +554,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "austria",
           "uk",
           "france",
@@ -565,11 +572,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -578,6 +587,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -706,6 +716,7 @@
         "countries": [
           "thailand",
           "israel",
+          "germany",
           "poland",
           "spain",
           "uk",
@@ -797,6 +808,7 @@
     "services": {
       "aso": "ASO対策",
       "app-user-acquisition": "アプリの集客と広告運用",
+      "app-conversion-retention": "アプリのCVRとリテンション",
       "seo": "SEO対策",
       "ppc": "リスティング広告",
       "content": "コンテンツマーケティング",
@@ -810,6 +822,7 @@
       "automotive": "自動車"
     },
     "countries": {
+      "germany": "ドイツ",
       "usa": "アメリカ",
       "uk": "イギリス",
       "france": "フランス",
@@ -821,6 +834,7 @@
       "netherlands": "オランダ",
       "sweden": "スウェーデン",
       "japan": "日本",
+      "indonesia": "インドネシア",
       "malaysia": "マレーシア",
       "singapore": "シンガポール",
       "thailand": "タイ",
@@ -836,11 +850,13 @@
       "greece": "ギリシャ",
       "ireland": "アイルランド",
       "israel": "イスラエル",
+      "malta": "マルタ",
       "new-zealand": "ニュージーランド",
       "romania": "ルーマニア",
       "slovenia": "スロベニア",
       "south-korea": "韓国",
-      "switzerland": "スイス"
+      "switzerland": "スイス",
+      "taiwan": "台湾"
     },
     "languages": {
       "english": "英語",

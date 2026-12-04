@@ -62,7 +62,8 @@
         ],
         "services": [
           "aso",
-          "app-user-acquisition"
+          "app-user-acquisition",
+          "app-conversion-retention"
         ],
         "industries": [
           "saas",
@@ -70,6 +71,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -179,6 +181,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -298,6 +301,7 @@
           "automotive"
         ],
         "countries": [
+          "germany",
           "france",
           "spain",
           "italy",
@@ -434,9 +438,11 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "singapore",
           "thailand"
@@ -548,6 +554,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "austria",
           "uk",
           "france",
@@ -565,11 +572,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -578,6 +587,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -706,6 +716,7 @@
         "countries": [
           "thailand",
           "israel",
+          "germany",
           "poland",
           "spain",
           "uk",
@@ -797,6 +808,7 @@
     "services": {
       "aso": "ASO",
       "app-user-acquisition": "רכישת משתמשים לאפליקציות",
+      "app-conversion-retention": "המרה ושימור באפליקציות",
       "seo": "קידום אתרים",
       "ppc": "PPC",
       "content": "שיווק תוכן",
@@ -810,6 +822,7 @@
       "automotive": "רכב"
     },
     "countries": {
+      "germany": "גרמניה",
       "usa": "ארה\"ב",
       "uk": "בריטניה",
       "france": "צרפת",
@@ -821,6 +834,7 @@
       "netherlands": "הולנד",
       "sweden": "שוודיה",
       "japan": "יפן",
+      "indonesia": "אינדונזיה",
       "malaysia": "מלזיה",
       "singapore": "סינגפור",
       "thailand": "תאילנד",
@@ -836,11 +850,13 @@
       "greece": "יוון",
       "ireland": "אירלנד",
       "israel": "ישראל",
+      "malta": "מלטה",
       "new-zealand": "ניו זילנד",
       "romania": "רומניה",
       "slovenia": "סלובניה",
       "south-korea": "דרום קוריאה",
-      "switzerland": "שווייץ"
+      "switzerland": "שווייץ",
+      "taiwan": "טייוואן"
     },
     "languages": {
       "english": "אנגלית",

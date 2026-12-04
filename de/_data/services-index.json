@@ -1,6 +1,90 @@
 {
   "services": [
     {
+      "slug": "app-conversion-retention",
+      "url": "/services/app-conversion-retention",
+      "title": "App Conversion und Retention: Store-CRO und Onboarding",
+      "description": "App Conversion und Retention als Leistung: Store-CRO, Screenshot-Tests, Onboarding und App-Monetarisierung über Abos. Preise ansehen.",
+      "menu": "App-Conversion und Retention",
+      "featured": true,
+      "scope_count": 2,
+      "expert_count": 1,
+      "starting_price": 600.0,
+      "from_price": 600.0,
+      "industry_count": 5,
+      "country_count": 8,
+      "language_count": 7,
+      "domains": [
+        "app-marketing",
+        "growth-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "app-marketing",
+          "growth-marketing"
+        ],
+        "scopes": [
+          "app-store-cro",
+          "app-retention"
+        ],
+        "experts": [
+          "dima-gerko"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "industries": [
+          "saas",
+          "fintech",
+          "ecommerce"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "singapore",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan"
+        ],
+        "languages": [
+          "english",
+          "german",
+          "spanish",
+          "polish",
+          "dutch",
+          "greek",
+          "italian"
+        ],
+        "positions": [
+          "aso-specialist"
+        ]
+      }
+    },
+    {
       "slug": "app-user-acquisition",
       "url": "/services/app-user-acquisition",
       "title": "App User Acquisition: Apple Ads, Google App und Social",
@@ -58,16 +142,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -140,16 +227,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -235,11 +325,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -248,6 +340,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -321,11 +414,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -334,6 +429,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -394,11 +490,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -407,6 +505,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -463,11 +562,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -476,6 +577,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -555,11 +657,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -568,6 +672,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -655,11 +760,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -668,6 +775,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -745,11 +853,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
@@ -757,6 +867,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -779,15 +890,17 @@
   "labels": {
     "domains": {
       "app-marketing": "App-Marketing",
+      "growth-marketing": "Growth-Marketing",
       "performance-marketing": "Performance-Marketing",
       "search-marketing": "Suchmaschinenmarketing",
       "community-marketing": "Community-Marketing",
       "product-marketing": "Produktmarketing",
       "brand-marketing": "Markenmarketing",
-      "web-marketing": "Web-Marketing",
-      "growth-marketing": "Growth-Marketing"
+      "web-marketing": "Web-Marketing"
     },
     "scopes": {
+      "app-store-cro": "App-Store-CRO",
+      "app-retention": "App-Retention",
       "apple-search-ads": "Apple Search Ads",
       "google-app-campaigns": "Google-App-Kampagnen",
       "paid-social-for-apps": "Paid Social für Apps",
@@ -849,12 +962,15 @@
       "israel": "Israel",
       "italy": "Italien",
       "japan": "Japan",
+      "malta": "Malta",
       "netherlands": "Niederlande",
       "new-zealand": "Neuseeland",
       "singapore": "Singapur",
       "south-korea": "Südkorea",
       "sweden": "Schweden",
       "switzerland": "Schweiz",
+      "taiwan": "Taiwan",
+      "indonesia": "Indonesien",
       "malaysia": "Malaysia",
       "romania": "Rumänien",
       "slovenia": "Slowenien",

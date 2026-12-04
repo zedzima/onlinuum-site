@@ -1,6 +1,89 @@
 {
   "services": [
     {
+      "slug": "app-conversion-retention",
+      "url": "/services/app-conversion-retention",
+      "title": "アプリのCVRとリテンションマーケティング｜ストアCRO",
+      "description": "アプリのCVR改善とリテンションマーケティング。ストアページのCRO、スクリーンショットのテスト、オンボーディング、サブスクの収益化。料金をご覧ください。",
+      "menu": "アプリのCVRとリテンション",
+      "featured": true,
+      "scope_count": 2,
+      "expert_count": 1,
+      "starting_price": 600.0,
+      "from_price": 600.0,
+      "industry_count": 5,
+      "country_count": 8,
+      "language_count": 7,
+      "domains": [
+        "app-marketing",
+        "growth-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "app-marketing",
+          "growth-marketing"
+        ],
+        "scopes": [
+          "app-store-cro",
+          "app-retention"
+        ],
+        "experts": [
+          "dima-gerko"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "industries": [
+          "saas",
+          "fintech",
+          "ecommerce"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "singapore",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "dutch",
+          "greek",
+          "italian"
+        ],
+        "positions": [
+          "aso-specialist"
+        ]
+      }
+    },
+    {
       "slug": "app-user-acquisition",
       "url": "/services/app-user-acquisition",
       "title": "アプリ広告の運用代行｜Apple Search Ads・アプリキャンペーン",
@@ -40,6 +123,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -57,16 +141,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -120,6 +207,7 @@
           "ecommerce"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -137,16 +225,19 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
           "south-korea",
           "sweden",
-          "switzerland"
+          "switzerland",
+          "taiwan"
         ],
         "languages": [
           "english",
@@ -213,6 +304,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -230,11 +322,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -243,6 +337,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -304,6 +399,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -314,11 +410,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -327,6 +425,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -374,6 +473,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "belgium",
           "bulgaria",
@@ -385,11 +485,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -398,6 +500,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -442,6 +545,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -452,11 +556,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -465,6 +571,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -529,6 +636,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "france",
           "poland",
           "spain",
@@ -542,11 +650,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -555,6 +665,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -623,6 +734,7 @@
           "manufacturing"
         ],
         "countries": [
+          "germany",
           "usa",
           "uk",
           "france",
@@ -640,11 +752,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -653,6 +767,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -718,6 +833,7 @@
         "countries": [
           "usa",
           "uk",
+          "germany",
           "belgium",
           "bulgaria",
           "canada",
@@ -728,11 +844,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "singapore",
@@ -740,6 +858,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -761,15 +880,17 @@
   "labels": {
     "domains": {
       "app-marketing": "アプリマーケティング",
+      "growth-marketing": "グロースマーケティング",
       "performance-marketing": "パフォーマンスマーケティング",
       "search-marketing": "検索マーケティング",
       "community-marketing": "コミュニティマーケティング",
       "product-marketing": "プロダクトマーケティング",
       "brand-marketing": "ブランドマーケティング",
-      "web-marketing": "Webマーケティング",
-      "growth-marketing": "グロースマーケティング"
+      "web-marketing": "Webマーケティング"
     },
     "scopes": {
+      "app-store-cro": "App Store CRO",
+      "app-retention": "アプリのリテンション",
       "apple-search-ads": "Apple Search Ads",
       "google-app-campaigns": "Google アプリキャンペーン",
       "paid-social-for-apps": "アプリのSNS広告",
@@ -809,6 +930,7 @@
       "manufacturing": "製造業"
     },
     "countries": {
+      "germany": "ドイツ",
       "usa": "アメリカ",
       "uk": "イギリス",
       "france": "フランス",
@@ -830,12 +952,15 @@
       "israel": "イスラエル",
       "italy": "イタリア",
       "japan": "日本",
+      "malta": "マルタ",
       "netherlands": "オランダ",
       "new-zealand": "ニュージーランド",
       "singapore": "シンガポール",
       "south-korea": "韓国",
       "sweden": "スウェーデン",
       "switzerland": "スイス",
+      "taiwan": "台湾",
+      "indonesia": "インドネシア",
       "malaysia": "マレーシア",
       "romania": "ルーマニア",
       "slovenia": "スロベニア",

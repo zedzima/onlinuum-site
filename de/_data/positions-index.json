@@ -62,7 +62,8 @@
         ],
         "services": [
           "aso",
-          "app-user-acquisition"
+          "app-user-acquisition",
+          "app-conversion-retention"
         ],
         "industries": [
           "saas",
@@ -444,6 +445,7 @@
           "france",
           "poland",
           "spain",
+          "indonesia",
           "malaysia",
           "singapore",
           "thailand"
@@ -574,11 +576,13 @@
           "eu",
           "finland",
           "greece",
+          "indonesia",
           "ireland",
           "israel",
           "italy",
           "japan",
           "malaysia",
+          "malta",
           "netherlands",
           "new-zealand",
           "romania",
@@ -587,6 +591,7 @@
           "south-korea",
           "sweden",
           "switzerland",
+          "taiwan",
           "thailand"
         ],
         "languages": [
@@ -809,6 +814,7 @@
     "services": {
       "aso": "App-Store-Optimierung",
       "app-user-acquisition": "User Acquisition für Apps",
+      "app-conversion-retention": "App-Conversion und Retention",
       "seo": "SEO-Leistungen",
       "ppc": "Google Ads",
       "content": "Content-Marketing",
@@ -834,6 +840,7 @@
       "netherlands": "Niederlande",
       "sweden": "Schweden",
       "japan": "Japan",
+      "indonesia": "Indonesien",
       "malaysia": "Malaysia",
       "singapore": "Singapur",
       "thailand": "Thailand",
@@ -849,11 +856,13 @@
       "greece": "Griechenland",
       "ireland": "Irland",
       "israel": "Israel",
+      "malta": "Malta",
       "new-zealand": "Neuseeland",
       "romania": "Rumänien",
       "slovenia": "Slowenien",
       "south-korea": "Südkorea",
-      "switzerland": "Schweiz"
+      "switzerland": "Schweiz",
+      "taiwan": "Taiwan"
     },
     "languages": {
       "english": "Englisch",
