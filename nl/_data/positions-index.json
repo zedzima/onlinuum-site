@@ -271,10 +271,12 @@
         "domains": [
           "growth-marketing",
           "search-marketing",
-          "performance-marketing"
+          "performance-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
+          "local-seo",
           "content-strategy",
           "aso-localization",
           "telegram-ads"
@@ -517,11 +519,13 @@
       },
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "seo-audit"
         ],
@@ -570,6 +574,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -581,6 +586,7 @@
           "polish",
           "japanese",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "hebrew",
@@ -756,6 +762,7 @@
       "growth-marketing": "Growth marketing",
       "brand-marketing": "Merkmarketing",
       "performance-marketing": "Performancemarketing",
+      "web-marketing": "Webmarketing",
       "community-marketing": "Community marketing"
     },
     "scopes": {
@@ -767,6 +774,7 @@
       "google-app-campaigns": "Google App Campaigns-beheer",
       "paid-social-for-apps": "Paid social voor apps",
       "seo-research": "Zoekwoordenonderzoek",
+      "local-seo": "Lokale SEO",
       "content-strategy": "Contentstrategie",
       "telegram-ads": "Telegram Ads-beheer",
       "ppc-audit": "SEA-audit",
@@ -830,6 +838,7 @@
       "israel": "Israël",
       "new-zealand": "Nieuw-Zeeland",
       "romania": "Roemenië",
+      "slovenia": "Slovenië",
       "south-korea": "Zuid-Korea",
       "switzerland": "Zwitserland"
     },
@@ -842,6 +851,7 @@
       "arabic": "Arabisch",
       "japanese": "Japans",
       "indonesian": "Indonesisch",
+      "croatian": "Kroatisch",
       "greek": "Grieks",
       "hebrew": "Hebreeuws",
       "korean": "Koreaans",

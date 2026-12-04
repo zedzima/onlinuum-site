@@ -271,10 +271,12 @@
         "domains": [
           "growth-marketing",
           "search-marketing",
-          "performance-marketing"
+          "performance-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
+          "local-seo",
           "content-strategy",
           "aso-localization",
           "telegram-ads"
@@ -517,11 +519,13 @@
       },
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "seo-audit"
         ],
@@ -570,6 +574,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -581,6 +586,7 @@
           "polish",
           "japanese",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "hebrew",
@@ -756,6 +762,7 @@
       "growth-marketing": "그로스 마케팅",
       "brand-marketing": "브랜드 마케팅",
       "performance-marketing": "퍼포먼스 마케팅",
+      "web-marketing": "웹 마케팅",
       "community-marketing": "커뮤니티 마케팅"
     },
     "scopes": {
@@ -767,6 +774,7 @@
       "google-app-campaigns": "구글 앱 캠페인",
       "paid-social-for-apps": "앱을 위한 유료 소셜",
       "seo-research": "SEO 키워드 분석",
+      "local-seo": "로컬 SEO",
       "content-strategy": "콘텐츠 기획",
       "telegram-ads": "텔레그램 광고",
       "ppc-audit": "광고 성과 분석",
@@ -830,6 +838,7 @@
       "israel": "이스라엘",
       "new-zealand": "뉴질랜드",
       "romania": "루마니아",
+      "slovenia": "슬로베니아",
       "south-korea": "대한민국",
       "switzerland": "스위스"
     },
@@ -842,6 +851,7 @@
       "arabic": "아랍어",
       "japanese": "일본어",
       "indonesian": "인도네시아어",
+      "croatian": "크로아티아어",
       "greek": "그리스어",
       "hebrew": "히브리어",
       "korean": "한국어",

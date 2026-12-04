@@ -152,6 +152,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -163,6 +164,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -252,6 +254,7 @@
           "english",
           "spanish",
           "polish",
+          "croatian",
           "dutch",
           "greek",
           "italian"
@@ -325,6 +328,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -336,6 +340,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -398,6 +403,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -407,6 +413,7 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -423,7 +430,7 @@
       "menu": "تسويق الأداء",
       "featured": true,
       "icon": "target",
-      "service_count": 3,
+      "service_count": 4,
       "scope_count": 7,
       "solution_count": 2,
       "case_count": 2,
@@ -451,6 +458,7 @@
           "digital-marketing-consulting"
         ],
         "services": [
+          "marketplace-management",
           "cro",
           "ppc",
           "app-user-acquisition"
@@ -487,6 +495,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -497,6 +506,7 @@
           "english",
           "spanish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -576,6 +586,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -587,6 +598,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -604,13 +616,14 @@
       "featured": true,
       "icon": "search-new",
       "service_count": 4,
-      "scope_count": 9,
+      "scope_count": 10,
       "solution_count": 3,
       "case_count": 1,
       "expert_count": 3,
       "facets": {
         "scopes": [
           "technical-seo",
+          "local-seo",
           "seo-research",
           "ppc-audit",
           "google-ads-search",
@@ -673,6 +686,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -684,6 +698,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -700,6 +715,109 @@
           "aso-specialist",
           "marketing-consultant",
           "ppc-specialist"
+        ]
+      }
+    },
+    {
+      "slug": "web-marketing",
+      "url": "/domains/web-marketing",
+      "title": "تسويق المواقع: الأداء وتجربة المستخدم والتحويل",
+      "description": "تسويق المواقع لمواقع سريعة التحميل تحقق التحويل وتتصدر النتائج: تطوير المواقع، والأداء التقني، وتجربة المستخدم، وأسس السيو. اعرفوا المزيد.",
+      "menu": "تسويق المواقع",
+      "featured": true,
+      "icon": "layers",
+      "service_count": 3,
+      "scope_count": 6,
+      "solution_count": 3,
+      "case_count": 1,
+      "expert_count": 2,
+      "facets": {
+        "scopes": [
+          "technical-seo",
+          "seo-research",
+          "local-seo",
+          "content-strategy",
+          "content-writing",
+          "seo-audit"
+        ],
+        "experts": [
+          "dima-gerko",
+          "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "bamboo-ppc-landing-pages"
+        ],
+        "solutions": [
+          "seo-ecommerce",
+          "multilingual-seo",
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "cro",
+          "content",
+          "seo"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malaysia",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "thailand",
+          "uae"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "arabic",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "thai"
+        ],
+        "blog-posts": [
+          "how-ai-chooses-sources",
+          "seo-packages-comparison",
+          "why-seo-matters-in-2026"
+        ],
+        "positions": [
+          "seo-expert",
+          "marketing-consultant"
         ]
       }
     }
@@ -728,6 +846,7 @@
       "local-services-ads": "إعلانات الخدمات المحلية",
       "telegram-ads": "إعلانات تليجرام",
       "technical-seo": "السيو التقني",
+      "local-seo": "السيو المحلي",
       "seo-audit": "تدقيق SEO"
     },
     "experts": {
@@ -747,6 +866,7 @@
       "content": "التسويق بالمحتوى",
       "orm": "ORM",
       "cro": "تحسين معدل التحويل",
+      "marketplace-management": "إدارة منصات البيع",
       "ppc": "PPC",
       "seo": "سيو SEO"
     },
@@ -788,6 +908,7 @@
       "uae": "الإمارات",
       "malaysia": "ماليزيا",
       "romania": "رومانيا",
+      "slovenia": "سلوفينيا",
       "thailand": "تايلاند"
     },
     "languages": {
@@ -798,6 +919,7 @@
       "greek": "اليونانية",
       "italian": "الإيطالية",
       "arabic": "العربية",
+      "croatian": "الكرواتية",
       "indonesian": "الإندونيسية",
       "thai": "التايلاندية"
     },

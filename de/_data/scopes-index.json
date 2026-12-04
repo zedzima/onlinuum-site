@@ -403,6 +403,7 @@
       "facets": {
         "domains": [
           "search-marketing",
+          "web-marketing",
           "growth-marketing",
           "community-marketing",
           "product-marketing",
@@ -435,13 +436,15 @@
           "austria",
           "poland",
           "portugal",
-          "spain"
+          "spain",
+          "slovenia"
         ],
         "languages": [
           "english",
           "german",
           "spanish",
-          "polish"
+          "polish",
+          "croatian"
         ],
         "blog-posts": [
           "seo-content-marketing"
@@ -473,7 +476,8 @@
         "domains": [
           "search-marketing",
           "product-marketing",
-          "brand-marketing"
+          "brand-marketing",
+          "web-marketing"
         ],
         "services": [
           "content",
@@ -489,12 +493,14 @@
           "usa",
           "uk",
           "germany",
-          "france"
+          "france",
+          "slovenia"
         ],
         "languages": [
           "english",
           "german",
-          "spanish"
+          "spanish",
+          "croatian"
         ]
       },
       "case_count": 0,
@@ -549,6 +555,7 @@
           "malaysia",
           "romania",
           "singapore",
+          "slovenia",
           "thailand"
         ],
         "languages": [
@@ -701,6 +708,94 @@
       },
       "case_count": 0,
       "article_count": 0
+    },
+    {
+      "slug": "local-seo",
+      "url": "/scopes/local-seo",
+      "title": "Local SEO: Google-Unternehmensprofil, Einträge, Bewertungen",
+      "description": "Local SEO für jeden Standort: Google-Unternehmensprofil optimieren, Branchenbucheinträge aufbauen, Bewertungen steuern. Audits ab 400 $. Preise ansehen.",
+      "menu": "Lokales SEO",
+      "featured": true,
+      "from_price": 400,
+      "delivery": "one-time",
+      "expert_count": 7,
+      "industry_count": 7,
+      "country_count": 8,
+      "language_count": 7,
+      "task_count": 5,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "web-marketing"
+        ],
+        "experts": [
+          "dima-gerko"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "ecommerce",
+          "automotive",
+          "saas",
+          "fintech",
+          "manufacturing"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malaysia",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "thailand"
+        ],
+        "languages": [
+          "english",
+          "german",
+          "spanish",
+          "polish",
+          "arabic",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian"
+        ],
+        "blog-posts": [
+          "why-seo-matters-in-2026"
+        ],
+        "positions": [
+          "seo-expert",
+          "marketing-consultant"
+        ]
+      },
+      "case_count": 0,
+      "article_count": 1
     },
     {
       "slug": "local-services-ads",
@@ -875,6 +970,7 @@
           "malaysia",
           "romania",
           "singapore",
+          "slovenia",
           "thailand"
         ],
         "languages": [
@@ -908,7 +1004,8 @@
       "task_count": 1,
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "experts": [
           "dima-gerko"
@@ -939,6 +1036,7 @@
           "spain",
           "malaysia",
           "singapore",
+          "slovenia",
           "thailand"
         ],
         "languages": [
@@ -978,6 +1076,7 @@
       "facets": {
         "domains": [
           "search-marketing",
+          "web-marketing",
           "growth-marketing",
           "community-marketing",
           "product-marketing",
@@ -1030,6 +1129,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -1041,6 +1141,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -1124,7 +1225,8 @@
       "task_count": 6,
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "experts": [
           "dima-gerko",
@@ -1173,6 +1275,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -1184,6 +1287,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -1485,6 +1589,7 @@
     "domains": {
       "app-marketing": "App-Marketing",
       "search-marketing": "Suchmaschinenmarketing",
+      "web-marketing": "Web-Marketing",
       "growth-marketing": "Growth-Marketing",
       "community-marketing": "Community-Marketing",
       "product-marketing": "Produktmarketing",
@@ -1537,6 +1642,7 @@
       "south-korea": "Südkorea",
       "sweden": "Schweden",
       "switzerland": "Schweiz",
+      "slovenia": "Slowenien",
       "malaysia": "Malaysia",
       "romania": "Rumänien",
       "thailand": "Thailand"
@@ -1550,6 +1656,7 @@
       "greek": "Griechisch",
       "italian": "Italienisch",
       "arabic": "Arabisch",
+      "croatian": "Kroatisch",
       "indonesian": "Indonesisch",
       "thai": "Thailändisch"
     },
@@ -1570,10 +1677,10 @@
     },
     "blog-posts": {
       "seo-content-marketing": "SEO-Content-Marketing",
+      "why-seo-matters-in-2026": "Warum SEO 2026 wichtig ist",
       "semrush-competitor-analysis": "Konkurrenzanalyse mit Semrush",
       "seo-plan": "SEO-Plan und Zeitrahmen",
-      "seo-packages-comparison": "SEO-Pakete im Vergleich",
-      "why-seo-matters-in-2026": "Warum SEO 2026 wichtig ist"
+      "seo-packages-comparison": "SEO-Pakete im Vergleich"
     },
     "cases": {
       "alvadi": "ALVADI",

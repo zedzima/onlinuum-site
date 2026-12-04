@@ -151,6 +151,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -161,6 +162,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -249,6 +251,7 @@
           "english",
           "spanish",
           "polish",
+          "croatian",
           "dutch",
           "greek",
           "italian"
@@ -322,6 +325,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -332,6 +336,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -394,6 +399,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -402,6 +408,7 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -418,7 +425,7 @@
       "menu": "Marketing de resultados",
       "featured": true,
       "icon": "target",
-      "service_count": 3,
+      "service_count": 4,
       "scope_count": 7,
       "solution_count": 2,
       "case_count": 2,
@@ -446,6 +453,7 @@
           "digital-marketing-consulting"
         ],
         "services": [
+          "marketplace-management",
           "cro",
           "ppc",
           "app-user-acquisition"
@@ -482,6 +490,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -491,6 +500,7 @@
           "english",
           "spanish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -570,6 +580,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -580,6 +591,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -597,13 +609,14 @@
       "featured": true,
       "icon": "search-new",
       "service_count": 4,
-      "scope_count": 9,
+      "scope_count": 10,
       "solution_count": 3,
       "case_count": 1,
       "expert_count": 3,
       "facets": {
         "scopes": [
           "technical-seo",
+          "local-seo",
           "seo-research",
           "ppc-audit",
           "google-ads-search",
@@ -666,6 +679,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -676,6 +690,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -692,6 +707,108 @@
           "aso-specialist",
           "marketing-consultant",
           "ppc-specialist"
+        ]
+      }
+    },
+    {
+      "slug": "web-marketing",
+      "url": "/domains/web-marketing",
+      "title": "Marketing Web: Velocidad, UX y Conversión",
+      "description": "Marketing web para sitios que cargan rápido, convierten y posicionan: desarrollo, WPO y velocidad web, UX y bases de SEO técnico. Descubre más.",
+      "menu": "Marketing web",
+      "featured": true,
+      "icon": "layers",
+      "service_count": 3,
+      "scope_count": 6,
+      "solution_count": 3,
+      "case_count": 1,
+      "expert_count": 2,
+      "facets": {
+        "scopes": [
+          "technical-seo",
+          "seo-research",
+          "local-seo",
+          "content-strategy",
+          "content-writing",
+          "seo-audit"
+        ],
+        "experts": [
+          "dima-gerko",
+          "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "bamboo-ppc-landing-pages"
+        ],
+        "solutions": [
+          "seo-ecommerce",
+          "multilingual-seo",
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "cro",
+          "content",
+          "seo"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malaysia",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "thailand"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "arabic",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "thai"
+        ],
+        "blog-posts": [
+          "how-ai-chooses-sources",
+          "seo-packages-comparison",
+          "why-seo-matters-in-2026"
+        ],
+        "positions": [
+          "seo-expert",
+          "marketing-consultant"
         ]
       }
     }
@@ -720,6 +837,7 @@
       "local-services-ads": "Anuncios de servicios locales",
       "telegram-ads": "Telegram Ads",
       "technical-seo": "SEO técnico",
+      "local-seo": "SEO local",
       "seo-audit": "Auditoría SEO"
     },
     "experts": {
@@ -739,6 +857,7 @@
       "content": "Marketing de contenidos",
       "orm": "Reputación online",
       "cro": "CRO",
+      "marketplace-management": "Gestión de marketplaces",
       "ppc": "PPC",
       "seo": "SEO"
     },
@@ -779,6 +898,7 @@
       "switzerland": "Suiza",
       "malaysia": "Malasia",
       "romania": "Rumanía",
+      "slovenia": "Eslovenia",
       "thailand": "Tailandia"
     },
     "languages": {
@@ -789,6 +909,7 @@
       "greek": "Griego",
       "italian": "Italiano",
       "arabic": "Árabe",
+      "croatian": "Croata",
       "indonesian": "Indonesio",
       "thai": "Tailandés"
     },

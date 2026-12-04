@@ -14,8 +14,8 @@
       "market_speakers_est": 306896549,
       "market_country_count": 16,
       "official_countries_count": 16,
-      "scope_count": 6,
-      "service_count": 6,
+      "scope_count": 7,
+      "service_count": 7,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 3,
@@ -24,6 +24,7 @@
           "search-marketing",
           "growth-marketing",
           "performance-marketing",
+          "web-marketing",
           "product-marketing",
           "brand-marketing",
           "marketing-operations"
@@ -31,6 +32,7 @@
         "scopes": [
           "aso-localization",
           "google-ads-search",
+          "local-seo",
           "ppc-audit",
           "seo-audit",
           "seo-research",
@@ -44,6 +46,7 @@
         "services": [
           "content",
           "cro",
+          "marketplace-management",
           "orm",
           "ppc",
           "seo",
@@ -68,6 +71,72 @@
       }
     },
     {
+      "slug": "croatian",
+      "url": "/languages/croatian",
+      "title": "التسويق باللغة الكرواتية: ترجمة تسويقية وسيو وتوطين",
+      "description": "التسويق باللغة الكرواتية: ترجمة تسويقية ونصوص أصلية وسيو وتوطين، مع إجابة صريحة عمّا يمكن إعادة استخدامه من المحتوى الصربي.",
+      "menu": "الكرواتية",
+      "featured": false,
+      "flag": "",
+      "code": "HR",
+      "native_speakers_l1": "5.5M",
+      "market_speakers_display": "5.5M",
+      "market_speakers_est": 5495948,
+      "market_country_count": 3,
+      "official_countries_count": 3,
+      "scope_count": 4,
+      "service_count": 7,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 3,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "community-marketing",
+          "brand-marketing"
+        ],
+        "scopes": [
+          "content-writing",
+          "content-strategy",
+          "seo-research",
+          "technical-seo"
+        ],
+        "solutions": [
+          "digital-marketing-consulting",
+          "multilingual-seo",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "marketplace-management",
+          "social-media",
+          "orm",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "manufacturing"
+        ],
+        "countries": [
+          "slovenia",
+          "austria",
+          "eu"
+        ],
+        "positions": [
+          "seo-expert"
+        ]
+      }
+    },
+    {
       "slug": "dutch",
       "url": "/languages/dutch",
       "title": "Dutch Marketing: التسويق باللغة الهولندية بخبراء أصليين",
@@ -81,8 +150,8 @@
       "market_speakers_est": 31930799,
       "market_country_count": 3,
       "official_countries_count": 3,
-      "scope_count": 9,
-      "service_count": 8,
+      "scope_count": 10,
+      "service_count": 9,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 3,
@@ -90,6 +159,7 @@
         "domains": [
           "search-marketing",
           "growth-marketing",
+          "web-marketing",
           "performance-marketing",
           "product-marketing",
           "marketing-operations",
@@ -99,6 +169,7 @@
         ],
         "scopes": [
           "technical-seo",
+          "local-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -119,6 +190,7 @@
         "services": [
           "content",
           "cro",
+          "marketplace-management",
           "social-media",
           "aso",
           "orm",
@@ -159,8 +231,8 @@
       "market_speakers_est": 1667436551,
       "market_country_count": 69,
       "official_countries_count": 69,
-      "scope_count": 23,
-      "service_count": 8,
+      "scope_count": 24,
+      "service_count": 9,
       "expert_count": 3,
       "case_count": 1,
       "solution_count": 3,
@@ -168,6 +240,7 @@
         "domains": [
           "search-marketing",
           "growth-marketing",
+          "web-marketing",
           "performance-marketing",
           "product-marketing",
           "marketing-operations",
@@ -177,6 +250,7 @@
         ],
         "scopes": [
           "technical-seo",
+          "local-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -216,6 +290,7 @@
         "services": [
           "content",
           "cro",
+          "marketplace-management",
           "social-media",
           "aso",
           "orm",
@@ -257,6 +332,7 @@
           "czechia",
           "portugal",
           "bulgaria",
+          "slovenia",
           "estonia",
           "eu"
         ],
@@ -289,8 +365,8 @@
       "market_speakers_est": 11610993,
       "market_country_count": 2,
       "official_countries_count": 2,
-      "scope_count": 9,
-      "service_count": 8,
+      "scope_count": 10,
+      "service_count": 9,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 3,
@@ -298,6 +374,7 @@
         "domains": [
           "search-marketing",
           "growth-marketing",
+          "web-marketing",
           "performance-marketing",
           "product-marketing",
           "marketing-operations",
@@ -307,6 +384,7 @@
         ],
         "scopes": [
           "technical-seo",
+          "local-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -327,6 +405,7 @@
         "services": [
           "content",
           "cro",
+          "marketplace-management",
           "social-media",
           "aso",
           "orm",
@@ -392,8 +471,8 @@
       "market_speakers_est": 180519583,
       "market_country_count": 2,
       "official_countries_count": 2,
-      "scope_count": 6,
-      "service_count": 6,
+      "scope_count": 7,
+      "service_count": 7,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 3,
@@ -401,6 +480,7 @@
         "domains": [
           "search-marketing",
           "growth-marketing",
+          "web-marketing",
           "performance-marketing",
           "product-marketing",
           "marketing-operations",
@@ -408,6 +488,7 @@
         ],
         "scopes": [
           "technical-seo",
+          "local-seo",
           "seo-research",
           "google-ads-search",
           "google-shopping",
@@ -422,6 +503,7 @@
         "services": [
           "content",
           "cro",
+          "marketplace-management",
           "orm",
           "social-media",
           "seo",
@@ -455,8 +537,8 @@
       "market_speakers_est": 68523540,
       "market_country_count": 9,
       "official_countries_count": 9,
-      "scope_count": 9,
-      "service_count": 8,
+      "scope_count": 10,
+      "service_count": 9,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 3,
@@ -464,6 +546,7 @@
         "domains": [
           "search-marketing",
           "growth-marketing",
+          "web-marketing",
           "performance-marketing",
           "product-marketing",
           "marketing-operations",
@@ -473,6 +556,7 @@
         ],
         "scopes": [
           "technical-seo",
+          "local-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -493,6 +577,7 @@
         "services": [
           "content",
           "cro",
+          "marketplace-management",
           "social-media",
           "aso",
           "orm",
@@ -593,7 +678,7 @@
       "market_speakers_est": 40931734,
       "market_country_count": 4,
       "official_countries_count": 4,
-      "scope_count": 12,
+      "scope_count": 13,
       "service_count": 4,
       "expert_count": 0,
       "case_count": 0,
@@ -602,6 +687,7 @@
         "domains": [
           "search-marketing",
           "growth-marketing",
+          "web-marketing",
           "community-marketing",
           "product-marketing",
           "brand-marketing",
@@ -610,6 +696,7 @@
         "scopes": [
           "technical-seo",
           "seo-research",
+          "local-seo",
           "aso-optimization",
           "aso-localization",
           "apple-search-ads",
@@ -672,7 +759,7 @@
       "market_speakers_est": 485723043,
       "market_country_count": 24,
       "official_countries_count": 24,
-      "scope_count": 16,
+      "scope_count": 17,
       "service_count": 5,
       "expert_count": 1,
       "case_count": 0,
@@ -681,6 +768,7 @@
         "domains": [
           "search-marketing",
           "growth-marketing",
+          "web-marketing",
           "community-marketing",
           "product-marketing",
           "brand-marketing",
@@ -689,6 +777,7 @@
         ],
         "scopes": [
           "technical-seo",
+          "local-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -767,7 +856,7 @@
       "market_country_count": 1,
       "official_countries_count": 1,
       "scope_count": 5,
-      "service_count": 5,
+      "service_count": 6,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 3,
@@ -775,6 +864,7 @@
         "domains": [
           "search-marketing",
           "growth-marketing",
+          "web-marketing",
           "performance-marketing",
           "product-marketing",
           "marketing-operations",
@@ -795,6 +885,7 @@
         "services": [
           "content",
           "cro",
+          "marketplace-management",
           "social-media",
           "seo",
           "ppc"
@@ -818,6 +909,7 @@
       "search-marketing": "التسويق عبر محركات البحث",
       "growth-marketing": "تسويق النمو",
       "performance-marketing": "تسويق الأداء",
+      "web-marketing": "تسويق المواقع",
       "product-marketing": "تسويق المنتجات",
       "brand-marketing": "تسويق العلامة التجارية",
       "marketing-operations": "عمليات التسويق",
@@ -827,18 +919,19 @@
     "scopes": {
       "aso-localization": "توطين ASO",
       "google-ads-search": "إعلانات جوجل للبحث",
+      "local-seo": "السيو المحلي",
       "ppc-audit": "تدقيق PPC",
       "seo-audit": "تدقيق SEO",
       "seo-research": "أبحاث السيو",
       "technical-seo": "السيو التقني",
+      "content-writing": "كتابة المحتوى",
+      "content-strategy": "استراتيجية المحتوى",
       "aso-optimization": "تحسين ASO",
       "apple-search-ads": "Apple Search Ads",
       "google-app-campaigns": "حملات التطبيقات في Google",
       "paid-social-for-apps": "إعلانات التواصل للتطبيقات",
       "app-store-cro": "App Store CRO",
       "app-retention": "الاحتفاظ بمستخدمي التطبيقات",
-      "content-strategy": "استراتيجية المحتوى",
-      "content-writing": "كتابة المحتوى",
       "google-shopping": "Google Shopping",
       "local-services-ads": "إعلانات الخدمات المحلية",
       "social-media-audit-strategy": "تدقيق السوشيال ميديا واستراتيجيتها",
@@ -857,6 +950,7 @@
     "services": {
       "content": "التسويق بالمحتوى",
       "cro": "تحسين معدل التحويل",
+      "marketplace-management": "إدارة منصات البيع",
       "orm": "ORM",
       "ppc": "PPC",
       "seo": "سيو SEO",
@@ -875,9 +969,11 @@
       "uae": "الإمارات",
       "israel": "إسرائيل",
       "canada": "كندا",
+      "slovenia": "سلوفينيا",
+      "austria": "النمسا",
+      "eu": "الاتحاد الأوروبي",
       "netherlands": "هولندا",
       "belgium": "بلجيكا",
-      "eu": "الاتحاد الأوروبي",
       "usa": "الولايات المتحدة",
       "uk": "المملكة المتحدة",
       "france": "فرنسا",
@@ -887,7 +983,6 @@
       "spain": "إسبانيا",
       "sweden": "السويد",
       "malaysia": "ماليزيا",
-      "austria": "النمسا",
       "romania": "رومانيا",
       "singapore": "سنغافورة",
       "greece": "اليونان",

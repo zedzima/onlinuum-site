@@ -271,10 +271,12 @@
         "domains": [
           "growth-marketing",
           "search-marketing",
-          "performance-marketing"
+          "performance-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
+          "local-seo",
           "content-strategy",
           "aso-localization",
           "telegram-ads"
@@ -519,11 +521,13 @@
       },
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "seo-audit"
         ],
@@ -572,6 +576,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -584,6 +589,7 @@
           "polish",
           "japanese",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "hebrew",
@@ -762,6 +768,7 @@
       "growth-marketing": "Growth Marketing (Büyüme)",
       "brand-marketing": "Marka Pazarlaması",
       "performance-marketing": "Performans Pazarlama",
+      "web-marketing": "Web Pazarlama",
       "community-marketing": "Topluluk Pazarlaması"
     },
     "scopes": {
@@ -773,6 +780,7 @@
       "google-app-campaigns": "Google App Campaigns (UAC)",
       "paid-social-for-apps": "Uygulamalar için Ücretli Sosyal Medya",
       "seo-research": "SEO Araştırması",
+      "local-seo": "Yerel SEO",
       "content-strategy": "İçerik Stratejisi",
       "telegram-ads": "Telegram Reklamları",
       "ppc-audit": "Reklam Analizi",
@@ -837,6 +845,7 @@
       "israel": "İsrail",
       "new-zealand": "Yeni Zelanda",
       "romania": "Romanya",
+      "slovenia": "Slovenya",
       "south-korea": "Güney Kore",
       "switzerland": "İsviçre"
     },
@@ -850,6 +859,7 @@
       "turkish": "Türkçe",
       "japanese": "Japonca",
       "indonesian": "Endonezce",
+      "croatian": "Hırvatça",
       "greek": "Yunanca",
       "hebrew": "İbranice",
       "korean": "Korece",

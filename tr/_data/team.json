@@ -29,7 +29,8 @@
       "article_count": 0,
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
@@ -101,6 +102,7 @@
       "facets": {
         "domains": [
           "search-marketing",
+          "web-marketing",
           "growth-marketing",
           "marketing-operations",
           "performance-marketing",
@@ -112,6 +114,7 @@
         "scopes": [
           "seo-research",
           "technical-seo",
+          "local-seo",
           "app-retention",
           "app-store-cro",
           "apple-search-ads",
@@ -239,6 +242,7 @@
           "seo-ecommerce"
         ],
         "services": [
+          "marketplace-management",
           "ppc"
         ],
         "industries": [
@@ -285,6 +289,7 @@
   "labels": {
     "domains": {
       "search-marketing": "Arama Motoru Pazarlaması",
+      "web-marketing": "Web Pazarlama",
       "growth-marketing": "Growth Marketing (Büyüme)",
       "marketing-operations": "Pazarlama Operasyonları",
       "performance-marketing": "Performans Pazarlama",
@@ -296,6 +301,7 @@
     "scopes": {
       "seo-research": "SEO Araştırması",
       "technical-seo": "Teknik SEO",
+      "local-seo": "Yerel SEO",
       "app-retention": "Kullanıcı Elde Tutma",
       "app-store-cro": "App Store CRO",
       "apple-search-ads": "Apple Search Ads",
@@ -321,7 +327,8 @@
       "seo": "SEO Hizmeti",
       "ppc": "Performans Pazarlama",
       "app-user-acquisition": "Uygulamalar İçin User Acquisition",
-      "aso": "ASO Hizmeti"
+      "aso": "ASO Hizmeti",
+      "marketplace-management": "Pazaryeri Yönetimi"
     },
     "industries": {
       "ecommerce": "E-ticaret",

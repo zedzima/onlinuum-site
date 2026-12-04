@@ -101,7 +101,8 @@
       },
       "facets": {
         "domains": [
-          "performance-marketing"
+          "performance-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "google-ads-search"
@@ -127,7 +128,8 @@
   "labels": {
     "domains": {
       "performance-marketing": "שיווק ביצועים",
-      "search-marketing": "שיווק במנועי חיפוש"
+      "search-marketing": "שיווק במנועי חיפוש",
+      "web-marketing": "שיווק אתרים"
     },
     "scopes": {
       "google-ads-search": "קמפיין חיפוש בגוגל"

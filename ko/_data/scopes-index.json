@@ -393,6 +393,7 @@
       "facets": {
         "domains": [
           "search-marketing",
+          "web-marketing",
           "growth-marketing",
           "community-marketing",
           "product-marketing",
@@ -424,12 +425,14 @@
           "austria",
           "poland",
           "portugal",
-          "spain"
+          "spain",
+          "slovenia"
         ],
         "languages": [
           "english",
           "spanish",
-          "polish"
+          "polish",
+          "croatian"
         ],
         "blog-posts": [
           "seo-content-marketing"
@@ -461,7 +464,8 @@
         "domains": [
           "search-marketing",
           "product-marketing",
-          "brand-marketing"
+          "brand-marketing",
+          "web-marketing"
         ],
         "services": [
           "content",
@@ -476,11 +480,13 @@
         "countries": [
           "usa",
           "uk",
-          "france"
+          "france",
+          "slovenia"
         ],
         "languages": [
           "english",
-          "spanish"
+          "spanish",
+          "croatian"
         ]
       },
       "case_count": 0,
@@ -534,6 +540,7 @@
           "malaysia",
           "romania",
           "singapore",
+          "slovenia",
           "thailand"
         ],
         "languages": [
@@ -681,6 +688,92 @@
       },
       "case_count": 0,
       "article_count": 0
+    },
+    {
+      "slug": "local-seo",
+      "url": "/scopes/local-seo",
+      "title": "로컬 SEO 서비스: 구글 비즈니스 프로필, 리뷰, 지역 등록",
+      "description": "로컬 SEO 서비스: 구글 비즈니스 프로필 최적화, 구글 지도 등록과 지역 디렉터리 등록, 리뷰 관리. 점검 $400부터. 비용을 확인하십시오.",
+      "menu": "로컬 SEO",
+      "featured": true,
+      "from_price": 400,
+      "delivery": "one-time",
+      "expert_count": 7,
+      "industry_count": 7,
+      "country_count": 8,
+      "language_count": 7,
+      "task_count": 5,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "web-marketing"
+        ],
+        "experts": [
+          "dima-gerko"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "ecommerce",
+          "automotive",
+          "saas",
+          "fintech",
+          "manufacturing"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malaysia",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "thailand"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "arabic",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian"
+        ],
+        "blog-posts": [
+          "why-seo-matters-in-2026"
+        ],
+        "positions": [
+          "seo-expert",
+          "marketing-consultant"
+        ]
+      },
+      "case_count": 0,
+      "article_count": 1
     },
     {
       "slug": "local-services-ads",
@@ -850,6 +943,7 @@
           "malaysia",
           "romania",
           "singapore",
+          "slovenia",
           "thailand"
         ],
         "languages": [
@@ -882,7 +976,8 @@
       "task_count": 1,
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "experts": [
           "dima-gerko"
@@ -912,6 +1007,7 @@
           "spain",
           "malaysia",
           "singapore",
+          "slovenia",
           "thailand"
         ],
         "languages": [
@@ -950,6 +1046,7 @@
       "facets": {
         "domains": [
           "search-marketing",
+          "web-marketing",
           "growth-marketing",
           "community-marketing",
           "product-marketing",
@@ -1001,6 +1098,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -1011,6 +1109,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -1092,7 +1191,8 @@
       "task_count": 6,
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "experts": [
           "dima-gerko",
@@ -1140,6 +1240,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -1150,6 +1251,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -1440,6 +1542,7 @@
     "domains": {
       "app-marketing": "앱 마케팅",
       "search-marketing": "검색엔진 마케팅",
+      "web-marketing": "웹 마케팅",
       "growth-marketing": "그로스 마케팅",
       "community-marketing": "커뮤니티 마케팅",
       "product-marketing": "프로덕트 마케팅",
@@ -1491,6 +1594,7 @@
       "south-korea": "대한민국",
       "sweden": "스웨덴",
       "switzerland": "스위스",
+      "slovenia": "슬로베니아",
       "malaysia": "말레이시아",
       "romania": "루마니아",
       "thailand": "태국"
@@ -1503,6 +1607,7 @@
       "greek": "그리스어",
       "italian": "이탈리아어",
       "arabic": "아랍어",
+      "croatian": "크로아티아어",
       "indonesian": "인도네시아어",
       "thai": "태국어"
     },
@@ -1523,10 +1628,10 @@
     },
     "blog-posts": {
       "seo-content-marketing": "콘텐츠 SEO",
+      "why-seo-matters-in-2026": "2026년 SEO가 중요한 이유",
       "semrush-competitor-analysis": "Semrush 경쟁사 분석",
       "seo-plan": "SEO 계획과 기간",
-      "seo-packages-comparison": "SEO 패키지 비교",
-      "why-seo-matters-in-2026": "2026년 SEO가 중요한 이유"
+      "seo-packages-comparison": "SEO 패키지 비교"
     },
     "cases": {
       "alvadi": "ALVADI",

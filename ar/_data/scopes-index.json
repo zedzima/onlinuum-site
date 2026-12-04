@@ -396,6 +396,7 @@
       "facets": {
         "domains": [
           "search-marketing",
+          "web-marketing",
           "growth-marketing",
           "community-marketing",
           "product-marketing",
@@ -427,12 +428,14 @@
           "austria",
           "poland",
           "portugal",
-          "spain"
+          "spain",
+          "slovenia"
         ],
         "languages": [
           "english",
           "spanish",
-          "polish"
+          "polish",
+          "croatian"
         ],
         "blog-posts": [
           "seo-content-marketing"
@@ -464,7 +467,8 @@
         "domains": [
           "search-marketing",
           "product-marketing",
-          "brand-marketing"
+          "brand-marketing",
+          "web-marketing"
         ],
         "services": [
           "content",
@@ -479,11 +483,13 @@
         "countries": [
           "usa",
           "uk",
-          "france"
+          "france",
+          "slovenia"
         ],
         "languages": [
           "english",
-          "spanish"
+          "spanish",
+          "croatian"
         ]
       },
       "case_count": 0,
@@ -537,6 +543,7 @@
           "malaysia",
           "romania",
           "singapore",
+          "slovenia",
           "thailand",
           "uae"
         ],
@@ -686,6 +693,93 @@
       },
       "case_count": 0,
       "article_count": 0
+    },
+    {
+      "slug": "local-seo",
+      "url": "/scopes/local-seo",
+      "title": "Local SEO: تحسين Google Business Profile وإدارة التقييمات",
+      "description": "Local SEO services: تحسين Google Business Profile، وبناء الإدراجات المحلية، وإدارة التقييمات. تدقيق السيو المحلي من $400. اطلعوا على الأسعار.",
+      "menu": "السيو المحلي",
+      "featured": true,
+      "from_price": 400,
+      "delivery": "one-time",
+      "expert_count": 7,
+      "industry_count": 7,
+      "country_count": 8,
+      "language_count": 7,
+      "task_count": 5,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "web-marketing"
+        ],
+        "experts": [
+          "dima-gerko"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "ecommerce",
+          "automotive",
+          "saas",
+          "fintech",
+          "manufacturing"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malaysia",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "thailand",
+          "uae"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "polish",
+          "arabic",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian"
+        ],
+        "blog-posts": [
+          "why-seo-matters-in-2026"
+        ],
+        "positions": [
+          "seo-expert",
+          "marketing-consultant"
+        ]
+      },
+      "case_count": 0,
+      "article_count": 1
     },
     {
       "slug": "local-services-ads",
@@ -855,6 +949,7 @@
           "malaysia",
           "romania",
           "singapore",
+          "slovenia",
           "thailand",
           "uae"
         ],
@@ -888,7 +983,8 @@
       "task_count": 1,
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "experts": [
           "dima-gerko"
@@ -918,6 +1014,7 @@
           "spain",
           "malaysia",
           "singapore",
+          "slovenia",
           "thailand",
           "uae"
         ],
@@ -957,6 +1054,7 @@
       "facets": {
         "domains": [
           "search-marketing",
+          "web-marketing",
           "growth-marketing",
           "community-marketing",
           "product-marketing",
@@ -1008,6 +1106,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -1019,6 +1118,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -1101,7 +1201,8 @@
       "task_count": 6,
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "experts": [
           "dima-gerko",
@@ -1149,6 +1250,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -1160,6 +1262,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -1450,6 +1553,7 @@
     "domains": {
       "app-marketing": "تسويق التطبيقات",
       "search-marketing": "التسويق عبر محركات البحث",
+      "web-marketing": "تسويق المواقع",
       "growth-marketing": "تسويق النمو",
       "community-marketing": "التسويق المجتمعي",
       "product-marketing": "تسويق المنتجات",
@@ -1502,6 +1606,7 @@
       "sweden": "السويد",
       "switzerland": "سويسرا",
       "uae": "الإمارات",
+      "slovenia": "سلوفينيا",
       "malaysia": "ماليزيا",
       "romania": "رومانيا",
       "thailand": "تايلاند"
@@ -1514,6 +1619,7 @@
       "greek": "اليونانية",
       "italian": "الإيطالية",
       "arabic": "العربية",
+      "croatian": "الكرواتية",
       "indonesian": "الإندونيسية",
       "thai": "التايلاندية"
     },
@@ -1534,10 +1640,10 @@
     },
     "blog-posts": {
       "seo-content-marketing": "تسويق محتوى SEO",
+      "why-seo-matters-in-2026": "أهمية السيو في 2026",
       "semrush-competitor-analysis": "تحليل المنافسين في Semrush",
       "seo-plan": "خطة SEO ومدتها",
-      "seo-packages-comparison": "مقارنة باقات السيو",
-      "why-seo-matters-in-2026": "أهمية السيو في 2026"
+      "seo-packages-comparison": "مقارنة باقات السيو"
     },
     "cases": {
       "alvadi": "ALVADI",

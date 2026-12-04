@@ -185,14 +185,16 @@
         "search-marketing",
         "community-marketing",
         "product-marketing",
-        "brand-marketing"
+        "brand-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
           "search-marketing",
           "community-marketing",
           "product-marketing",
-          "brand-marketing"
+          "brand-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
@@ -242,6 +244,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -253,6 +256,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -286,13 +290,15 @@
       "domains": [
         "growth-marketing",
         "performance-marketing",
-        "product-marketing"
+        "product-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
           "growth-marketing",
           "performance-marketing",
-          "product-marketing"
+          "product-marketing",
+          "web-marketing"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -324,6 +330,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -333,6 +340,80 @@
           "english",
           "german",
           "arabic",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "thai"
+        ]
+      }
+    },
+    {
+      "slug": "marketplace-management",
+      "url": "/services/marketplace-management",
+      "title": "Marketplace Management für Amazon und eBay",
+      "description": "Marketplace Management für Amazon, eBay und Multichannel-Shops: Listing-Optimierung, Werbung und Bestandsstrategie. Jetzt Marktplatz-Audit anfragen.",
+      "menu": "Marketplace-Management",
+      "featured": false,
+      "scope_count": 0,
+      "expert_count": 1,
+      "starting_price": 600.0,
+      "from_price": 600.0,
+      "industry_count": 2,
+      "country_count": 4,
+      "language_count": 3,
+      "domains": [
+        "performance-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "performance-marketing"
+        ],
+        "experts": [
+          "vitali-bakun"
+        ],
+        "solutions": [
+          "seo-ecommerce"
+        ],
+        "industries": [
+          "ecommerce"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "germany",
+          "france",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malaysia",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "thailand"
+        ],
+        "languages": [
+          "english",
+          "german",
+          "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -391,6 +472,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -400,6 +482,7 @@
           "english",
           "german",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -481,6 +564,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -491,6 +575,7 @@
           "german",
           "spanish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -511,7 +596,7 @@
       "description": "SEO-Agentur mit festem Leistungsumfang: technisches SEO, Content und mehrsprachiges Wachstum. Audit ab 1.190 $, Programme ab 1.990 $ pro Zyklus.",
       "menu": "SEO-Leistungen",
       "featured": true,
-      "scope_count": 5,
+      "scope_count": 6,
       "expert_count": 2,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -519,16 +604,19 @@
       "country_count": 8,
       "language_count": 7,
       "domains": [
-        "search-marketing"
+        "search-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-audit",
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "content-writing"
         ],
@@ -576,6 +664,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -587,6 +676,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -663,6 +753,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -672,6 +763,7 @@
           "english",
           "german",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -692,6 +784,7 @@
       "community-marketing": "Community-Marketing",
       "product-marketing": "Produktmarketing",
       "brand-marketing": "Markenmarketing",
+      "web-marketing": "Web-Marketing",
       "growth-marketing": "Growth-Marketing"
     },
     "scopes": {
@@ -710,6 +803,7 @@
       "local-services-ads": "Local Services Ads Betreuung",
       "seo-audit": "SEO-Audit",
       "technical-seo": "Technisches SEO",
+      "local-seo": "Lokales SEO",
       "social-media-audit-strategy": "Social-Media-Audit und -Strategie",
       "telegram-channel-placements": "Platzierungen in Telegram-Kanälen",
       "telegram-ads": "Telegram-Werbung",
@@ -763,6 +857,7 @@
       "switzerland": "Schweiz",
       "malaysia": "Malaysia",
       "romania": "Rumänien",
+      "slovenia": "Slowenien",
       "thailand": "Thailand"
     },
     "languages": {
@@ -774,6 +869,7 @@
       "greek": "Griechisch",
       "italian": "Italienisch",
       "arabic": "Arabisch",
+      "croatian": "Kroatisch",
       "indonesian": "Indonesisch",
       "thai": "Thailändisch"
     },

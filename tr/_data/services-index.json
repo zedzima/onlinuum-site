@@ -181,14 +181,16 @@
         "search-marketing",
         "community-marketing",
         "product-marketing",
-        "brand-marketing"
+        "brand-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
           "search-marketing",
           "community-marketing",
           "product-marketing",
-          "brand-marketing"
+          "brand-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
@@ -237,6 +239,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -248,6 +251,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -282,13 +286,15 @@
       "domains": [
         "growth-marketing",
         "performance-marketing",
-        "product-marketing"
+        "product-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
           "growth-marketing",
           "performance-marketing",
-          "product-marketing"
+          "product-marketing",
+          "web-marketing"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -319,6 +325,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -328,6 +335,80 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "thai",
+          "turkish"
+        ]
+      }
+    },
+    {
+      "slug": "marketplace-management",
+      "url": "/services/marketplace-management",
+      "title": "Pazaryeri Yönetimi Hizmeti: Amazon ve eBay",
+      "description": "Amazon, eBay ve çok kanallı mağazalar için pazaryeri yönetimi: listeleme optimizasyonu, reklam ve stok stratejisi. Pazaryeri analizi isteyin.",
+      "menu": "Pazaryeri Yönetimi",
+      "featured": false,
+      "scope_count": 0,
+      "expert_count": 1,
+      "starting_price": 600.0,
+      "from_price": 600.0,
+      "industry_count": 2,
+      "country_count": 4,
+      "language_count": 3,
+      "domains": [
+        "performance-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "performance-marketing"
+        ],
+        "experts": [
+          "vitali-bakun"
+        ],
+        "solutions": [
+          "seo-ecommerce"
+        ],
+        "industries": [
+          "ecommerce"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "france",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malaysia",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "thailand",
+          "turkey"
+        ],
+        "languages": [
+          "english",
+          "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -386,6 +467,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -395,6 +477,7 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -476,6 +559,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -486,6 +570,7 @@
           "english",
           "spanish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -507,7 +592,7 @@
       "description": "Paketlenmiş SEO hizmeti: teknik, içerik ve çok dilli büyüme. 1.190 $'dan analiz, döngü başına 1.990 $'dan sabit fiyatlı teslim programları.",
       "menu": "SEO Hizmeti",
       "featured": true,
-      "scope_count": 5,
+      "scope_count": 6,
       "expert_count": 2,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -515,16 +600,19 @@
       "country_count": 8,
       "language_count": 7,
       "domains": [
-        "search-marketing"
+        "search-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-audit",
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "content-writing"
         ],
@@ -571,6 +659,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -582,6 +671,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -658,6 +748,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -666,6 +757,7 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -686,6 +778,7 @@
       "community-marketing": "Topluluk Pazarlaması",
       "product-marketing": "Ürün Pazarlaması",
       "brand-marketing": "Marka Pazarlaması",
+      "web-marketing": "Web Pazarlama",
       "growth-marketing": "Growth Marketing (Büyüme)"
     },
     "scopes": {
@@ -704,6 +797,7 @@
       "local-services-ads": "Local Services Ads (LSA)",
       "seo-audit": "SEO Analizi",
       "technical-seo": "Teknik SEO",
+      "local-seo": "Yerel SEO",
       "social-media-audit-strategy": "Sosyal Medya Analizi ve Strateji",
       "telegram-channel-placements": "Telegram Kanal Yerleşimleri",
       "telegram-ads": "Telegram Reklamları",
@@ -756,6 +850,7 @@
       "switzerland": "İsviçre",
       "malaysia": "Malezya",
       "romania": "Romanya",
+      "slovenia": "Slovenya",
       "thailand": "Tayland",
       "turkey": "Türkiye"
     },
@@ -767,6 +862,7 @@
       "greek": "Yunanca",
       "italian": "İtalyanca",
       "arabic": "Arapça",
+      "croatian": "Hırvatça",
       "indonesian": "Endonezce",
       "thai": "Tayca",
       "turkish": "Türkçe"

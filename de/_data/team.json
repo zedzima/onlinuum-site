@@ -29,7 +29,8 @@
       "article_count": 0,
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
@@ -99,6 +100,7 @@
       "facets": {
         "domains": [
           "search-marketing",
+          "web-marketing",
           "growth-marketing",
           "marketing-operations",
           "performance-marketing",
@@ -110,6 +112,7 @@
         "scopes": [
           "seo-research",
           "technical-seo",
+          "local-seo",
           "app-retention",
           "app-store-cro",
           "apple-search-ads",
@@ -237,6 +240,7 @@
           "seo-ecommerce"
         ],
         "services": [
+          "marketplace-management",
           "ppc"
         ],
         "industries": [
@@ -285,6 +289,7 @@
   "labels": {
     "domains": {
       "search-marketing": "Suchmaschinenmarketing",
+      "web-marketing": "Web-Marketing",
       "growth-marketing": "Growth-Marketing",
       "marketing-operations": "Marketing-Operations",
       "performance-marketing": "Performance-Marketing",
@@ -296,6 +301,7 @@
     "scopes": {
       "seo-research": "SEO-Recherche",
       "technical-seo": "Technisches SEO",
+      "local-seo": "Lokales SEO",
       "app-retention": "App-Retention",
       "app-store-cro": "App-Store-CRO",
       "apple-search-ads": "Apple Search Ads",
@@ -321,7 +327,8 @@
       "seo": "SEO-Leistungen",
       "ppc": "Google Ads",
       "app-user-acquisition": "User Acquisition für Apps",
-      "aso": "App-Store-Optimierung"
+      "aso": "App-Store-Optimierung",
+      "marketplace-management": "Marketplace-Management"
     },
     "industries": {
       "ecommerce": "E-Commerce",

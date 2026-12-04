@@ -271,10 +271,12 @@
         "domains": [
           "growth-marketing",
           "search-marketing",
-          "performance-marketing"
+          "performance-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
+          "local-seo",
           "content-strategy",
           "aso-localization",
           "telegram-ads"
@@ -517,11 +519,13 @@
       },
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "seo-audit"
         ],
@@ -570,6 +574,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -581,6 +586,7 @@
           "polish",
           "japanese",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "hebrew",
@@ -756,6 +762,7 @@
       "growth-marketing": "שיווק צמיחה",
       "brand-marketing": "שיווק מותג",
       "performance-marketing": "שיווק ביצועים",
+      "web-marketing": "שיווק אתרים",
       "community-marketing": "ניהול קהילה"
     },
     "scopes": {
@@ -767,6 +774,7 @@
       "google-app-campaigns": "קמפייני אפליקציות בגוגל",
       "paid-social-for-apps": "רשתות חברתיות ממומנות לאפליקציות",
       "seo-research": "מחקר SEO",
+      "local-seo": "קידום אתרים מקומי",
       "content-strategy": "אסטרטגיית תוכן",
       "telegram-ads": "פרסום בטלגרם",
       "ppc-audit": "אודיט PPC",
@@ -830,6 +838,7 @@
       "israel": "ישראל",
       "new-zealand": "ניו זילנד",
       "romania": "רומניה",
+      "slovenia": "סלובניה",
       "south-korea": "דרום קוריאה",
       "switzerland": "שווייץ"
     },
@@ -842,6 +851,7 @@
       "arabic": "ערבית",
       "japanese": "יפנית",
       "indonesian": "אינדונזית",
+      "croatian": "קרואטית",
       "greek": "יוונית",
       "hebrew": "עברית",
       "korean": "קוריאנית",

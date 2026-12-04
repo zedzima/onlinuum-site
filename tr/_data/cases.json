@@ -101,7 +101,8 @@
       },
       "facets": {
         "domains": [
-          "performance-marketing"
+          "performance-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "google-ads-search"
@@ -127,7 +128,8 @@
   "labels": {
     "domains": {
       "performance-marketing": "Performans Pazarlama",
-      "search-marketing": "Arama Motoru Pazarlaması"
+      "search-marketing": "Arama Motoru Pazarlaması",
+      "web-marketing": "Web Pazarlama"
     },
     "scopes": {
       "google-ads-search": "Google Ads Arama Ağı"

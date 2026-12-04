@@ -271,10 +271,12 @@
         "domains": [
           "growth-marketing",
           "search-marketing",
-          "performance-marketing"
+          "performance-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
+          "local-seo",
           "content-strategy",
           "aso-localization",
           "telegram-ads"
@@ -517,11 +519,13 @@
       },
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "seo-audit"
         ],
@@ -570,6 +574,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -581,6 +586,7 @@
           "polish",
           "japanese",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "hebrew",
@@ -756,6 +762,7 @@
       "growth-marketing": "Growth marketing",
       "brand-marketing": "Marketing del brand",
       "performance-marketing": "Performance marketing",
+      "web-marketing": "Web marketing",
       "community-marketing": "Marketing della community"
     },
     "scopes": {
@@ -767,6 +774,7 @@
       "google-app-campaigns": "Gestione Google App Campaigns",
       "paid-social-for-apps": "Social a pagamento per le app",
       "seo-research": "Ricerca SEO",
+      "local-seo": "SEO locale",
       "content-strategy": "Content strategy",
       "telegram-ads": "Campagne Telegram Ads",
       "ppc-audit": "Audit PPC",
@@ -830,6 +838,7 @@
       "israel": "Israele",
       "new-zealand": "Nuova Zelanda",
       "romania": "Romania",
+      "slovenia": "Slovenia",
       "south-korea": "Corea del Sud",
       "switzerland": "Svizzera"
     },
@@ -842,6 +851,7 @@
       "arabic": "Arabo",
       "japanese": "Giapponese",
       "indonesian": "Indonesiano",
+      "croatian": "Croato",
       "greek": "Greco",
       "hebrew": "Ebraico",
       "korean": "Coreano",

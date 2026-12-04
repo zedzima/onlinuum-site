@@ -181,14 +181,16 @@
         "search-marketing",
         "community-marketing",
         "product-marketing",
-        "brand-marketing"
+        "brand-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
           "search-marketing",
           "community-marketing",
           "product-marketing",
-          "brand-marketing"
+          "brand-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
@@ -237,6 +239,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -247,6 +250,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -280,13 +284,15 @@
       "domains": [
         "growth-marketing",
         "performance-marketing",
-        "product-marketing"
+        "product-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
           "growth-marketing",
           "performance-marketing",
-          "product-marketing"
+          "product-marketing",
+          "web-marketing"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -317,6 +323,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -325,6 +332,78 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "thai"
+        ]
+      }
+    },
+    {
+      "slug": "marketplace-management",
+      "url": "/services/marketplace-management",
+      "title": "아마존 대행과 마켓플레이스 운영: Amazon·eBay",
+      "description": "Amazon, eBay, 멀티채널 스토어를 위한 아마존 대행과 마켓플레이스 운영: 상품 등록 최적화, 광고, 재고 전략. 마켓플레이스 점검을 받아 보십시오.",
+      "menu": "마켓플레이스 운영",
+      "featured": false,
+      "scope_count": 0,
+      "expert_count": 1,
+      "starting_price": 600.0,
+      "from_price": 600.0,
+      "industry_count": 2,
+      "country_count": 4,
+      "language_count": 3,
+      "domains": [
+        "performance-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "performance-marketing"
+        ],
+        "experts": [
+          "vitali-bakun"
+        ],
+        "solutions": [
+          "seo-ecommerce"
+        ],
+        "industries": [
+          "ecommerce"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "france",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malaysia",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "thailand"
+        ],
+        "languages": [
+          "english",
+          "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -382,6 +461,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -390,6 +470,7 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -470,6 +551,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -479,6 +561,7 @@
           "english",
           "spanish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -499,7 +582,7 @@
       "description": "상품화된 SEO 대행사 서비스. 기술, 콘텐츠, 해외 시장 성장을 한 체계로 다룹니다. 점검 $1,190부터, 고정 가격 실행 프로그램은 사이클당 $1,990부터.",
       "menu": "SEO 대행",
       "featured": true,
-      "scope_count": 5,
+      "scope_count": 6,
       "expert_count": 2,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -507,16 +590,19 @@
       "country_count": 8,
       "language_count": 7,
       "domains": [
-        "search-marketing"
+        "search-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-audit",
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "content-writing"
         ],
@@ -563,6 +649,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -573,6 +660,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -648,6 +736,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -656,6 +745,7 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -676,6 +766,7 @@
       "community-marketing": "커뮤니티 마케팅",
       "product-marketing": "프로덕트 마케팅",
       "brand-marketing": "브랜드 마케팅",
+      "web-marketing": "웹 마케팅",
       "growth-marketing": "그로스 마케팅"
     },
     "scopes": {
@@ -694,6 +785,7 @@
       "local-services-ads": "Google 지역 서비스 광고",
       "seo-audit": "SEO 점검",
       "technical-seo": "테크니컬 SEO",
+      "local-seo": "로컬 SEO",
       "social-media-audit-strategy": "SNS 진단·전략",
       "telegram-channel-placements": "텔레그램 채널 홍보",
       "telegram-ads": "텔레그램 광고",
@@ -746,6 +838,7 @@
       "switzerland": "스위스",
       "malaysia": "말레이시아",
       "romania": "루마니아",
+      "slovenia": "슬로베니아",
       "thailand": "태국"
     },
     "languages": {
@@ -756,6 +849,7 @@
       "greek": "그리스어",
       "italian": "이탈리아어",
       "arabic": "아랍어",
+      "croatian": "크로아티아어",
       "indonesian": "인도네시아어",
       "thai": "태국어"
     },

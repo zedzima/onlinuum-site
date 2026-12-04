@@ -183,14 +183,16 @@
         "search-marketing",
         "community-marketing",
         "product-marketing",
-        "brand-marketing"
+        "brand-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
           "search-marketing",
           "community-marketing",
           "product-marketing",
-          "brand-marketing"
+          "brand-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
@@ -239,6 +241,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -250,6 +253,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -283,13 +287,15 @@
       "domains": [
         "growth-marketing",
         "performance-marketing",
-        "product-marketing"
+        "product-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
           "growth-marketing",
           "performance-marketing",
-          "product-marketing"
+          "product-marketing",
+          "web-marketing"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -320,6 +326,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -329,6 +336,79 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "thai"
+        ]
+      }
+    },
+    {
+      "slug": "marketplace-management",
+      "url": "/services/marketplace-management",
+      "title": "Marketplace Management: إدارة متاجر Amazon وeBay",
+      "description": "خدمات marketplace management على Amazon وeBay والبيع متعدد القنوات: تحسين صفحات المنتجات، والإعلانات، واستراتيجية المخزون. اطلبوا تدقيقًا لمتجركم.",
+      "menu": "إدارة منصات البيع",
+      "featured": false,
+      "scope_count": 0,
+      "expert_count": 1,
+      "starting_price": 600.0,
+      "from_price": 600.0,
+      "industry_count": 2,
+      "country_count": 4,
+      "language_count": 3,
+      "domains": [
+        "performance-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "performance-marketing"
+        ],
+        "experts": [
+          "vitali-bakun"
+        ],
+        "solutions": [
+          "seo-ecommerce"
+        ],
+        "industries": [
+          "ecommerce"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "france",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "malaysia",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "thailand",
+          "uae"
+        ],
+        "languages": [
+          "english",
+          "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -386,6 +466,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -395,6 +476,7 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -475,6 +557,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -485,6 +568,7 @@
           "english",
           "spanish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -505,7 +589,7 @@
       "description": "خدمات تحسين محركات البحث بنطاق محدد: عمل تقني ومحتوى ونمو متعدد اللغات. تدقيق من $1,190، وبرامج تنفيذ بسعر ثابت من $1,990 لكل دورة.",
       "menu": "سيو SEO",
       "featured": true,
-      "scope_count": 5,
+      "scope_count": 6,
       "expert_count": 2,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -513,16 +597,19 @@
       "country_count": 8,
       "language_count": 7,
       "domains": [
-        "search-marketing"
+        "search-marketing",
+        "web-marketing"
       ],
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-audit",
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "content-writing"
         ],
@@ -569,6 +656,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -580,6 +668,7 @@
           "spanish",
           "polish",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -655,6 +744,7 @@
           "netherlands",
           "new-zealand",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -664,6 +754,7 @@
         "languages": [
           "english",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "indonesian",
@@ -684,6 +775,7 @@
       "community-marketing": "التسويق المجتمعي",
       "product-marketing": "تسويق المنتجات",
       "brand-marketing": "تسويق العلامة التجارية",
+      "web-marketing": "تسويق المواقع",
       "growth-marketing": "تسويق النمو"
     },
     "scopes": {
@@ -702,6 +794,7 @@
       "local-services-ads": "إعلانات الخدمات المحلية",
       "seo-audit": "تدقيق SEO",
       "technical-seo": "السيو التقني",
+      "local-seo": "السيو المحلي",
       "social-media-audit-strategy": "تدقيق السوشيال ميديا واستراتيجيتها",
       "telegram-channel-placements": "المواضع المدمجة في قنوات تليجرام",
       "telegram-ads": "إعلانات تليجرام",
@@ -755,6 +848,7 @@
       "uae": "الإمارات",
       "malaysia": "ماليزيا",
       "romania": "رومانيا",
+      "slovenia": "سلوفينيا",
       "thailand": "تايلاند"
     },
     "languages": {
@@ -765,6 +859,7 @@
       "greek": "اليونانية",
       "italian": "الإيطالية",
       "arabic": "العربية",
+      "croatian": "الكرواتية",
       "indonesian": "الإندونيسية",
       "thai": "التايلاندية"
     },

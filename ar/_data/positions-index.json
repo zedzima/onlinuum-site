@@ -272,10 +272,12 @@
         "domains": [
           "growth-marketing",
           "search-marketing",
-          "performance-marketing"
+          "performance-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
+          "local-seo",
           "content-strategy",
           "aso-localization",
           "telegram-ads"
@@ -520,11 +522,13 @@
       },
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "technical-seo",
           "seo-research",
+          "local-seo",
           "content-strategy",
           "seo-audit"
         ],
@@ -573,6 +577,7 @@
           "new-zealand",
           "romania",
           "singapore",
+          "slovenia",
           "south-korea",
           "sweden",
           "switzerland",
@@ -585,6 +590,7 @@
           "polish",
           "japanese",
           "arabic",
+          "croatian",
           "dutch",
           "greek",
           "hebrew",
@@ -761,6 +767,7 @@
       "growth-marketing": "تسويق النمو",
       "brand-marketing": "تسويق العلامة التجارية",
       "performance-marketing": "تسويق الأداء",
+      "web-marketing": "تسويق المواقع",
       "community-marketing": "التسويق المجتمعي"
     },
     "scopes": {
@@ -772,6 +779,7 @@
       "google-app-campaigns": "حملات التطبيقات في Google",
       "paid-social-for-apps": "إعلانات التواصل للتطبيقات",
       "seo-research": "أبحاث السيو",
+      "local-seo": "السيو المحلي",
       "content-strategy": "استراتيجية المحتوى",
       "telegram-ads": "إعلانات تليجرام",
       "ppc-audit": "تدقيق PPC",
@@ -836,6 +844,7 @@
       "israel": "إسرائيل",
       "new-zealand": "نيوزيلندا",
       "romania": "رومانيا",
+      "slovenia": "سلوفينيا",
       "south-korea": "كوريا الجنوبية",
       "switzerland": "سويسرا"
     },
@@ -848,6 +857,7 @@
       "arabic": "العربية",
       "japanese": "اليابانية",
       "indonesian": "الإندونيسية",
+      "croatian": "الكرواتية",
       "greek": "اليونانية",
       "hebrew": "العبرية",
       "korean": "الكورية",

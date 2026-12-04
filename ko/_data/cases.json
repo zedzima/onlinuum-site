@@ -101,7 +101,8 @@
       },
       "facets": {
         "domains": [
-          "performance-marketing"
+          "performance-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "google-ads-search"
@@ -127,7 +128,8 @@
   "labels": {
     "domains": {
       "performance-marketing": "퍼포먼스 마케팅",
-      "search-marketing": "검색엔진 마케팅"
+      "search-marketing": "검색엔진 마케팅",
+      "web-marketing": "웹 마케팅"
     },
     "scopes": {
       "google-ads-search": "구글 검색광고"

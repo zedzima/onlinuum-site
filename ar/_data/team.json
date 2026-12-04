@@ -29,7 +29,8 @@
       "article_count": 0,
       "facets": {
         "domains": [
-          "search-marketing"
+          "search-marketing",
+          "web-marketing"
         ],
         "scopes": [
           "seo-research",
@@ -99,6 +100,7 @@
       "facets": {
         "domains": [
           "search-marketing",
+          "web-marketing",
           "growth-marketing",
           "marketing-operations",
           "performance-marketing",
@@ -110,6 +112,7 @@
         "scopes": [
           "seo-research",
           "technical-seo",
+          "local-seo",
           "app-retention",
           "app-store-cro",
           "apple-search-ads",
@@ -237,6 +240,7 @@
           "seo-ecommerce"
         ],
         "services": [
+          "marketplace-management",
           "ppc"
         ],
         "industries": [
@@ -283,6 +287,7 @@
   "labels": {
     "domains": {
       "search-marketing": "التسويق عبر محركات البحث",
+      "web-marketing": "تسويق المواقع",
       "growth-marketing": "تسويق النمو",
       "marketing-operations": "عمليات التسويق",
       "performance-marketing": "تسويق الأداء",
@@ -294,6 +299,7 @@
     "scopes": {
       "seo-research": "أبحاث السيو",
       "technical-seo": "السيو التقني",
+      "local-seo": "السيو المحلي",
       "app-retention": "الاحتفاظ بمستخدمي التطبيقات",
       "app-store-cro": "App Store CRO",
       "apple-search-ads": "Apple Search Ads",
@@ -319,7 +325,8 @@
       "seo": "سيو SEO",
       "ppc": "PPC",
       "app-user-acquisition": "اكتساب مستخدمي التطبيقات",
-      "aso": "تحسين متجر التطبيقات ASO"
+      "aso": "تحسين متجر التطبيقات ASO",
+      "marketplace-management": "إدارة منصات البيع"
     },
     "industries": {
       "ecommerce": "التجارة الإلكترونية",
