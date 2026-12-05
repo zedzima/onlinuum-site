@@ -205,12 +205,15 @@
       "market_speakers_est": 1318698813,
       "market_country_count": 9,
       "official_countries_count": 9,
-      "scope_count": 0,
+      "scope_count": 1,
       "service_count": 0,
       "expert_count": 0,
       "case_count": 1,
       "solution_count": 0,
       "facets": {
+        "scopes": [
+          "paid-social-for-apps"
+        ],
         "cases": [
           "crypto-content-marketing"
         ],
@@ -1773,7 +1776,8 @@
           "netherlands"
         ],
         "positions": [
-          "ppc-specialist"
+          "ppc-specialist",
+          "seo-expert"
         ]
       }
     },
@@ -1905,12 +1909,15 @@
       "market_speakers_est": 117041900,
       "market_country_count": 1,
       "official_countries_count": 1,
-      "scope_count": 0,
+      "scope_count": 1,
       "service_count": 0,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 0,
       "facets": {
+        "scopes": [
+          "paid-social-for-apps"
+        ],
         "experts": [
           "shani-mor"
         ],

@@ -249,7 +249,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 1,
+      "case_count": 3,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -296,7 +296,9 @@
           "alaaddin-saracyakupoglu"
         ],
         "cases": [
-          "bamboo-ppc-landing-pages"
+          "bamboo-ppc-landing-pages",
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -363,6 +365,7 @@
           "eu"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
@@ -555,7 +558,8 @@
           "netherlands"
         ],
         "positions": [
-          "ppc-specialist"
+          "ppc-specialist",
+          "seo-expert"
         ]
       }
     },
@@ -664,12 +668,15 @@
       "market_speakers_est": 117041900,
       "market_country_count": 1,
       "official_countries_count": 1,
-      "scope_count": 0,
+      "scope_count": 1,
       "service_count": 0,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 0,
       "facets": {
+        "scopes": [
+          "paid-social-for-apps"
+        ],
         "countries": [
           "japan"
         ],
@@ -1251,9 +1258,12 @@
       "alaaddin-saracyakupoglu": "علاء الدين ساراتشياكوبوغلو"
     },
     "cases": {
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "دراسة حالة استراتيجية إطلاق منتج",
+      "supreme-hot-bot-international-ppc": "دراسة حالة PPC دولية"
     },
     "blog-posts": {
+      "analysis-of-search-demand": "تحليل استعلامات البحث",
       "how-ai-chooses-sources": "كيف يختار الذكاء الاصطناعي مصادره",
       "seo-packages-comparison": "مقارنة باقات السيو",
       "why-seo-matters-in-2026": "أهمية السيو في 2026"

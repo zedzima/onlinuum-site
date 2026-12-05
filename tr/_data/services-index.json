@@ -278,7 +278,7 @@
     {
       "slug": "content",
       "url": "/services/content",
-      "title": "İçerik Pazarlama Ajansı: 15+ Dilde İçerik",
+      "title": "İçerik Pazarlama Ajansı: Çok Dilli İçerik",
       "description": "Çok dilli ekipler için içerik pazarlama ajansı: anadili konuşan yazarlar, tek editoryal standart, altı sabit fiyatlı paket. Starter aylık 600 $'dan.",
       "menu": "İçerik Pazarlama",
       "featured": false,
@@ -385,7 +385,11 @@
           "turkish"
         ],
         "blog-posts": [
-          "seo-content-marketing"
+          "multilingual-content-marketing-strategy",
+          "promote-business-with-articles",
+          "seo-content-marketing",
+          "where-to-find-a-copywriter",
+          "writing-strategies"
         ],
         "positions": [
           "business-development-manager",
@@ -725,7 +729,7 @@
     {
       "slug": "ppc",
       "url": "/services/ppc",
-      "title": "Performans Pazarlama Ajansı: 15+ Dilde Reklam",
+      "title": "Performans Pazarlama Ajansı: Çok Dilli Reklam",
       "description": "Arama, Shopping ve yeniden pazarlama için dijital reklam yönetimi. Pazara göre fiyatlanan kampanyalar. Starter planı aylık 400 $'dan başlar.",
       "menu": "Performans Pazarlama",
       "featured": true,
@@ -759,7 +763,9 @@
         ],
         "cases": [
           "alvadi",
-          "bamboo-ppc-landing-pages"
+          "bamboo-ppc-landing-pages",
+          "supreme-hot-bot-international-ppc",
+          "tradevoyage-travel-ppc"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -826,6 +832,9 @@
           "thai",
           "turkish"
         ],
+        "blog-posts": [
+          "international-ppc"
+        ],
         "positions": [
           "ppc-specialist",
           "business-development-manager",
@@ -868,6 +877,9 @@
         "experts": [
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "seo-ecommerce",
@@ -941,8 +953,14 @@
           "turkish"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
+          "gdpr-compliant",
+          "international-seo-checklist",
+          "real-competitors-websites-analysis",
           "semrush-competitor-analysis",
+          "seo-international-site",
           "seo-plan",
+          "seo-promotion-analysis",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -1162,15 +1180,29 @@
       "seo-expert": "SEO Uzmanı"
     },
     "blog-posts": {
+      "multilingual-content-marketing-strategy": "İçerik pazarlama stratejisi",
+      "promote-business-with-articles": "Tanıtım yazısı ile işletme tanıtımı",
       "seo-content-marketing": "SEO ve içerik pazarlaması",
+      "where-to-find-a-copywriter": "Copywriter nasıl bulunur",
+      "writing-strategies": "10 yazma stratejisi",
+      "international-ppc": "Uluslararası Reklam",
+      "analysis-of-search-demand": "Arama Sorgusu Analizi",
+      "gdpr-compliant": "Web Siteleri İçin GDPR Uyumu",
+      "international-seo-checklist": "Uluslararası SEO Kontrol Listesi",
+      "real-competitors-websites-analysis": "Rakip site analizi",
       "semrush-competitor-analysis": "Semrush ile rakip analizi",
+      "seo-international-site": "Uluslararası Site SEO'su",
       "seo-plan": "SEO planı ve süresi",
+      "seo-promotion-analysis": "SEO Tanıtım Analizi",
       "seo-packages-comparison": "SEO paketleri karşılaştırması",
       "why-seo-matters-in-2026": "SEO nedir ve neden önemli"
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "supreme-hot-bot-international-ppc": "Uluslararası Google Ads Vakası",
+      "tradevoyage-travel-ppc": "Turizm Sektöründe Performans Pazarlama",
+      "product-launch-consulting": "Ürün Lansman Stratejisi Vakası"
     }
   }
 }

@@ -760,6 +760,9 @@
           "slovak",
           "croatian"
         ],
+        "blog-posts": [
+          "gdpr-compliant"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -862,7 +865,7 @@
       "scope_count": 20,
       "service_count": 7,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -900,6 +903,9 @@
         "experts": [
           "vitali-bakun",
           "dima-gerko"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -960,7 +966,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -1004,6 +1010,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1238,7 +1247,7 @@
       "scope_count": 10,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -1267,6 +1276,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -2970,7 +2982,7 @@
     {
       "slug": "uk",
       "url": "/countries/uk",
-      "title": "SEO UK: Online-Marketing für Großbritannien und London",
+      "title": "Mehrsprachige SEO UK: Online-Marketing für Großbritannien",
       "description": "SEO UK und Online-Marketing für internationale Marken: feste Leistungspakete mit britischen Muttersprachlern, ohne Büro in London. Jetzt starten.",
       "menu": "Vereinigtes Königreich",
       "featured": false,
@@ -2984,7 +2996,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3029,6 +3041,9 @@
           "vitali-bakun",
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -3095,7 +3110,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 2,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3141,6 +3156,10 @@
           "vitali-bakun",
           "alaaddin-saracyakupoglu"
         ],
+        "cases": [
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
+        ],
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
@@ -3175,6 +3194,7 @@
           "spanish"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "semrush-competitor-analysis",
           "seo-packages-comparison",
@@ -3283,8 +3303,10 @@
     },
     "blog-posts": {
       "seo-packages-comparison": "SEO-Pakete im Vergleich",
+      "gdpr-compliant": "DSGVO-konforme Website",
       "how-ai-chooses-sources": "Wie KI Quellen wählt",
       "why-seo-matters-in-2026": "Warum SEO 2026 wichtig ist",
+      "analysis-of-search-demand": "Suchanfragen-Analyse",
       "semrush-competitor-analysis": "Konkurrenzanalyse mit Semrush"
     },
     "positions": {
@@ -3297,7 +3319,9 @@
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "Case Study zur Markteinführung",
+      "supreme-hot-bot-international-ppc": "Internationale PPC Case Study"
     }
   }
 }

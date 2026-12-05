@@ -126,6 +126,166 @@
           "english"
         ]
       }
+    },
+    {
+      "slug": "product-launch-consulting",
+      "url": "/cases/product-launch-consulting",
+      "title": "需要調査にもとづく新製品のローンチ戦略：導入事例",
+      "card_title": "新製品のローンチ戦略の導入事例",
+      "description": "新しいITセキュリティ製品の検索需要調査。お客様が想定した検索語句の80%は実態と合わず、競合は数千ページを持ち、お客様は方向転換を決めました。",
+      "menu": "新製品のローンチ戦略の導入事例",
+      "featured": false,
+      "client": "",
+      "image": "/_media/images/cases/product-launch-consulting/product-launch-consulting-cover.svg",
+      "image_mode": "",
+      "service": "seo",
+      "industry": "saas",
+      "country": "usa",
+      "language": "english",
+      "results": [],
+      "primary_result": null,
+      "timeline": null,
+      "facets": {
+        "scopes": [
+          "seo-research"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "saas"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "ireland",
+          "france",
+          "germany"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "supreme-hot-bot-international-ppc",
+      "url": "/cases/supreme-hot-bot-international-ppc",
+      "title": "海外リスティング広告の導入事例：米国と欧州でROI 483%",
+      "card_title": "海外リスティング広告の導入事例",
+      "description": "Supremeのドロップ購入アプリが米国・欧州へ進出した海外リスティング広告の事例です。シーズン全購入の34%、3か月でROI 483%、インプレッションシェア52%。",
+      "menu": "海外リスティング広告の導入事例",
+      "featured": false,
+      "client": "Supreme Hot Bot",
+      "image": "/_media/images/cases/supreme-hot-bot-international-ppc/supreme-hot-bot-international-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "483%",
+          "label": "3か月間のROI"
+        },
+        {
+          "value": "34%",
+          "label": "シーズン全購入に占める割合"
+        },
+        {
+          "value": "77%",
+          "label": "最上位に表示された割合"
+        }
+      ],
+      "primary_result": {
+        "value": "483%",
+        "label": "3か月間のROI"
+      },
+      "timeline": {
+        "value": "34%",
+        "label": "シーズン全購入に占める割合"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "tradevoyage-travel-ppc",
+      "url": "/cases/tradevoyage-travel-ppc",
+      "title": "旅行会社の広告事例：リスティング広告でCTRが2倍以上に",
+      "card_title": "旅行業界のリスティング広告",
+      "description": "旅行会社の検索広告とディスプレイ広告。モンテネグロの検索CTRは1年で11%から24.5%に上がり、クリック単価は地域平均を下回る$0.04〜0.06でした。",
+      "menu": "旅行業界のリスティング広告",
+      "featured": false,
+      "client": "TradeVoyage",
+      "image": "/_media/images/cases/tradevoyage-travel-ppc/tradevoyage-travel-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "hospitality",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "2.2倍",
+          "label": "検索CTR（モンテネグロ）"
+        },
+        {
+          "value": "2.7倍",
+          "label": "検索CTR（イタリア）"
+        },
+        {
+          "value": "-33%",
+          "label": "クリック単価（モンテネグロ）"
+        }
+      ],
+      "primary_result": {
+        "value": "2.2倍",
+        "label": "検索CTR（モンテネグロ）"
+      },
+      "timeline": {
+        "value": "2.7倍",
+        "label": "検索CTR（イタリア）"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ]
+      }
+    },
+    {
+      "slug": "weight-loss-clinic-google-analytics",
+      "url": "/cases/weight-loss-clinic-google-analytics",
+      "title": "Googleアナリティクスのサブドメイン計測：設定の導入事例",
+      "card_title": "Googleアナリティクスのサブドメイン計測",
+      "description": "都市ごとにサブドメインを持つクリニックのGoogleアナリティクス設定。支店別のレポート、完全なURLのフィルタ、電話・フォーム・予約を計測する2つのGTMタグ。",
+      "menu": "Googleアナリティクスのサブドメイン計測",
+      "featured": false,
+      "client": "Weight-loss clinic chain",
+      "image": "/_media/images/cases/weight-loss-clinic-google-analytics/weight-loss-clinic-google-analytics-cover.svg",
+      "image_mode": "",
+      "service": "analytics",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [],
+      "primary_result": null,
+      "timeline": null
     }
   ],
   "labels": {
@@ -135,14 +295,16 @@
       "web-marketing": "Webマーケティング"
     },
     "scopes": {
-      "google-ads-search": "Google広告・検索広告"
+      "google-ads-search": "Google広告・検索広告",
+      "seo-research": "キーワード選定"
     },
     "experts": {
       "dima-gerko": "ディマ・ゲルコ",
       "vitali-bakun": "ヴィタリー・バクン"
     },
     "services": {
-      "ppc": "リスティング広告"
+      "ppc": "リスティング広告",
+      "seo": "SEO対策"
     },
     "industries": {
       "automotive": "自動車",
@@ -151,10 +313,16 @@
     },
     "countries": {
       "eu": "欧州連合",
-      "estonia": "エストニア"
+      "estonia": "エストニア",
+      "usa": "アメリカ",
+      "uk": "イギリス",
+      "ireland": "アイルランド",
+      "france": "フランス",
+      "germany": "ドイツ"
     },
     "solutions": {
-      "b2b-digital-marketing": "BtoBデジタルマーケティング"
+      "b2b-digital-marketing": "BtoBデジタルマーケティング",
+      "digital-marketing-consulting": "マーケティングコンサルティング"
     },
     "languages": {
       "english": "英語"

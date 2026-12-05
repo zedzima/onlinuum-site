@@ -281,7 +281,7 @@
     {
       "slug": "content",
       "url": "/services/content",
-      "title": "التسويق بالمحتوى بأكثر من 15 لغة",
+      "title": "التسويق بالمحتوى متعدد اللغات بأكثر من 15 لغة",
       "description": "وكالة التسويق بالمحتوى للفرق التي تنشر بعدة لغات: كتاب محليون، معيار تحريري واحد، ستة نطاقات بسعر ثابت. باقة Starter من $600 شهريًا.",
       "menu": "التسويق بالمحتوى",
       "featured": false,
@@ -387,7 +387,11 @@
           "thai"
         ],
         "blog-posts": [
-          "seo-content-marketing"
+          "multilingual-content-marketing-strategy",
+          "promote-business-with-articles",
+          "seo-content-marketing",
+          "where-to-find-a-copywriter",
+          "writing-strategies"
         ],
         "positions": [
           "business-development-manager",
@@ -723,7 +727,7 @@
     {
       "slug": "ppc",
       "url": "/services/ppc",
-      "title": "الإعلانات الممولة: إدارة PPC بأكثر من 15 لغة",
+      "title": "الإعلانات الممولة: إدارة PPC متعددة اللغات في 15 لغة",
       "description": "الإعلانات الممولة للبحث والتسوق وإعادة الاستهداف، بحملات لكل سوق وسعر معلن. ابدأوا بباقة PPC Starter من $400 شهريًا.",
       "menu": "PPC",
       "featured": true,
@@ -757,7 +761,9 @@
         ],
         "cases": [
           "alvadi",
-          "bamboo-ppc-landing-pages"
+          "bamboo-ppc-landing-pages",
+          "supreme-hot-bot-international-ppc",
+          "tradevoyage-travel-ppc"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -823,6 +829,9 @@
           "swedish",
           "thai"
         ],
+        "blog-posts": [
+          "international-ppc"
+        ],
         "positions": [
           "ppc-specialist",
           "business-development-manager",
@@ -865,6 +874,9 @@
         "experts": [
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "seo-ecommerce",
@@ -937,8 +949,14 @@
           "thai"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
+          "gdpr-compliant",
+          "international-seo-checklist",
+          "real-competitors-websites-analysis",
           "semrush-competitor-analysis",
+          "seo-international-site",
           "seo-plan",
+          "seo-promotion-analysis",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -1158,15 +1176,29 @@
       "seo-expert": "خبير SEO"
     },
     "blog-posts": {
+      "multilingual-content-marketing-strategy": "استراتيجية التسويق بالمحتوى",
+      "promote-business-with-articles": "كتابة مقالات لترويج أعمالكم",
       "seo-content-marketing": "تسويق محتوى SEO",
+      "where-to-find-a-copywriter": "كيف تجدون كوبي رايتر",
+      "writing-strategies": "10 استراتيجيات للكتابة",
+      "international-ppc": "إعلانات PPC الدولية",
+      "analysis-of-search-demand": "تحليل استعلامات البحث",
+      "gdpr-compliant": "الامتثال لـ GDPR في المواقع",
+      "international-seo-checklist": "قائمة تحقق السيو الدولي",
+      "real-competitors-websites-analysis": "تحليل مواقع المنافسين",
       "semrush-competitor-analysis": "تحليل المنافسين في Semrush",
+      "seo-international-site": "سيو المواقع الدولية",
       "seo-plan": "خطة SEO ومدتها",
+      "seo-promotion-analysis": "تحليل ترويج السيو",
       "seo-packages-comparison": "مقارنة باقات السيو",
       "why-seo-matters-in-2026": "أهمية السيو في 2026"
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "supreme-hot-bot-international-ppc": "دراسة حالة PPC دولية",
+      "tradevoyage-travel-ppc": "PPC للقطاع السياحي",
+      "product-launch-consulting": "دراسة حالة استراتيجية إطلاق منتج"
     }
   }
 }

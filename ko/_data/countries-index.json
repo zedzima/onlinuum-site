@@ -170,7 +170,7 @@
     {
       "slug": "bulgaria",
       "url": "/countries/bulgaria",
-      "title": "불가리아 시장 진출을 위한 디지털 마케팅",
+      "title": "불가리아 시장에 진출하는 해외 브랜드 디지털 마케팅",
       "description": "불가리아 시장에 진출하는 해외 기업을 위한 디지털 마케팅. 가격이 고정된 모듈, 불가리아어 원어민 실행, 소피아 사무실 불필요. 서비스 둘러보기.",
       "menu": "불가리아",
       "featured": false,
@@ -753,6 +753,9 @@
           "slovak",
           "croatian"
         ],
+        "blog-posts": [
+          "gdpr-compliant"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -854,7 +857,7 @@
       "scope_count": 20,
       "service_count": 7,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -892,6 +895,9 @@
         "experts": [
           "vitali-bakun",
           "dima-gerko"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -951,7 +957,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -995,6 +1001,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1227,7 +1236,7 @@
       "scope_count": 10,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -1256,6 +1265,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -2139,7 +2151,7 @@
     {
       "slug": "romania",
       "url": "/countries/romania",
-      "title": "루마니아 시장 진출을 위한 디지털 마케팅",
+      "title": "루마니아 시장에 진출하는 해외 브랜드 디지털 마케팅",
       "description": "인구 1,810만 명의 EU 시장, 루마니아 시장에 진출하는 기업을 위한 디지털 마케팅. 고정 가격 모듈, 루마니아어 원어민 실행, 부쿠레슈티 사무실 불필요.",
       "menu": "루마니아",
       "featured": false,
@@ -2952,7 +2964,7 @@
     {
       "slug": "uk",
       "url": "/countries/uk",
-      "title": "영국 시장 진출: 영국 영어 원어민의 SEO와 디지털 마케팅",
+      "title": "영국 시장 진출: 영국 영어 원어민의 다국어 SEO·마케팅",
       "description": "영국 시장에 진출하는 해외 브랜드를 위한 디지털 마케팅. 영국 원어민 전문가가 SEO와 영국 광고를 상품화된 서비스로 실행합니다. 지금 시작하기.",
       "menu": "영국",
       "featured": false,
@@ -2966,7 +2978,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3011,6 +3023,9 @@
           "vitali-bakun",
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -3076,7 +3091,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 2,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3122,6 +3137,10 @@
           "vitali-bakun",
           "alaaddin-saracyakupoglu"
         ],
+        "cases": [
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
+        ],
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
@@ -3156,6 +3175,7 @@
           "spanish"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "semrush-competitor-analysis",
           "seo-packages-comparison",
@@ -3263,8 +3283,10 @@
     },
     "blog-posts": {
       "seo-packages-comparison": "SEO 패키지 비교",
+      "gdpr-compliant": "웹사이트 GDPR 대응",
       "how-ai-chooses-sources": "AI가 출처를 고르는 방식",
       "why-seo-matters-in-2026": "2026년 SEO가 중요한 이유",
+      "analysis-of-search-demand": "검색어 분석",
       "semrush-competitor-analysis": "Semrush 경쟁사 분석"
     },
     "positions": {
@@ -3277,7 +3299,9 @@
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "신제품 출시 전략 사례",
+      "supreme-hot-bot-international-ppc": "해외 검색광고 사례"
     }
   }
 }

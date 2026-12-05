@@ -126,6 +126,166 @@
           "english"
         ]
       }
+    },
+    {
+      "slug": "product-launch-consulting",
+      "url": "/cases/product-launch-consulting",
+      "title": "검색 수요로 세운 신제품 출시 전략: 사례",
+      "card_title": "신제품 출시 전략 사례",
+      "description": "새 IT 보안 제품의 검색 수요 조사: 고객사가 예상한 검색어의 80%가 빗나갔고 경쟁사는 수천 개의 페이지를 보유해 고객사는 방향을 틀었습니다.",
+      "menu": "신제품 출시 전략 사례",
+      "featured": false,
+      "client": "",
+      "image": "/_media/images/cases/product-launch-consulting/product-launch-consulting-cover.svg",
+      "image_mode": "",
+      "service": "seo",
+      "industry": "saas",
+      "country": "usa",
+      "language": "english",
+      "results": [],
+      "primary_result": null,
+      "timeline": null,
+      "facets": {
+        "scopes": [
+          "seo-research"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "saas"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "ireland",
+          "france",
+          "germany"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "supreme-hot-bot-international-ppc",
+      "url": "/cases/supreme-hot-bot-international-ppc",
+      "title": "해외 광고 사례: 미국·유럽 검색광고 ROI 483%",
+      "card_title": "해외 검색광고 사례",
+      "description": "Supreme 드롭 구매 앱의 미국·유럽 진출을 위한 해외 검색광고: 시즌 전체 구매의 34%, 3개월 광고 ROI 483%, 노출 점유율 52%를 기록했습니다.",
+      "menu": "해외 검색광고 사례",
+      "featured": false,
+      "client": "Supreme Hot Bot",
+      "image": "/_media/images/cases/supreme-hot-bot-international-ppc/supreme-hot-bot-international-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "483%",
+          "label": "3개월간 ROI"
+        },
+        {
+          "value": "34%",
+          "label": "시즌 전체 구매 중 비중"
+        },
+        {
+          "value": "77%",
+          "label": "최상단 노출 비율"
+        }
+      ],
+      "primary_result": {
+        "value": "483%",
+        "label": "3개월간 ROI"
+      },
+      "timeline": {
+        "value": "34%",
+        "label": "시즌 전체 구매 중 비중"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "tradevoyage-travel-ppc",
+      "url": "/cases/tradevoyage-travel-ppc",
+      "title": "여행사 광고 사례: 검색광고 클릭률 2배 이상",
+      "card_title": "여행 업계 검색광고",
+      "description": "여행사 마케팅을 위한 검색·디스플레이 광고: 몬테네그로 검색 CTR이 1년 만에 11%에서 24.5%로 올랐고, 클릭당 $0.04~0.06으로 지역 평균보다 낮았습니다.",
+      "menu": "여행 업계 검색광고",
+      "featured": false,
+      "client": "TradeVoyage",
+      "image": "/_media/images/cases/tradevoyage-travel-ppc/tradevoyage-travel-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "hospitality",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "2.2배",
+          "label": "검색 CTR, 몬테네그로"
+        },
+        {
+          "value": "2.7배",
+          "label": "검색 CTR, 이탈리아"
+        },
+        {
+          "value": "-33%",
+          "label": "클릭당 비용, 몬테네그로"
+        }
+      ],
+      "primary_result": {
+        "value": "2.2배",
+        "label": "검색 CTR, 몬테네그로"
+      },
+      "timeline": {
+        "value": "2.7배",
+        "label": "검색 CTR, 이탈리아"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ]
+      }
+    },
+    {
+      "slug": "weight-loss-clinic-google-analytics",
+      "url": "/cases/weight-loss-clinic-google-analytics",
+      "title": "서브도메인 구글 애널리틱스 설정: 추적 세팅 사례",
+      "card_title": "서브도메인 구글 애널리틱스",
+      "description": "도시마다 서브도메인을 둔 클리닉의 구글 애널리틱스 설정: 지점별 보고서, 전체 URL 필터, 전화·양식·예약을 추적하는 GTM 이벤트 태그 2개.",
+      "menu": "서브도메인 구글 애널리틱스",
+      "featured": false,
+      "client": "Weight-loss clinic chain",
+      "image": "/_media/images/cases/weight-loss-clinic-google-analytics/weight-loss-clinic-google-analytics-cover.svg",
+      "image_mode": "",
+      "service": "analytics",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [],
+      "primary_result": null,
+      "timeline": null
     }
   ],
   "labels": {
@@ -135,14 +295,16 @@
       "web-marketing": "웹 마케팅"
     },
     "scopes": {
-      "google-ads-search": "구글 검색광고"
+      "google-ads-search": "구글 검색광고",
+      "seo-research": "SEO 키워드 분석"
     },
     "experts": {
       "dima-gerko": "디마 게르코",
       "vitali-bakun": "비탈리 바쿤"
     },
     "services": {
-      "ppc": "검색광고"
+      "ppc": "검색광고",
+      "seo": "SEO 대행"
     },
     "industries": {
       "automotive": "자동차",
@@ -151,10 +313,16 @@
     },
     "countries": {
       "eu": "유럽연합",
-      "estonia": "에스토니아"
+      "estonia": "에스토니아",
+      "usa": "미국",
+      "uk": "영국",
+      "ireland": "아일랜드",
+      "france": "프랑스",
+      "germany": "독일"
     },
     "solutions": {
-      "b2b-digital-marketing": "B2B 디지털 마케팅"
+      "b2b-digital-marketing": "B2B 디지털 마케팅",
+      "digital-marketing-consulting": "디지털 마케팅 컨설팅"
     },
     "languages": {
       "english": "영어"

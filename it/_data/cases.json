@@ -126,6 +126,166 @@
           "english"
         ]
       }
+    },
+    {
+      "slug": "product-launch-consulting",
+      "url": "/cases/product-launch-consulting",
+      "title": "Lancio di un prodotto e domanda di ricerca: case study",
+      "card_title": "Case study sulla strategia di lancio di un prodotto",
+      "description": "Analisi della domanda di ricerca per un nuovo prodotto di sicurezza IT: l'80% delle query ipotizzate era sbagliato, i rivali avevano migliaia di pagine.",
+      "menu": "Case study sulla strategia di lancio di un prodotto",
+      "featured": false,
+      "client": "",
+      "image": "/_media/images/cases/product-launch-consulting/product-launch-consulting-cover.svg",
+      "image_mode": "",
+      "service": "seo",
+      "industry": "saas",
+      "country": "usa",
+      "language": "english",
+      "results": [],
+      "primary_result": null,
+      "timeline": null,
+      "facets": {
+        "scopes": [
+          "seo-research"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "saas"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "ireland",
+          "france",
+          "germany"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "supreme-hot-bot-international-ppc",
+      "url": "/cases/supreme-hot-bot-international-ppc",
+      "title": "PPC internazionale: ROI Google Ads del 483% in USA ed Europa",
+      "card_title": "Case study PPC internazionale",
+      "description": "PPC per un'app che acquista i drop Supreme, in arrivo in USA ed Europa: 34% degli acquisti della stagione, ROI del 483% in tre mesi, 52% di impression.",
+      "menu": "Case study PPC internazionale",
+      "featured": false,
+      "client": "Supreme Hot Bot",
+      "image": "/_media/images/cases/supreme-hot-bot-international-ppc/supreme-hot-bot-international-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "483%",
+          "label": "ROI in tre mesi"
+        },
+        {
+          "value": "34%",
+          "label": "Degli acquisti della stagione"
+        },
+        {
+          "value": "77%",
+          "label": "Delle impression in prima posizione"
+        }
+      ],
+      "primary_result": {
+        "value": "483%",
+        "label": "ROI in tre mesi"
+      },
+      "timeline": {
+        "value": "34%",
+        "label": "Degli acquisti della stagione"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "tradevoyage-travel-ppc",
+      "url": "/cases/tradevoyage-travel-ppc",
+      "title": "Pubblicità agenzia viaggi: il CTR raddoppiato con il PPC",
+      "card_title": "PPC per il turismo",
+      "description": "Annunci search e display per un tour operator: CTR search per il Montenegro dall'11% al 24,5% in un anno, con clic a 0,04-0,06 $, sotto la media regionale.",
+      "menu": "PPC per il turismo",
+      "featured": false,
+      "client": "TradeVoyage",
+      "image": "/_media/images/cases/tradevoyage-travel-ppc/tradevoyage-travel-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "hospitality",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "2,2x",
+          "label": "CTR search, Montenegro"
+        },
+        {
+          "value": "2,7x",
+          "label": "CTR search, Italia"
+        },
+        {
+          "value": "-33%",
+          "label": "Costo per clic, Montenegro"
+        }
+      ],
+      "primary_result": {
+        "value": "2,2x",
+        "label": "CTR search, Montenegro"
+      },
+      "timeline": {
+        "value": "2,7x",
+        "label": "CTR search, Italia"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ]
+      }
+    },
+    {
+      "slug": "weight-loss-clinic-google-analytics",
+      "url": "/cases/weight-loss-clinic-google-analytics",
+      "title": "Google Analytics sottodomini: case study di una clinica",
+      "card_title": "Google Analytics per sottodomini",
+      "description": "Google Analytics per una clinica con un sottodominio per città: viste per filiale, filtri Google Analytics sugli URL completi e due tag GTM per i clic.",
+      "menu": "Google Analytics per sottodomini",
+      "featured": false,
+      "client": "Weight-loss clinic chain",
+      "image": "/_media/images/cases/weight-loss-clinic-google-analytics/weight-loss-clinic-google-analytics-cover.svg",
+      "image_mode": "",
+      "service": "analytics",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [],
+      "primary_result": null,
+      "timeline": null
     }
   ],
   "labels": {
@@ -135,14 +295,16 @@
       "web-marketing": "Web marketing"
     },
     "scopes": {
-      "google-ads-search": "Campagne Google Ads"
+      "google-ads-search": "Campagne Google Ads",
+      "seo-research": "Ricerca SEO"
     },
     "experts": {
       "dima-gerko": "Dima Gerko",
       "vitali-bakun": "Vitali Bakun"
     },
     "services": {
-      "ppc": "PPC"
+      "ppc": "PPC",
+      "seo": "SEO"
     },
     "industries": {
       "automotive": "Settore automotive",
@@ -151,10 +313,16 @@
     },
     "countries": {
       "eu": "Unione Europea",
-      "estonia": "Estonia"
+      "estonia": "Estonia",
+      "usa": "Stati Uniti",
+      "uk": "Regno Unito",
+      "ireland": "Irlanda",
+      "france": "Francia",
+      "germany": "Germania"
     },
     "solutions": {
-      "b2b-digital-marketing": "Marketing B2B"
+      "b2b-digital-marketing": "Marketing B2B",
+      "digital-marketing-consulting": "Consulenza marketing"
     },
     "languages": {
       "english": "Inglese"

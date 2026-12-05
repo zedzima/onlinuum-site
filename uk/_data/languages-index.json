@@ -204,12 +204,15 @@
       "market_speakers_est": 1318698813,
       "market_country_count": 9,
       "official_countries_count": 9,
-      "scope_count": 0,
+      "scope_count": 1,
       "service_count": 0,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 0,
       "facets": {
+        "scopes": [
+          "paid-social-for-apps"
+        ],
         "countries": [
           "china",
           "taiwan",
@@ -641,7 +644,7 @@
       "scope_count": 48,
       "service_count": 19,
       "expert_count": 27,
-      "case_count": 1,
+      "case_count": 3,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -735,7 +738,9 @@
           "vyacheslav-maletskiy"
         ],
         "cases": [
-          "bamboo-ppc-landing-pages"
+          "bamboo-ppc-landing-pages",
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
         ],
         "solutions": [
           "ai-visibility",
@@ -831,6 +836,7 @@
           "eu"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
@@ -1749,7 +1755,8 @@
           "netherlands"
         ],
         "positions": [
-          "ppc-specialist"
+          "ppc-specialist",
+          "seo-expert"
         ]
       }
     },
@@ -1879,12 +1886,15 @@
       "market_speakers_est": 117041900,
       "market_country_count": 1,
       "official_countries_count": 1,
-      "scope_count": 0,
+      "scope_count": 1,
       "service_count": 0,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 0,
       "facets": {
+        "scopes": [
+          "paid-social-for-apps"
+        ],
         "industries": [
           "game-studios"
         ],
@@ -3560,9 +3570,12 @@
     },
     "cases": {
       "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "Кейс стратегії виведення продукту",
+      "supreme-hot-bot-international-ppc": "Кейс міжнародної PPC-реклами",
       "alvadi": "ALVADI"
     },
     "blog-posts": {
+      "analysis-of-search-demand": "Аналіз пошукових запитів",
       "how-ai-chooses-sources": "Як ШІ обирає джерела",
       "seo-packages-comparison": "Порівняння пакетів SEO",
       "why-seo-matters-in-2026": "Що таке SEO"

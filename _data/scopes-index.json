@@ -37,7 +37,8 @@
           "ai-visibility",
           "global-seo",
           "international-seo",
-          "multilingual-seo"
+          "multilingual-seo",
+          "outsource-digital-marketing"
         ],
         "services": [
           "aeo"
@@ -174,8 +175,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-conversion-retention"
@@ -289,8 +289,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-conversion-retention"
@@ -401,8 +400,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-user-acquisition"
@@ -517,8 +515,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "aso"
@@ -637,8 +634,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "aso"
@@ -1505,8 +1501,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-user-acquisition"
@@ -2184,10 +2179,10 @@
       "slug": "local-services-ads",
       "url": "/scopes/local-services-ads",
       "title": "Local Services Ads Management: Pay Per Lead",
-      "description": "Local Services Ads management: LSA profile setup, verification, and lead quality review. Pay per qualified lead, from $300/mo. See pricing.",
+      "description": "Local Services Ads management: LSA profile setup, verification, and lead quality review. Pay per qualified lead, from $200/mo. See pricing.",
       "menu": "Local Services Ads",
       "featured": false,
-      "from_price": 300,
+      "from_price": 200,
       "delivery": "monthly",
       "expert_count": 2,
       "industry_count": 4,
@@ -2542,7 +2537,7 @@
       "expert_count": 2,
       "industry_count": 5,
       "country_count": 8,
-      "language_count": 7,
+      "language_count": 9,
       "task_count": 5,
       "facets": {
         "domains": [
@@ -2557,8 +2552,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-user-acquisition",
@@ -2622,6 +2616,8 @@
           "spanish",
           "polish",
           "portuguese",
+          "chinese",
+          "japanese",
           "bulgarian",
           "czech",
           "danish",
@@ -4241,10 +4237,10 @@
       "global-seo": "Global SEO",
       "international-seo": "International SEO",
       "multilingual-seo": "Multilingual SEO",
+      "outsource-digital-marketing": "Outsource Digital Marketing",
       "digital-marketing-strategy": "Digital Marketing Strategy",
       "digital-marketing-consulting": "Digital Marketing Consulting",
       "international-marketing": "International Marketing",
-      "outsource-digital-marketing": "Outsource Digital Marketing",
       "b2b-digital-marketing": "B2B Digital Marketing",
       "seo-ecommerce": "SEO for E-commerce"
     },
@@ -4361,7 +4357,9 @@
       "turkish": "Turkish",
       "urdu": "Urdu",
       "hindi": "Hindi",
-      "malay": "Malay"
+      "malay": "Malay",
+      "chinese": "Chinese",
+      "japanese": "Japanese"
     },
     "blog-posts": {
       "how-ai-chooses-sources": "How AI Chooses Sources",

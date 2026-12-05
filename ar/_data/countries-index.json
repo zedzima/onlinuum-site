@@ -170,7 +170,7 @@
     {
       "slug": "bulgaria",
       "url": "/countries/bulgaria",
-      "title": "Digital Marketing Bulgaria: التسويق في السوق البلغاري",
+      "title": "Digital Marketing Bulgaria: تسويق دولي في السوق البلغاري",
       "description": "Digital marketing bulgaria للشركات الدولية: نطاقات بسعر ثابت، وتنفيذ أصلي، ودون مكتب في صوفيا. تصفحوا الخدمات.",
       "menu": "بلغاريا",
       "featured": false,
@@ -502,7 +502,7 @@
     {
       "slug": "denmark",
       "url": "/countries/denmark",
-      "title": "Digital Marketing Denmark: السيو والتسويق في الدنمارك",
+      "title": "Digital Marketing Denmark: السيو والتسويق الدولي في الدنمارك",
       "description": "التسويق في الدنمارك للشركات الدولية: نطاقات بسعر ثابت، والدنماركية فقط حيث تستحق كلفتها، ودون مكتب في كوبنهاغن. تصفحوا الخدمات.",
       "menu": "الدنمارك",
       "featured": false,
@@ -753,6 +753,9 @@
           "slovak",
           "croatian"
         ],
+        "blog-posts": [
+          "gdpr-compliant"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -854,7 +857,7 @@
       "scope_count": 20,
       "service_count": 7,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -892,6 +895,9 @@
         "experts": [
           "vitali-bakun",
           "dima-gerko"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -951,7 +957,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -995,6 +1001,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1227,7 +1236,7 @@
       "scope_count": 10,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -1256,6 +1265,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -2139,7 +2151,7 @@
     {
       "slug": "romania",
       "url": "/countries/romania",
-      "title": "Digital Marketing Romania: السيو والتسويق الرقمي في رومانيا",
+      "title": "Digital Marketing Romania: السيو والتسويق الدولي في رومانيا",
       "description": "Digital marketing romania للشركات الداخلة إلى سوق أوروبي يضم 18.1 مليون نسمة: نطاقات بسعر ثابت وتنفيذ روماني أصلي دون مكتب في بوخارست.",
       "menu": "رومانيا",
       "featured": false,
@@ -3040,7 +3052,7 @@
     {
       "slug": "uk",
       "url": "/countries/uk",
-      "title": "Digital Marketing Agency UK: التسويق في السوق البريطاني",
+      "title": "Digital Marketing Agency UK: السيو متعدد اللغات في بريطانيا",
       "description": "digital marketing agency uk للعلامات الدولية: خدمات تسويقية ذات نطاق محدد مع خبراء بريطانيين أصليين في السوق البريطاني. ابدأوا الآن.",
       "menu": "المملكة المتحدة",
       "featured": false,
@@ -3054,7 +3066,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3099,6 +3111,9 @@
           "vitali-bakun",
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -3164,7 +3179,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 2,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3210,6 +3225,10 @@
           "vitali-bakun",
           "alaaddin-saracyakupoglu"
         ],
+        "cases": [
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
+        ],
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
@@ -3244,6 +3263,7 @@
           "spanish"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "semrush-competitor-analysis",
           "seo-packages-comparison",
@@ -3351,8 +3371,10 @@
     },
     "blog-posts": {
       "seo-packages-comparison": "مقارنة باقات السيو",
+      "gdpr-compliant": "الامتثال لـ GDPR في المواقع",
       "how-ai-chooses-sources": "كيف يختار الذكاء الاصطناعي مصادره",
       "why-seo-matters-in-2026": "أهمية السيو في 2026",
+      "analysis-of-search-demand": "تحليل استعلامات البحث",
       "semrush-competitor-analysis": "تحليل المنافسين في Semrush"
     },
     "positions": {
@@ -3365,7 +3387,9 @@
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "دراسة حالة استراتيجية إطلاق منتج",
+      "supreme-hot-bot-international-ppc": "دراسة حالة PPC دولية"
     }
   }
 }

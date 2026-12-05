@@ -383,7 +383,11 @@
           "thai"
         ],
         "blog-posts": [
-          "seo-content-marketing"
+          "multilingual-content-marketing-strategy",
+          "promote-business-with-articles",
+          "seo-content-marketing",
+          "where-to-find-a-copywriter",
+          "writing-strategies"
         ],
         "positions": [
           "business-development-manager",
@@ -715,7 +719,7 @@
     {
       "slug": "ppc",
       "url": "/services/ppc",
-      "title": "검색광고 대행사: 15개 이상 언어로 운영하는 키워드 광고",
+      "title": "검색광고 대행사: 다국어 키워드 광고, 15개 이상 언어",
       "description": "검색광고와 쇼핑, 리마케팅을 다루는 PPC 대행 서비스입니다. 시장별로 가격이 공개되며 PPC Starter는 $400/월부터 시작합니다.",
       "menu": "검색광고",
       "featured": true,
@@ -749,7 +753,9 @@
         ],
         "cases": [
           "alvadi",
-          "bamboo-ppc-landing-pages"
+          "bamboo-ppc-landing-pages",
+          "supreme-hot-bot-international-ppc",
+          "tradevoyage-travel-ppc"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -814,6 +820,9 @@
           "swedish",
           "thai"
         ],
+        "blog-posts": [
+          "international-ppc"
+        ],
         "positions": [
           "ppc-specialist",
           "business-development-manager",
@@ -856,6 +865,9 @@
         "experts": [
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "seo-ecommerce",
@@ -927,8 +939,14 @@
           "thai"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
+          "gdpr-compliant",
+          "international-seo-checklist",
+          "real-competitors-websites-analysis",
           "semrush-competitor-analysis",
+          "seo-international-site",
           "seo-plan",
+          "seo-promotion-analysis",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -1146,15 +1164,29 @@
       "seo-expert": "SEO 채용"
     },
     "blog-posts": {
+      "multilingual-content-marketing-strategy": "콘텐츠 마케팅 전략",
+      "promote-business-with-articles": "언론 홍보 기사로 비즈니스 알리기",
       "seo-content-marketing": "콘텐츠 SEO",
+      "where-to-find-a-copywriter": "카피라이터 찾는 법",
+      "writing-strategies": "글쓰기 전략 10가지",
+      "international-ppc": "해외 검색광고",
+      "analysis-of-search-demand": "검색어 분석",
+      "gdpr-compliant": "웹사이트 GDPR 대응",
+      "international-seo-checklist": "해외 SEO 체크리스트",
+      "real-competitors-websites-analysis": "경쟁사 웹사이트 분석",
       "semrush-competitor-analysis": "Semrush 경쟁사 분석",
+      "seo-international-site": "해외 웹사이트 SEO",
       "seo-plan": "SEO 계획과 기간",
+      "seo-promotion-analysis": "SEO 사이트 분석",
       "seo-packages-comparison": "SEO 패키지 비교",
       "why-seo-matters-in-2026": "2026년 SEO가 중요한 이유"
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "supreme-hot-bot-international-ppc": "해외 검색광고 사례",
+      "tradevoyage-travel-ppc": "여행 업계 검색광고",
+      "product-launch-consulting": "신제품 출시 전략 사례"
     }
   }
 }

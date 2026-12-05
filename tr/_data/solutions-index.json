@@ -3,11 +3,11 @@
     {
       "slug": "b2b-digital-marketing",
       "url": "/solutions/b2b-digital-marketing",
-      "title": "B2B Lead Generation Ajansı: Her Dilde Tek Pipeline",
+      "title": "B2B Lead Generation Ajansı: Çok Dilli Tek Pipeline",
       "description": "Lead generation ajansı: birden fazla dilde B2B lead generation ve demand generation. Pazar başına anadil metinler, tek pipeline, tek gelir raporu.",
       "menu": "B2B Dijital Pazarlama",
       "featured": true,
-      "scope": "seo-research",
+      "scope": "linkedin-ads",
       "industry": "saas",
       "starting_price": 2500.0,
       "expert_count": 3,
@@ -25,19 +25,12 @@
           "app-marketing"
         ],
         "scopes": [
+          "google-ads-search",
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
           "content-strategy",
-          "content-writing",
           "copywriting",
-          "google-ads-search",
+          "content-writing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit",
@@ -148,7 +141,7 @@
       "industry": "saas",
       "starting_price": 2000.0,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "facets": {
         "domains": [
           "search-marketing",
@@ -186,6 +179,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "services": [
           "content",
@@ -477,6 +473,7 @@
           "turkish"
         ],
         "blog-posts": [
+          "international-seo-checklist",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -489,7 +486,7 @@
     {
       "slug": "outsource-digital-marketing",
       "url": "/solutions/outsource-digital-marketing",
-      "title": "Dijital Pazarlamada Dış Kaynak Kullanımı: Kıdemli Uzmanlar",
+      "title": "Dijital Pazarlamada Dış Kaynak: Çok Dilli SEO, Kıdemli Uzman",
       "description": "Dijital pazarlamada dış kaynak kullanımı: sabit paketlerle, sattığınız dillerde, iç ekibinizin uzantısı olarak çalışan isimli kıdemli uzmanlar.",
       "menu": "Dijital Pazarlamada Dış Kaynak",
       "featured": false,
@@ -513,19 +510,19 @@
         "scopes": [
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
-          "content-strategy",
-          "content-writing",
-          "copywriting",
           "google-ads-search",
+          "content-strategy",
+          "copywriting",
+          "aso-optimization",
+          "google-app-campaigns",
+          "app-retention",
+          "app-store-cro",
+          "apple-search-ads",
+          "aso-localization",
+          "content-writing",
           "google-shopping",
           "local-services-ads",
+          "paid-social-for-apps",
           "ppc-audit",
           "seo-audit",
           "telegram-ads",
@@ -739,19 +736,12 @@
       "app-marketing": "Mobil Uygulama Pazarlama"
     },
     "scopes": {
+      "google-ads-search": "Google Ads Arama Ağı",
       "seo-research": "SEO Araştırması",
       "technical-seo": "Teknik SEO",
-      "aso-optimization": "ASO Çalışması",
-      "aso-localization": "ASO Yerelleştirme",
-      "apple-search-ads": "Apple Search Ads",
-      "google-app-campaigns": "Google App Campaigns (UAC)",
-      "paid-social-for-apps": "Uygulamalar için Ücretli Sosyal Medya",
-      "app-store-cro": "App Store CRO",
-      "app-retention": "Kullanıcı Elde Tutma",
       "content-strategy": "İçerik Stratejisi",
-      "content-writing": "İçerik Yazarlığı",
       "copywriting": "Copywriting Hizmeti",
-      "google-ads-search": "Google Ads Arama Ağı",
+      "content-writing": "İçerik Yazarlığı",
       "local-services-ads": "Local Services Ads (LSA)",
       "ppc-audit": "Reklam Analizi",
       "seo-audit": "SEO Analizi",
@@ -762,6 +752,13 @@
       "youtube-ads": "YouTube Ads",
       "youtube-channel-management": "YouTube Kanal Yönetimi",
       "youtube-creator-pilot": "YouTube Influencer Pilot Projesi",
+      "aso-optimization": "ASO Çalışması",
+      "aso-localization": "ASO Yerelleştirme",
+      "apple-search-ads": "Apple Search Ads",
+      "google-app-campaigns": "Google App Campaigns (UAC)",
+      "paid-social-for-apps": "Uygulamalar için Ücretli Sosyal Medya",
+      "app-store-cro": "App Store CRO",
+      "app-retention": "Kullanıcı Elde Tutma",
       "google-shopping": "Google Shopping"
     },
     "experts": {
@@ -770,7 +767,8 @@
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
     },
     "cases": {
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "Ürün Lansman Stratejisi Vakası"
     },
     "services": {
       "content": "İçerik Pazarlama",
@@ -856,7 +854,8 @@
     "blog-posts": {
       "how-ai-chooses-sources": "Yapay zeka kaynakları nasıl seçer",
       "seo-packages-comparison": "SEO paketleri karşılaştırması",
-      "why-seo-matters-in-2026": "SEO nedir ve neden önemli"
+      "why-seo-matters-in-2026": "SEO nedir ve neden önemli",
+      "international-seo-checklist": "Uluslararası SEO Kontrol Listesi"
     }
   }
 }

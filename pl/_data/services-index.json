@@ -278,7 +278,7 @@
     {
       "slug": "content",
       "url": "/services/content",
-      "title": "Content marketing w wielu językach: stałe zakresy",
+      "title": "Content marketing wielojęzyczny: stałe zakresy",
       "description": "Agencja content marketingowa dla firm publikujących w wielu językach: natywni redaktorzy, jeden standard, sześć pakietów. Starter od 600 USD/mies.",
       "menu": "Content marketing",
       "featured": false,
@@ -383,7 +383,11 @@
           "thai"
         ],
         "blog-posts": [
-          "seo-content-marketing"
+          "multilingual-content-marketing-strategy",
+          "promote-business-with-articles",
+          "seo-content-marketing",
+          "where-to-find-a-copywriter",
+          "writing-strategies"
         ],
         "positions": [
           "business-development-manager",
@@ -715,7 +719,7 @@
     {
       "slug": "ppc",
       "url": "/services/ppc",
-      "title": "Kampanie Google Ads w 15+ językach: stałe ceny",
+      "title": "Kampanie Google Ads: wielojęzyczne, stałe ceny",
       "description": "Prowadzenie kampanii Google Ads: wyszukiwarka, Shopping i remarketing. Kampanie osobno dla każdego rynku, Starter od 400 USD/mies.",
       "menu": "Google Ads",
       "featured": true,
@@ -749,7 +753,9 @@
         ],
         "cases": [
           "alvadi",
-          "bamboo-ppc-landing-pages"
+          "bamboo-ppc-landing-pages",
+          "supreme-hot-bot-international-ppc",
+          "tradevoyage-travel-ppc"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -814,6 +820,9 @@
           "swedish",
           "thai"
         ],
+        "blog-posts": [
+          "international-ppc"
+        ],
         "positions": [
           "ppc-specialist",
           "business-development-manager",
@@ -856,6 +865,9 @@
         "experts": [
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "seo-ecommerce",
@@ -927,8 +939,14 @@
           "thai"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
+          "gdpr-compliant",
+          "international-seo-checklist",
+          "real-competitors-websites-analysis",
           "semrush-competitor-analysis",
+          "seo-international-site",
           "seo-plan",
+          "seo-promotion-analysis",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -1146,15 +1164,29 @@
       "seo-expert": "Specjalista SEO"
     },
     "blog-posts": {
+      "multilingual-content-marketing-strategy": "Strategia content marketingowa",
+      "promote-business-with-articles": "Artykuły promocyjne",
       "seo-content-marketing": "SEO content marketing",
+      "where-to-find-a-copywriter": "Jak znaleźć copywritera",
+      "writing-strategies": "10 technik pisania",
+      "international-ppc": "Międzynarodowa reklama PPC",
+      "analysis-of-search-demand": "Analiza fraz kluczowych",
+      "gdpr-compliant": "RODO na stronie internetowej",
+      "international-seo-checklist": "Checklista międzynarodowego SEO",
+      "real-competitors-websites-analysis": "Analiza stron konkurencji",
       "semrush-competitor-analysis": "Analiza konkurencji w Semrush",
+      "seo-international-site": "SEO strony międzynarodowej",
       "seo-plan": "Plan SEO i harmonogram",
+      "seo-promotion-analysis": "Analiza promocji SEO",
       "seo-packages-comparison": "Porównanie pakietów SEO",
       "why-seo-matters-in-2026": "Czy SEO opłaca się w 2026"
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "supreme-hot-bot-international-ppc": "Case study międzynarodowego PPC",
+      "tradevoyage-travel-ppc": "PPC w branży turystycznej",
+      "product-launch-consulting": "Strategia wprowadzenia produktu na rynek"
     }
   }
 }

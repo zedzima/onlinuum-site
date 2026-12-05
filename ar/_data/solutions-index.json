@@ -3,11 +3,11 @@
     {
       "slug": "b2b-digital-marketing",
       "url": "/solutions/b2b-digital-marketing",
-      "title": "توليد العملاء المحتملين وDemand Generation لقطاع B2B",
+      "title": "توليد العملاء المحتملين B2B متعدد اللغات وDemand Generation",
       "description": "توليد العملاء المحتملين وDemand Generation لقطاع B2B بعدة لغات. نصوص أصلية للتواصل المباشر والتسويق الوارد في كل سوق، ومسار مبيعات واحد.",
       "menu": "التسويق الرقمي لقطاع B2B",
       "featured": true,
-      "scope": "seo-research",
+      "scope": "linkedin-ads",
       "industry": "saas",
       "starting_price": 2500.0,
       "expert_count": 3,
@@ -25,19 +25,12 @@
           "app-marketing"
         ],
         "scopes": [
+          "google-ads-search",
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
           "content-strategy",
-          "content-writing",
           "copywriting",
-          "google-ads-search",
+          "content-writing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit",
@@ -147,7 +140,7 @@
       "industry": "saas",
       "starting_price": 2000.0,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "facets": {
         "domains": [
           "search-marketing",
@@ -185,6 +178,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "services": [
           "content",
@@ -473,6 +469,7 @@
           "thai"
         ],
         "blog-posts": [
+          "international-seo-checklist",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -485,7 +482,7 @@
     {
       "slug": "outsource-digital-marketing",
       "url": "/solutions/outsource-digital-marketing",
-      "title": "Outsource Digital Marketing: الاستعانة بمصادر خارجية",
+      "title": "Outsource Digital Marketing: سيو متعدد اللغات بمصادر خارجية",
       "description": "الاستعانة بمصادر خارجية للتسويق الرقمي عبر خبراء كبار بالاسم، بنطاقات ثابتة وباللغات التي تبيعون بها، كامتداد لفريقكم الداخلي.",
       "menu": "التسويق الرقمي بمصادر خارجية",
       "featured": false,
@@ -509,19 +506,19 @@
         "scopes": [
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
-          "content-strategy",
-          "content-writing",
-          "copywriting",
           "google-ads-search",
+          "content-strategy",
+          "copywriting",
+          "aso-optimization",
+          "google-app-campaigns",
+          "app-retention",
+          "app-store-cro",
+          "apple-search-ads",
+          "aso-localization",
+          "content-writing",
           "google-shopping",
           "local-services-ads",
+          "paid-social-for-apps",
           "ppc-audit",
           "seo-audit",
           "telegram-ads",
@@ -733,19 +730,12 @@
       "app-marketing": "تسويق التطبيقات"
     },
     "scopes": {
+      "google-ads-search": "إعلانات جوجل للبحث",
       "seo-research": "أبحاث السيو",
       "technical-seo": "السيو التقني",
-      "aso-optimization": "تحسين ASO",
-      "aso-localization": "توطين ASO",
-      "apple-search-ads": "Apple Search Ads",
-      "google-app-campaigns": "حملات التطبيقات في Google",
-      "paid-social-for-apps": "إعلانات التواصل للتطبيقات",
-      "app-store-cro": "App Store CRO",
-      "app-retention": "الاحتفاظ بمستخدمي التطبيقات",
       "content-strategy": "استراتيجية المحتوى",
-      "content-writing": "كتابة المحتوى",
       "copywriting": "الكتابة الإعلانية Copywriting",
-      "google-ads-search": "إعلانات جوجل للبحث",
+      "content-writing": "كتابة المحتوى",
       "local-services-ads": "إعلانات الخدمات المحلية",
       "ppc-audit": "تدقيق PPC",
       "seo-audit": "تدقيق SEO",
@@ -756,6 +746,13 @@
       "youtube-ads": "YouTube Ads",
       "youtube-channel-management": "إدارة قناة YouTube",
       "youtube-creator-pilot": "تجربة صناع المحتوى على YouTube",
+      "aso-optimization": "تحسين ASO",
+      "aso-localization": "توطين ASO",
+      "apple-search-ads": "Apple Search Ads",
+      "google-app-campaigns": "حملات التطبيقات في Google",
+      "paid-social-for-apps": "إعلانات التواصل للتطبيقات",
+      "app-store-cro": "App Store CRO",
+      "app-retention": "الاحتفاظ بمستخدمي التطبيقات",
       "google-shopping": "Google Shopping"
     },
     "experts": {
@@ -764,7 +761,8 @@
       "alaaddin-saracyakupoglu": "علاء الدين ساراتشياكوبوغلو"
     },
     "cases": {
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "دراسة حالة استراتيجية إطلاق منتج"
     },
     "services": {
       "content": "التسويق بالمحتوى",
@@ -849,7 +847,8 @@
     "blog-posts": {
       "how-ai-chooses-sources": "كيف يختار الذكاء الاصطناعي مصادره",
       "seo-packages-comparison": "مقارنة باقات السيو",
-      "why-seo-matters-in-2026": "أهمية السيو في 2026"
+      "why-seo-matters-in-2026": "أهمية السيو في 2026",
+      "international-seo-checklist": "قائمة تحقق السيو الدولي"
     }
   }
 }

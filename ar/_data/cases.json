@@ -126,6 +126,166 @@
           "english"
         ]
       }
+    },
+    {
+      "slug": "product-launch-consulting",
+      "url": "/cases/product-launch-consulting",
+      "title": "Product launch strategy مبنية على الطلب في البحث: دراسة حالة",
+      "card_title": "دراسة حالة استراتيجية إطلاق منتج",
+      "description": "بحث الطلب في البحث لمنتج جديد لأمن المعلومات: 80% من الاستعلامات المفترضة لم تصب، ولدى المنافسين آلاف الصفحات، فغيّر العميل اتجاهه.",
+      "menu": "دراسة حالة استراتيجية إطلاق منتج",
+      "featured": false,
+      "client": "",
+      "image": "/_media/images/cases/product-launch-consulting/product-launch-consulting-cover.svg",
+      "image_mode": "",
+      "service": "seo",
+      "industry": "saas",
+      "country": "usa",
+      "language": "english",
+      "results": [],
+      "primary_result": null,
+      "timeline": null,
+      "facets": {
+        "scopes": [
+          "seo-research"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "saas"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "ireland",
+          "france",
+          "germany"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "supreme-hot-bot-international-ppc",
+      "url": "/cases/supreme-hot-bot-international-ppc",
+      "title": "دراسة حالة PPC دولية: عائد الاستثمار 483% في أمريكا وأوروبا",
+      "card_title": "دراسة حالة PPC دولية",
+      "description": "PPC case study لتطبيق شراء إصدارات Supreme في أمريكا وأوروبا: 34% من مشتريات الموسم، وعائد الاستثمار 483% في ثلاثة أشهر، و52% من impression share.",
+      "menu": "دراسة حالة PPC دولية",
+      "featured": false,
+      "client": "Supreme Hot Bot",
+      "image": "/_media/images/cases/supreme-hot-bot-international-ppc/supreme-hot-bot-international-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "483%",
+          "label": "عائد الاستثمار خلال ثلاثة أشهر"
+        },
+        {
+          "value": "34%",
+          "label": "من كل مشتريات الموسم"
+        },
+        {
+          "value": "77%",
+          "label": "من مرات الظهور في المركز الأول"
+        }
+      ],
+      "primary_result": {
+        "value": "483%",
+        "label": "عائد الاستثمار خلال ثلاثة أشهر"
+      },
+      "timeline": {
+        "value": "34%",
+        "label": "من كل مشتريات الموسم"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "tradevoyage-travel-ppc",
+      "url": "/cases/tradevoyage-travel-ppc",
+      "title": "PPC للقطاع السياحي: مضاعفة CTR لوكالة سفر",
+      "card_title": "PPC للقطاع السياحي",
+      "description": "التسويق السياحي عبر إعلانات البحث والعرض لوكالة سفر: ارتفع CTR لحملة الجبل الأسود من 11% إلى 24.5% في عام، بنقرة بين $0.04 و0.06 دون متوسط المنطقة.",
+      "menu": "PPC للقطاع السياحي",
+      "featured": false,
+      "client": "TradeVoyage",
+      "image": "/_media/images/cases/tradevoyage-travel-ppc/tradevoyage-travel-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "hospitality",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "2.2x",
+          "label": "CTR في البحث، الجبل الأسود"
+        },
+        {
+          "value": "2.7x",
+          "label": "CTR في البحث، إيطاليا"
+        },
+        {
+          "value": "-33%",
+          "label": "تكلفة النقرة، الجبل الأسود"
+        }
+      ],
+      "primary_result": {
+        "value": "2.2x",
+        "label": "CTR في البحث، الجبل الأسود"
+      },
+      "timeline": {
+        "value": "2.7x",
+        "label": "CTR في البحث، إيطاليا"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ]
+      }
+    },
+    {
+      "slug": "weight-loss-clinic-google-analytics",
+      "url": "/cases/weight-loss-clinic-google-analytics",
+      "title": "Google Analytics Subdomain Tracking: دراسة حالة لعيادات",
+      "card_title": "Google Analytics للنطاقات الفرعية",
+      "description": "إعداد Google Analytics لسلسلة عيادات لكل مدينة فيها نطاق فرعي: تقارير لكل فرع، وفلتر لعناوين URL الكاملة، ووسمان في GTM للمكالمات والنماذج والحجوزات.",
+      "menu": "Google Analytics للنطاقات الفرعية",
+      "featured": false,
+      "client": "Weight-loss clinic chain",
+      "image": "/_media/images/cases/weight-loss-clinic-google-analytics/weight-loss-clinic-google-analytics-cover.svg",
+      "image_mode": "",
+      "service": "analytics",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [],
+      "primary_result": null,
+      "timeline": null
     }
   ],
   "labels": {
@@ -135,14 +295,16 @@
       "web-marketing": "تسويق المواقع"
     },
     "scopes": {
-      "google-ads-search": "إعلانات جوجل للبحث"
+      "google-ads-search": "إعلانات جوجل للبحث",
+      "seo-research": "أبحاث السيو"
     },
     "experts": {
       "dima-gerko": "ديما غيركو",
       "vitali-bakun": "فيتالي باكون"
     },
     "services": {
-      "ppc": "PPC"
+      "ppc": "PPC",
+      "seo": "سيو SEO"
     },
     "industries": {
       "automotive": "السيارات",
@@ -151,10 +313,16 @@
     },
     "countries": {
       "eu": "الاتحاد الأوروبي",
-      "estonia": "إستونيا"
+      "estonia": "إستونيا",
+      "usa": "الولايات المتحدة",
+      "uk": "المملكة المتحدة",
+      "ireland": "أيرلندا",
+      "france": "فرنسا",
+      "germany": "ألمانيا"
     },
     "solutions": {
-      "b2b-digital-marketing": "التسويق الرقمي لقطاع B2B"
+      "b2b-digital-marketing": "التسويق الرقمي لقطاع B2B",
+      "digital-marketing-consulting": "استشارات التسويق الرقمي"
     },
     "languages": {
       "english": "الإنجليزية"

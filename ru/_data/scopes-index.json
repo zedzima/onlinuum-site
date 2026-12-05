@@ -37,7 +37,8 @@
           "ai-visibility",
           "global-seo",
           "international-seo",
-          "multilingual-seo"
+          "multilingual-seo",
+          "outsource-digital-marketing"
         ],
         "services": [
           "aeo"
@@ -174,8 +175,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-conversion-retention"
@@ -289,8 +289,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-conversion-retention"
@@ -401,8 +400,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-user-acquisition"
@@ -517,8 +515,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "aso"
@@ -637,8 +634,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "aso"
@@ -811,12 +807,15 @@
           "malay",
           "slovenian"
         ],
+        "blog-posts": [
+          "multilingual-content-marketing-strategy"
+        ],
         "positions": [
           "marketing-consultant"
         ]
       },
       "case_count": 2,
-      "article_count": 0
+      "article_count": 1
     },
     {
       "slug": "content-rewriting",
@@ -975,6 +974,7 @@
           "slovenian"
         ],
         "blog-posts": [
+          "multilingual-content-marketing-strategy",
           "seo-content-marketing"
         ],
         "positions": [
@@ -984,7 +984,7 @@
         ]
       },
       "case_count": 0,
-      "article_count": 1
+      "article_count": 2
     },
     {
       "slug": "content-writing",
@@ -1145,14 +1145,15 @@
           "slovenian"
         ],
         "blog-posts": [
-          "where-to-find-a-copywriter"
+          "where-to-find-a-copywriter",
+          "writing-strategies"
         ],
         "positions": [
           "social-media-manager"
         ]
       },
       "case_count": 0,
-      "article_count": 1
+      "article_count": 2
     },
     {
       "slug": "cross-market-setup",
@@ -1294,6 +1295,7 @@
         ],
         "blog-posts": [
           "international-ppc",
+          "international-seo-checklist",
           "seo-international-site",
           "seo-packages-comparison"
         ],
@@ -1303,7 +1305,7 @@
         ]
       },
       "case_count": 1,
-      "article_count": 3
+      "article_count": 4
     },
     {
       "slug": "facebook-marketing",
@@ -1497,8 +1499,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-user-acquisition"
@@ -2176,10 +2177,10 @@
       "slug": "local-services-ads",
       "url": "/scopes/local-services-ads",
       "title": "Local Services Ads: ведение рекламы с оплатой за лид",
-      "description": "Ведение Local Services Ads: настройка и верификация профиля, работа с отзывами и контроль качества лидов. Оплата за лид, от $300/мес. Смотрите цены.",
+      "description": "Ведение Local Services Ads: настройка и верификация профиля, работа с отзывами и контроль качества лидов. Оплата за лид, от $200/мес. Смотрите цены.",
       "menu": "Реклама Local Services Ads",
       "featured": false,
-      "from_price": 300,
+      "from_price": 200,
       "delivery": "monthly",
       "expert_count": 2,
       "industry_count": 4,
@@ -2534,7 +2535,7 @@
       "expert_count": 2,
       "industry_count": 5,
       "country_count": 8,
-      "language_count": 7,
+      "language_count": 9,
       "task_count": 5,
       "facets": {
         "domains": [
@@ -2549,8 +2550,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-user-acquisition",
@@ -2614,6 +2614,8 @@
           "spanish",
           "polish",
           "portuguese",
+          "chinese",
+          "japanese",
           "bulgarian",
           "czech",
           "danish",
@@ -4233,10 +4235,10 @@
       "global-seo": "Глобальное SEO",
       "international-seo": "Международное SEO",
       "multilingual-seo": "Мультиязычное SEO",
+      "outsource-digital-marketing": "Аутсорсинг маркетинга",
       "digital-marketing-strategy": "Маркетинговая стратегия",
       "digital-marketing-consulting": "Маркетинговый консалтинг",
       "international-marketing": "Международный маркетинг",
-      "outsource-digital-marketing": "Аутсорсинг маркетинга",
       "b2b-digital-marketing": "B2B-маркетинг",
       "seo-ecommerce": "SEO для интернет-магазинов"
     },
@@ -4353,15 +4355,20 @@
       "turkish": "Турецкий",
       "urdu": "Урду",
       "hindi": "Хинди",
-      "malay": "Малайский"
+      "malay": "Малайский",
+      "chinese": "Китайский",
+      "japanese": "Японский"
     },
     "blog-posts": {
       "how-ai-chooses-sources": "Как ИИ выбирает источники",
       "why-seo-matters-in-2026": "Почему SEO важно в 2026",
+      "multilingual-content-marketing-strategy": "Стратегия контент-маркетинга",
       "seo-content-marketing": "SEO и контент-маркетинг",
       "promote-business-with-articles": "Публикации в СМИ",
       "where-to-find-a-copywriter": "Как найти копирайтера",
+      "writing-strategies": "10 техник письма",
       "international-ppc": "Контекстная реклама на разных языках",
+      "international-seo-checklist": "Чек-лист международного SEO",
       "seo-international-site": "Продвижение международного сайта",
       "seo-packages-comparison": "Сравнение SEO-пакетов",
       "html5-banners-sushi-case": "HTML5-баннеры для рекламы: кейс",

@@ -753,6 +753,9 @@
           "slovak",
           "croatian"
         ],
+        "blog-posts": [
+          "gdpr-compliant"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -854,7 +857,7 @@
       "scope_count": 20,
       "service_count": 7,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -892,6 +895,9 @@
         "experts": [
           "vitali-bakun",
           "dima-gerko"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -951,7 +957,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -995,6 +1001,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1227,7 +1236,7 @@
       "scope_count": 10,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -1256,6 +1265,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -2952,7 +2964,7 @@
     {
       "slug": "uk",
       "url": "/countries/uk",
-      "title": "イギリス市場のSEOとデジタルマーケティング｜ロンドン",
+      "title": "イギリス市場の多言語SEOとデジタルマーケティング｜ロンドン",
       "description": "イギリス市場に進出する海外ブランドのためのデジタルマーケティング。イギリス英語ネイティブの専門家が、パッケージ化されたサービスで実行します。",
       "menu": "イギリス",
       "featured": false,
@@ -2966,7 +2978,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3011,6 +3023,9 @@
           "vitali-bakun",
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -3076,7 +3091,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 2,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3122,6 +3137,10 @@
           "vitali-bakun",
           "alaaddin-saracyakupoglu"
         ],
+        "cases": [
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
+        ],
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
@@ -3156,6 +3175,7 @@
           "spanish"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "semrush-competitor-analysis",
           "seo-packages-comparison",
@@ -3263,8 +3283,10 @@
     },
     "blog-posts": {
       "seo-packages-comparison": "SEO対策の費用比較",
+      "gdpr-compliant": "WebサイトのGDPR対応",
       "how-ai-chooses-sources": "AIが引用先を選ぶ基準",
       "why-seo-matters-in-2026": "2026年のSEOの必要性",
+      "analysis-of-search-demand": "検索クエリ分析",
       "semrush-competitor-analysis": "Semrushの競合分析"
     },
     "positions": {
@@ -3277,7 +3299,9 @@
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "新製品のローンチ戦略の導入事例",
+      "supreme-hot-bot-international-ppc": "海外リスティング広告の導入事例"
     }
   }
 }

@@ -3,11 +3,11 @@
     {
       "slug": "b2b-digital-marketing",
       "url": "/solutions/b2b-digital-marketing",
-      "title": "Marketing B2B: lead generation e demand generation",
+      "title": "Marketing B2B multilingue: lead e demand generation",
       "description": "Agenzia di lead generation e demand generation B2B in più lingue: testi madrelingua outbound e inbound per mercato, una pipeline, un report sui ricavi.",
       "menu": "Marketing B2B",
       "featured": true,
-      "scope": "seo-research",
+      "scope": "linkedin-ads",
       "industry": "saas",
       "starting_price": 2500.0,
       "expert_count": 3,
@@ -25,19 +25,12 @@
           "app-marketing"
         ],
         "scopes": [
+          "google-ads-search",
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
           "content-strategy",
-          "content-writing",
           "copywriting",
-          "google-ads-search",
+          "content-writing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit",
@@ -146,7 +139,7 @@
       "industry": "saas",
       "starting_price": 2000.0,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "facets": {
         "domains": [
           "search-marketing",
@@ -184,6 +177,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "services": [
           "content",
@@ -469,6 +465,7 @@
           "thai"
         ],
         "blog-posts": [
+          "international-seo-checklist",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -481,7 +478,7 @@
     {
       "slug": "outsource-digital-marketing",
       "url": "/solutions/outsource-digital-marketing",
-      "title": "Outsourcing marketing con specialisti senior dedicati",
+      "title": "Outsourcing marketing e SEO multilingue con senior dedicati",
       "description": "Outsourcing del marketing digitale a specialisti senior dedicati, a pacchetti a prezzo fisso e nelle lingue in cui vendete, come estensione del team.",
       "menu": "Outsourcing del marketing",
       "featured": false,
@@ -505,19 +502,19 @@
         "scopes": [
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
-          "content-strategy",
-          "content-writing",
-          "copywriting",
           "google-ads-search",
+          "content-strategy",
+          "copywriting",
+          "aso-optimization",
+          "google-app-campaigns",
+          "app-retention",
+          "app-store-cro",
+          "apple-search-ads",
+          "aso-localization",
+          "content-writing",
           "google-shopping",
           "local-services-ads",
+          "paid-social-for-apps",
           "ppc-audit",
           "seo-audit",
           "telegram-ads",
@@ -727,19 +724,12 @@
       "app-marketing": "Marketing per app"
     },
     "scopes": {
+      "google-ads-search": "Campagne Google Ads",
       "seo-research": "Ricerca SEO",
       "technical-seo": "SEO tecnica",
-      "aso-optimization": "Ottimizzazione ASO",
-      "aso-localization": "Localizzazione ASO",
-      "apple-search-ads": "Apple Search Ads",
-      "google-app-campaigns": "Gestione Google App Campaigns",
-      "paid-social-for-apps": "Social a pagamento per le app",
-      "app-store-cro": "CRO per App Store",
-      "app-retention": "App retention",
       "content-strategy": "Content strategy",
-      "content-writing": "Creazione contenuti",
       "copywriting": "Copywriting di conversione",
-      "google-ads-search": "Campagne Google Ads",
+      "content-writing": "Creazione contenuti",
       "local-services-ads": "Annunci di servizi locali",
       "ppc-audit": "Audit PPC",
       "seo-audit": "Audit SEO",
@@ -750,6 +740,13 @@
       "youtube-ads": "Campagne YouTube Ads",
       "youtube-channel-management": "Gestione canale YouTube",
       "youtube-creator-pilot": "Progetto pilota con creator YouTube",
+      "aso-optimization": "Ottimizzazione ASO",
+      "aso-localization": "Localizzazione ASO",
+      "apple-search-ads": "Apple Search Ads",
+      "google-app-campaigns": "Gestione Google App Campaigns",
+      "paid-social-for-apps": "Social a pagamento per le app",
+      "app-store-cro": "CRO per App Store",
+      "app-retention": "App retention",
       "google-shopping": "Google Shopping"
     },
     "experts": {
@@ -758,7 +755,8 @@
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
     },
     "cases": {
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "Case study sulla strategia di lancio di un prodotto"
     },
     "services": {
       "content": "Content marketing",
@@ -842,7 +840,8 @@
     "blog-posts": {
       "how-ai-chooses-sources": "Come le AI scelgono le fonti",
       "seo-packages-comparison": "Prezzi SEO a confronto",
-      "why-seo-matters-in-2026": "A cosa serve la SEO nel 2026"
+      "why-seo-matters-in-2026": "A cosa serve la SEO nel 2026",
+      "international-seo-checklist": "Checklist SEO internazionale"
     }
   }
 }

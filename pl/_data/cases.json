@@ -126,6 +126,166 @@
           "english"
         ]
       }
+    },
+    {
+      "slug": "product-launch-consulting",
+      "url": "/cases/product-launch-consulting",
+      "title": "Strategia wprowadzenia produktu na rynek: case study",
+      "card_title": "Strategia wprowadzenia produktu na rynek",
+      "description": "Badanie popytu dla nowego produktu z obszaru bezpieczeństwa IT: 80% zakładanych zapytań nie trafiło, konkurenci mieli tysiące stron, a klient zmienił kurs.",
+      "menu": "Strategia wprowadzenia produktu na rynek",
+      "featured": false,
+      "client": "",
+      "image": "/_media/images/cases/product-launch-consulting/product-launch-consulting-cover.svg",
+      "image_mode": "",
+      "service": "seo",
+      "industry": "saas",
+      "country": "usa",
+      "language": "english",
+      "results": [],
+      "primary_result": null,
+      "timeline": null,
+      "facets": {
+        "scopes": [
+          "seo-research"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "saas"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "ireland",
+          "france",
+          "germany"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "supreme-hot-bot-international-ppc",
+      "url": "/cases/supreme-hot-bot-international-ppc",
+      "title": "Międzynarodowe PPC: ROI Google Ads 483% w USA i Europie",
+      "card_title": "Case study międzynarodowego PPC",
+      "description": "PPC dla aplikacji kupującej dropy Supreme w USA i Europie: 34% zakupów sezonu, ROI Google Ads 483% w trzy miesiące i 52% udziału w wyświetleniach.",
+      "menu": "Case study międzynarodowego PPC",
+      "featured": false,
+      "client": "Supreme Hot Bot",
+      "image": "/_media/images/cases/supreme-hot-bot-international-ppc/supreme-hot-bot-international-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "483%",
+          "label": "ROI w ciągu trzech miesięcy"
+        },
+        {
+          "value": "34%",
+          "label": "Wszystkich zakupów sezonu"
+        },
+        {
+          "value": "77%",
+          "label": "Wyświetleń na pierwszej pozycji"
+        }
+      ],
+      "primary_result": {
+        "value": "483%",
+        "label": "ROI w ciągu trzech miesięcy"
+      },
+      "timeline": {
+        "value": "34%",
+        "label": "Wszystkich zakupów sezonu"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "tradevoyage-travel-ppc",
+      "url": "/cases/tradevoyage-travel-ppc",
+      "title": "Reklama biura podróży w PPC: CTR wzrósł ponad dwukrotnie",
+      "card_title": "PPC w branży turystycznej",
+      "description": "Reklama biura podróży w sieci wyszukiwania i sieci reklamowej: CTR dla Czarnogóry wzrósł z 11% do 24,5% w rok przy kliknięciach po 0,04–0,06 USD.",
+      "menu": "PPC w branży turystycznej",
+      "featured": false,
+      "client": "TradeVoyage",
+      "image": "/_media/images/cases/tradevoyage-travel-ppc/tradevoyage-travel-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "hospitality",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "2,2x",
+          "label": "CTR w wyszukiwarce, Czarnogóra"
+        },
+        {
+          "value": "2,7x",
+          "label": "CTR w wyszukiwarce, Włochy"
+        },
+        {
+          "value": "-33%",
+          "label": "Koszt kliknięcia, Czarnogóra"
+        }
+      ],
+      "primary_result": {
+        "value": "2,2x",
+        "label": "CTR w wyszukiwarce, Czarnogóra"
+      },
+      "timeline": {
+        "value": "2,7x",
+        "label": "CTR w wyszukiwarce, Włochy"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ]
+      }
+    },
+    {
+      "slug": "weight-loss-clinic-google-analytics",
+      "url": "/cases/weight-loss-clinic-google-analytics",
+      "title": "Google Analytics dla subdomen: case study konfiguracji",
+      "card_title": "Google Analytics dla subdomen",
+      "description": "Konfiguracja Google Analytics dla kliniki z subdomeną w każdym mieście: raporty oddziałów, filtr pełnych URL i dwa tagi GTM do telefonów i formularzy.",
+      "menu": "Google Analytics dla subdomen",
+      "featured": false,
+      "client": "Weight-loss clinic chain",
+      "image": "/_media/images/cases/weight-loss-clinic-google-analytics/weight-loss-clinic-google-analytics-cover.svg",
+      "image_mode": "",
+      "service": "analytics",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [],
+      "primary_result": null,
+      "timeline": null
     }
   ],
   "labels": {
@@ -135,14 +295,16 @@
       "web-marketing": "Marketing WWW"
     },
     "scopes": {
-      "google-ads-search": "Reklama w Google"
+      "google-ads-search": "Reklama w Google",
+      "seo-research": "Analiza SEO"
     },
     "experts": {
       "dima-gerko": "Dima Gerko",
       "vitali-bakun": "Vitali Bakun"
     },
     "services": {
-      "ppc": "Google Ads"
+      "ppc": "Google Ads",
+      "seo": "Pozycjonowanie"
     },
     "industries": {
       "automotive": "Motoryzacja",
@@ -151,10 +313,16 @@
     },
     "countries": {
       "eu": "Unia Europejska",
-      "estonia": "Estonia"
+      "estonia": "Estonia",
+      "usa": "USA",
+      "uk": "Wielka Brytania",
+      "ireland": "Irlandia",
+      "france": "Francja",
+      "germany": "Niemcy"
     },
     "solutions": {
-      "b2b-digital-marketing": "Marketing internetowy B2B"
+      "b2b-digital-marketing": "Marketing internetowy B2B",
+      "digital-marketing-consulting": "Doradztwo marketingowe"
     },
     "languages": {
       "english": "Angielski"

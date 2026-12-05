@@ -3,11 +3,11 @@
     {
       "slug": "b2b-digital-marketing",
       "url": "/solutions/b2b-digital-marketing",
-      "title": "יצירת לידים ו-Demand Generation ל-B2B בכמה שפות",
+      "title": "יצירת לידים ו-Demand Generation רב לשוני ל-B2B",
       "description": "יצירת לידים ו-Demand Generation ל-B2B בכמה שפות. טקסטים ילידיים לפנייה יזומה ולשיווק נכנס בכל שוק, פייפליין אחד ודוח הכנסות אחד.",
       "menu": "שיווק דיגיטלי ל-B2B",
       "featured": true,
-      "scope": "seo-research",
+      "scope": "linkedin-ads",
       "industry": "saas",
       "starting_price": 2500.0,
       "expert_count": 3,
@@ -25,19 +25,12 @@
           "app-marketing"
         ],
         "scopes": [
+          "google-ads-search",
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
           "content-strategy",
-          "content-writing",
           "copywriting",
-          "google-ads-search",
+          "content-writing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit",
@@ -146,7 +139,7 @@
       "industry": "saas",
       "starting_price": 2000.0,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "facets": {
         "domains": [
           "search-marketing",
@@ -184,6 +177,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "services": [
           "content",
@@ -469,6 +465,7 @@
           "thai"
         ],
         "blog-posts": [
+          "international-seo-checklist",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -481,7 +478,7 @@
     {
       "slug": "outsource-digital-marketing",
       "url": "/solutions/outsource-digital-marketing",
-      "title": "שיווק במיקור חוץ למומחים בכירים בשמם",
+      "title": "שיווק במיקור חוץ ו-SEO רב לשוני עם מומחים בכירים",
       "description": "שיווק במיקור חוץ למומחים בכירים בשמם, במודולים קבועים ובשפות שבהן אתם מוכרים, כהרחבה של הצוות הפנימי שלכם.",
       "menu": "שיווק במיקור חוץ",
       "featured": false,
@@ -505,19 +502,19 @@
         "scopes": [
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
-          "content-strategy",
-          "content-writing",
-          "copywriting",
           "google-ads-search",
+          "content-strategy",
+          "copywriting",
+          "aso-optimization",
+          "google-app-campaigns",
+          "app-retention",
+          "app-store-cro",
+          "apple-search-ads",
+          "aso-localization",
+          "content-writing",
           "google-shopping",
           "local-services-ads",
+          "paid-social-for-apps",
           "ppc-audit",
           "seo-audit",
           "telegram-ads",
@@ -727,19 +724,12 @@
       "app-marketing": "שיווק אפליקציות"
     },
     "scopes": {
+      "google-ads-search": "קמפיין חיפוש בגוגל",
       "seo-research": "מחקר SEO",
       "technical-seo": "קידום אתרים טכני",
-      "aso-optimization": "אופטימיזציית ASO",
-      "aso-localization": "לוקליזציית ASO",
-      "apple-search-ads": "Apple Search Ads",
-      "google-app-campaigns": "קמפייני אפליקציות בגוגל",
-      "paid-social-for-apps": "רשתות חברתיות ממומנות לאפליקציות",
-      "app-store-cro": "App Store CRO",
-      "app-retention": "שימור משתמשים באפליקציה",
       "content-strategy": "אסטרטגיית תוכן",
-      "content-writing": "כתיבת תוכן",
       "copywriting": "קופירייטינג",
-      "google-ads-search": "קמפיין חיפוש בגוגל",
+      "content-writing": "כתיבת תוכן",
       "local-services-ads": "מודעות לשירותים מקומיים (LSA)",
       "ppc-audit": "אודיט PPC",
       "seo-audit": "אודיט SEO",
@@ -750,6 +740,13 @@
       "youtube-ads": "פרסום ביוטיוב",
       "youtube-channel-management": "ניהול ערוץ יוטיוב",
       "youtube-creator-pilot": "פיילוט יוצרי יוטיוב",
+      "aso-optimization": "אופטימיזציית ASO",
+      "aso-localization": "לוקליזציית ASO",
+      "apple-search-ads": "Apple Search Ads",
+      "google-app-campaigns": "קמפייני אפליקציות בגוגל",
+      "paid-social-for-apps": "רשתות חברתיות ממומנות לאפליקציות",
+      "app-store-cro": "App Store CRO",
+      "app-retention": "שימור משתמשים באפליקציה",
       "google-shopping": "פרסום בגוגל שופינג"
     },
     "experts": {
@@ -758,7 +755,8 @@
       "alaaddin-saracyakupoglu": "אלאאדין סרצ'יאקופולו"
     },
     "cases": {
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "קייס אסטרטגיית השקת מוצר"
     },
     "services": {
       "content": "שיווק תוכן",
@@ -842,7 +840,8 @@
     "blog-posts": {
       "how-ai-chooses-sources": "איך AI בוחר מקורות",
       "seo-packages-comparison": "השוואת חבילות SEO",
-      "why-seo-matters-in-2026": "למה SEO חשוב ב-2026"
+      "why-seo-matters-in-2026": "למה SEO חשוב ב-2026",
+      "international-seo-checklist": "צ'קליסט SEO בינלאומי"
     }
   }
 }

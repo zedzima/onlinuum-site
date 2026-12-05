@@ -170,7 +170,7 @@
     {
       "slug": "bulgaria",
       "url": "/countries/bulgaria",
-      "title": "Bulgaristan Pazarı İçin Dijital Pazarlama Hizmetleri",
+      "title": "Bulgaristan Pazarı İçin Uluslararası Dijital Pazarlama",
       "description": "Bulgaristan pazarında dijital pazarlama: sabit fiyatlı paketler, anadil Bulgarca uygulama, Sofya'da ofis gerekmez. Hizmetleri inceleyin.",
       "menu": "Bulgaristan",
       "featured": false,
@@ -503,7 +503,7 @@
     {
       "slug": "denmark",
       "url": "/countries/denmark",
-      "title": "Danimarka İhracatı İçin Pazarlama Ajansı ve SEO",
+      "title": "Danimarka İhracatı İçin Uluslararası Pazarlama ve SEO",
       "description": "Danimarka ihracat pazarı için dışarıdan ajans hizmeti: sabit fiyatlı paketler, gerektiği yerde Danca, Kopenhag ofisi yok. Hizmetleri inceleyin.",
       "menu": "Danimarka",
       "featured": false,
@@ -754,6 +754,9 @@
           "slovak",
           "croatian"
         ],
+        "blog-posts": [
+          "gdpr-compliant"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -855,7 +858,7 @@
       "scope_count": 20,
       "service_count": 7,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -893,6 +896,9 @@
         "experts": [
           "vitali-bakun",
           "dima-gerko"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -952,7 +958,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -996,6 +1002,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1230,7 +1239,7 @@
       "scope_count": 10,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -1259,6 +1268,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -2143,7 +2155,7 @@
     {
       "slug": "romania",
       "url": "/countries/romania",
-      "title": "Romanya Pazarı İçin Dijital Pazarlama Hizmetleri",
+      "title": "Romanya Pazarı İçin Uluslararası Dijital Pazarlama",
       "description": "18,1 milyonluk AB pazarı Romanya'ya giren şirketler için dijital pazarlama: sabit fiyatlı paketler, anadil Rumence uygulama, Bükreş ofisi gerekmez.",
       "menu": "Romanya",
       "featured": false,
@@ -2378,7 +2390,7 @@
     {
       "slug": "slovenia",
       "url": "/countries/slovenia",
-      "title": "Slovenya Pazarı İçin Dijital Pazarlama Hizmetleri",
+      "title": "Slovenya Pazarı İçin Uluslararası Dijital Pazarlama",
       "description": "Slovenya pazarına açılan uluslararası şirketler için dijital pazarlama: sabit fiyatlı paketler, anadil uygulama, Orta Avrupa ile Adriyatik arasında köprü.",
       "menu": "Slovenya",
       "featured": false,
@@ -3033,7 +3045,7 @@
     {
       "slug": "uk",
       "url": "/countries/uk",
-      "title": "İngiltere Pazarı İçin SEO ve Dijital Pazarlama",
+      "title": "İngiltere Pazarı İçin Çok Dilli SEO ve Dijital Pazarlama",
       "description": "İngiltere pazarına açılan uluslararası markalar için dijital pazarlama: anadili İngiliz İngilizcesi olan uzmanlarla paketlenmiş hizmetler. Başlayın.",
       "menu": "Birleşik Krallık",
       "featured": false,
@@ -3047,7 +3059,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3092,6 +3104,9 @@
           "vitali-bakun",
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -3157,7 +3172,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 2,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3203,6 +3218,10 @@
           "vitali-bakun",
           "alaaddin-saracyakupoglu"
         ],
+        "cases": [
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
+        ],
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
@@ -3237,6 +3256,7 @@
           "spanish"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "semrush-competitor-analysis",
           "seo-packages-comparison",
@@ -3345,8 +3365,10 @@
     },
     "blog-posts": {
       "seo-packages-comparison": "SEO paketleri karşılaştırması",
+      "gdpr-compliant": "Web Siteleri İçin GDPR Uyumu",
       "how-ai-chooses-sources": "Yapay zeka kaynakları nasıl seçer",
       "why-seo-matters-in-2026": "SEO nedir ve neden önemli",
+      "analysis-of-search-demand": "Arama Sorgusu Analizi",
       "semrush-competitor-analysis": "Semrush ile rakip analizi"
     },
     "positions": {
@@ -3359,7 +3381,9 @@
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "Ürün Lansman Stratejisi Vakası",
+      "supreme-hot-bot-international-ppc": "Uluslararası Google Ads Vakası"
     }
   }
 }

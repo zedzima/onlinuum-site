@@ -1586,8 +1586,9 @@
         
         
         
+        
         <div class="pricing-package "
-             data-one-time="false" data-monthly="true" data-yearly="true">
+             data-one-time="true" data-monthly="false" data-yearly="false">
             
 
             <div class="package-header">
@@ -1603,15 +1604,12 @@
 
             <div class="package-price">
                 <div class="package-price-main">
-                    <span class="price-current" data-monthly="600">$600</span>
-                    <span class="price-period"
-                          data-monthly-label="/month"
-                          data-yearly-label="/month">/month</span>
+                    
+                    
+                    <span class="price-current">$600</span>
+                    <span class="price-period price-period-once">One-time</span>
+                    
                 </div>
-                
-                <span class="package-savings">
-                    Save $<span class="savings-amount">0</span>/year
-                </span>
                 
             </div>
 
@@ -1639,6 +1637,7 @@
         
         
         
+        
         <div class="pricing-package pricing-package-highlighted"
              data-one-time="false" data-monthly="true" data-yearly="true">
             
@@ -1658,10 +1657,12 @@
 
             <div class="package-price">
                 <div class="package-price-main">
+                    
                     <span class="price-current" data-monthly="2000">$2,000</span>
                     <span class="price-period"
                           data-monthly-label="/month"
                           data-yearly-label="/month">/month</span>
+                    
                 </div>
                 
                 <span class="package-savings">
@@ -1698,6 +1699,7 @@
         
         
         
+        
         <div class="pricing-package "
              data-one-time="false" data-monthly="true" data-yearly="true">
             
@@ -1715,10 +1717,12 @@
 
             <div class="package-price">
                 <div class="package-price-main">
+                    
                     <span class="price-current" data-monthly="4500">$4,500</span>
                     <span class="price-period"
                           data-monthly-label="/month"
                           data-yearly-label="/month">/month</span>
+                    
                 </div>
                 
                 <span class="package-savings">
@@ -3032,6 +3036,133 @@
 
 
 
+
+<section class="catalog-mini-block" data-source="scopes">
+
+    <div class="catalog-mini-header">
+        <div class="catalog-mini-header-text">
+            <span class="tag tag-accent">RELATED SERVICES</span>
+            <h2>Related Scopes of Work</h2>
+            <p class="catalog-mini-subtitle">Fixed-price scopes that support your marketplace listings.</p>
+        </div>
+        <div class="carousel-nav catalog-mini-nav">
+            <button class="carousel-btn catalog-mini-prev" aria-label="Previous">&larr;</button>
+            <button class="carousel-btn catalog-mini-next" aria-label="Next">&rarr;</button>
+        </div>
+    </div>
+
+    <div class="catalog-mini-grid entity-card-grid">
+        
+        
+        
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a href="/scopes/content-rewriting/" class="scope-card entity-card entity-card-padded">
+    <div class="service-card-header">
+        <div class="entity-card-title">Content Rewriting</div>
+        <div class="service-card-icon" style="--icon-url: url('/_media/icons/pen-tool.svg?v=82e79ed6')"></div>
+    </div>
+    
+    <p class="entity-card-copy">Content rewriting services for pages you already published: website rewrites, blog refreshes, editing and repurposing. 5 pages from $700.</p>
+    
+    
+    
+    <div class="scope-card-meta entity-card-meta-row">
+        <span class="scope-metric entity-card-stat">5 domains</span>
+        <span class="scope-metric entity-card-stat">4 services</span>
+        <span class="scope-metric entity-card-stat">8 industries</span>
+        <span class="scope-metric entity-card-stat">8 countries</span>
+        <span class="scope-metric entity-card-stat">7 languages</span>
+        <span class="scope-metric entity-card-stat">6 tasks</span>
+    </div>
+    
+    <div class="scope-card-footer entity-card-footer">
+        
+        <span class="scope-price entity-card-price">From $700</span>
+        
+        <span class="scope-cta entity-card-cta">View Scope</span>
+    </div>
+</a>
+        
+    </div>
+
+    
+</section>
+
+<script>
+(function() {
+    var section = document.currentScript.previousElementSibling;
+    var grid = section.querySelector('.catalog-mini-grid');
+    var prevBtn = section.querySelector('.catalog-mini-prev');
+    var nextBtn = section.querySelector('.catalog-mini-next');
+    if (!grid || !prevBtn || !nextBtn) return;
+
+    function scrollToAdjacentCard(direction) {
+        var gridRect = grid.getBoundingClientRect();
+        var gridStyle = window.getComputedStyle(grid);
+        var paddingStart = parseFloat(gridStyle.paddingLeft) || 0;
+        var items = Array.from(grid.children).map(function(item) {
+            return {
+                snap: Math.max(
+                    0,
+                    item.getBoundingClientRect().left - gridRect.left + grid.scrollLeft - paddingStart
+                )
+            };
+        });
+        if (!items.length) return;
+
+        var current = grid.scrollLeft;
+        var threshold = 4;
+        var target = null;
+
+        if (direction > 0) {
+            target = items.find(function(item) { return item.snap > current + threshold; });
+            if (!target) target = items[items.length - 1];
+        } else {
+            target = items.slice().reverse().find(function(item) { return item.snap < current - threshold; });
+            if (!target) target = items[0];
+        }
+
+        grid.scrollTo({ left: target.snap, behavior: 'smooth' });
+    }
+
+    prevBtn.addEventListener('click', function() {
+        scrollToAdjacentCard(-1);
+    });
+    nextBtn.addEventListener('click', function() {
+        scrollToAdjacentCard(1);
+    });
+})();
+</script>
+
             </div>
             
             <div class="block">
@@ -3425,7 +3556,7 @@
         
 
         
-        <p class="cta-note">Marketplace Starter from $600/month. Includes store audit, assessment, and growth roadmap.</p>
+        <p class="cta-note">Marketplace Starter from $600, one-time. Includes store audit, assessment, and growth roadmap.</p>
         
     </div>
 </section>

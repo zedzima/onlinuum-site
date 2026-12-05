@@ -170,7 +170,7 @@
     {
       "slug": "bulgaria",
       "url": "/countries/bulgaria",
-      "title": "Mercado de Bulgaria: Marketing Digital sin Oficina en Sofía",
+      "title": "Mercado de Bulgaria: Marketing Digital Internacional",
       "description": "Marketing digital para entrar en el mercado de Bulgaria desde fuera: planes a precio cerrado, ejecución nativa y sin oficina en Sofía. Ver servicios.",
       "menu": "Bulgaria",
       "featured": false,
@@ -502,7 +502,7 @@
     {
       "slug": "denmark",
       "url": "/countries/denmark",
-      "title": "Exportar a Dinamarca: Marketing y SEO sin Oficina Local",
+      "title": "Exportar a Dinamarca: Marketing y SEO Internacional",
       "description": "Marketing para exportar a Dinamarca desde fuera del país: planes a precio cerrado, danés solo donde compensa y sin oficina en Copenhague. Ver servicios.",
       "menu": "Dinamarca",
       "featured": false,
@@ -753,6 +753,9 @@
           "slovak",
           "croatian"
         ],
+        "blog-posts": [
+          "gdpr-compliant"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -854,7 +857,7 @@
       "scope_count": 20,
       "service_count": 7,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -892,6 +895,9 @@
         "experts": [
           "vitali-bakun",
           "dima-gerko"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -951,7 +957,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -995,6 +1001,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1227,7 +1236,7 @@
       "scope_count": 10,
       "service_count": 11,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -1256,6 +1265,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -2139,7 +2151,7 @@
     {
       "slug": "romania",
       "url": "/countries/romania",
-      "title": "Mercado Rumano: Marketing Digital sin Oficina en Bucarest",
+      "title": "Mercado Rumano: Marketing Digital Internacional",
       "description": "Marketing digital para entrar en el mercado rumano, 18,1 millones en la UE: planes a precio cerrado y ejecución nativa en rumano. Ver servicios.",
       "menu": "Rumanía",
       "featured": false,
@@ -2374,7 +2386,7 @@
     {
       "slug": "slovenia",
       "url": "/countries/slovenia",
-      "title": "Exportar a Eslovenia: Marketing Digital y SEO",
+      "title": "Exportar a Eslovenia: Marketing Digital Internacional",
       "description": "Marketing digital para exportar a Eslovenia: planes a precio cerrado y ejecución nativa en un mercado puente entre Europa Central y el Adriático.",
       "menu": "Eslovenia",
       "featured": false,
@@ -2952,7 +2964,7 @@
     {
       "slug": "uk",
       "url": "/countries/uk",
-      "title": "Mercado de Reino Unido: SEO y Marketing Digital",
+      "title": "SEO Multiidioma en Reino Unido y Marketing Digital",
       "description": "SEO y marketing digital para entrar en el mercado de Reino Unido: servicios productizados con expertos británicos nativos. Empieza hoy.",
       "menu": "Reino Unido",
       "featured": false,
@@ -2966,7 +2978,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3011,6 +3023,9 @@
           "vitali-bakun",
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -3076,7 +3091,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 2,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3122,6 +3137,10 @@
           "vitali-bakun",
           "alaaddin-saracyakupoglu"
         ],
+        "cases": [
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
+        ],
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
@@ -3156,6 +3175,7 @@
           "spanish"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "semrush-competitor-analysis",
           "seo-packages-comparison",
@@ -3263,8 +3283,10 @@
     },
     "blog-posts": {
       "seo-packages-comparison": "Comparativa de paquetes SEO",
+      "gdpr-compliant": "Cumplimiento RGPD para webs",
       "how-ai-chooses-sources": "Cómo la IA elige sus fuentes",
       "why-seo-matters-in-2026": "Para qué sirve el SEO",
+      "analysis-of-search-demand": "Análisis de búsquedas",
       "semrush-competitor-analysis": "Análisis de la competencia en Semrush"
     },
     "positions": {
@@ -3277,7 +3299,9 @@
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "Caso de estrategia de lanzamiento de producto",
+      "supreme-hot-bot-international-ppc": "Caso de éxito de PPC internacional"
     }
   }
 }

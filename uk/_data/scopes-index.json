@@ -36,7 +36,8 @@
           "ai-visibility",
           "global-seo",
           "international-seo",
-          "multilingual-seo"
+          "multilingual-seo",
+          "outsource-digital-marketing"
         ],
         "services": [
           "aeo"
@@ -173,8 +174,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-conversion-retention"
@@ -287,8 +287,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-conversion-retention"
@@ -399,8 +398,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-user-acquisition"
@@ -514,8 +512,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "aso"
@@ -633,8 +630,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "aso"
@@ -806,12 +802,15 @@
           "malay",
           "slovenian"
         ],
+        "blog-posts": [
+          "multilingual-content-marketing-strategy"
+        ],
         "positions": [
           "marketing-consultant"
         ]
       },
       "case_count": 1,
-      "article_count": 0
+      "article_count": 1
     },
     {
       "slug": "content-rewriting",
@@ -969,6 +968,7 @@
           "slovenian"
         ],
         "blog-posts": [
+          "multilingual-content-marketing-strategy",
           "seo-content-marketing"
         ],
         "positions": [
@@ -978,7 +978,7 @@
         ]
       },
       "case_count": 0,
-      "article_count": 1
+      "article_count": 2
     },
     {
       "slug": "content-writing",
@@ -1047,10 +1047,14 @@
           "lithuanian",
           "malay",
           "slovenian"
+        ],
+        "blog-posts": [
+          "promote-business-with-articles",
+          "where-to-find-a-copywriter"
         ]
       },
       "case_count": 0,
-      "article_count": 0
+      "article_count": 2
     },
     {
       "slug": "copywriting",
@@ -1130,12 +1134,16 @@
           "malay",
           "slovenian"
         ],
+        "blog-posts": [
+          "where-to-find-a-copywriter",
+          "writing-strategies"
+        ],
         "positions": [
           "social-media-manager"
         ]
       },
       "case_count": 0,
-      "article_count": 0
+      "article_count": 2
     },
     {
       "slug": "cross-market-setup",
@@ -1276,6 +1284,9 @@
           "urdu"
         ],
         "blog-posts": [
+          "international-ppc",
+          "international-seo-checklist",
+          "seo-international-site",
           "seo-packages-comparison"
         ],
         "positions": [
@@ -1284,7 +1295,7 @@
         ]
       },
       "case_count": 1,
-      "article_count": 1
+      "article_count": 4
     },
     {
       "slug": "facebook-marketing",
@@ -1374,7 +1385,9 @@
         ],
         "cases": [
           "alvadi",
-          "bamboo-ppc-landing-pages"
+          "bamboo-ppc-landing-pages",
+          "supreme-hot-bot-international-ppc",
+          "tradevoyage-travel-ppc"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1431,12 +1444,15 @@
           "turkish",
           "urdu"
         ],
+        "blog-posts": [
+          "international-ppc"
+        ],
         "positions": [
           "ppc-specialist"
         ]
       },
-      "case_count": 2,
-      "article_count": 0
+      "case_count": 4,
+      "article_count": 1
     },
     {
       "slug": "google-app-campaigns",
@@ -1465,8 +1481,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-user-acquisition"
@@ -2133,10 +2148,10 @@
       "slug": "local-services-ads",
       "url": "/scopes/local-services-ads",
       "title": "Local Services Ads: ведення реклами з оплатою за лід",
-      "description": "Ведення Local Services Ads: налаштування й верифікація профілю LSA, контроль якості лідів. Модель pay per lead, від $300/міс. Дивіться ціни.",
+      "description": "Ведення Local Services Ads: налаштування й верифікація профілю LSA, контроль якості лідів. Модель pay per lead, від $200/міс. Дивіться ціни.",
       "menu": "Реклама Local Services Ads",
       "featured": false,
-      "from_price": 300,
+      "from_price": 200,
       "delivery": "monthly",
       "expert_count": 2,
       "industry_count": 4,
@@ -2480,7 +2495,7 @@
       "expert_count": 2,
       "industry_count": 5,
       "country_count": 8,
-      "language_count": 7,
+      "language_count": 9,
       "task_count": 5,
       "facets": {
         "domains": [
@@ -2495,8 +2510,7 @@
           "digital-marketing-strategy",
           "digital-marketing-consulting",
           "international-marketing",
-          "outsource-digital-marketing",
-          "b2b-digital-marketing"
+          "outsource-digital-marketing"
         ],
         "services": [
           "app-user-acquisition",
@@ -2560,6 +2574,8 @@
           "spanish",
           "polish",
           "portuguese",
+          "chinese",
+          "japanese",
           "bulgarian",
           "czech",
           "danish",
@@ -2801,6 +2817,9 @@
           "vitali-bakun",
           "netanel-kugler"
         ],
+        "cases": [
+          "tradevoyage-travel-ppc"
+        ],
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
@@ -2853,7 +2872,7 @@
           "ppc-specialist"
         ]
       },
-      "case_count": 0,
+      "case_count": 1,
       "article_count": 0
     },
     {
@@ -2937,8 +2956,10 @@
           "thai"
         ],
         "blog-posts": [
+          "real-competitors-websites-analysis",
           "semrush-competitor-analysis",
           "seo-plan",
+          "seo-promotion-analysis",
           "seo-packages-comparison"
         ],
         "positions": [
@@ -2946,7 +2967,7 @@
         ]
       },
       "case_count": 0,
-      "article_count": 3
+      "article_count": 5
     },
     {
       "slug": "seo-research",
@@ -2985,6 +3006,9 @@
           "tri-huy-do",
           "alaaddin-saracyakupoglu",
           "valentina-soldatkina"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -3100,6 +3124,8 @@
           "urdu"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
+          "real-competitors-websites-analysis",
           "semrush-competitor-analysis",
           "seo-plan",
           "seo-packages-comparison",
@@ -3110,8 +3136,8 @@
           "marketing-consultant"
         ]
       },
-      "case_count": 0,
-      "article_count": 4
+      "case_count": 1,
+      "article_count": 6
     },
     {
       "slug": "social-content-creation",
@@ -3427,6 +3453,7 @@
           "urdu"
         ],
         "blog-posts": [
+          "gdpr-compliant",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -3435,7 +3462,7 @@
         ]
       },
       "case_count": 0,
-      "article_count": 2
+      "article_count": 3
     },
     {
       "slug": "telegram-ads",
@@ -4138,10 +4165,10 @@
       "global-seo": "Глобальне SEO",
       "international-seo": "Міжнародне SEO",
       "multilingual-seo": "Багатомовне SEO",
+      "outsource-digital-marketing": "Аутсорсинг маркетингу",
       "digital-marketing-strategy": "Стратегія digital-маркетингу",
       "digital-marketing-consulting": "Маркетинговий консалтинг",
       "international-marketing": "Міжнародний і глобальний маркетинг",
-      "outsource-digital-marketing": "Аутсорсинг маркетингу",
       "b2b-digital-marketing": "B2B-маркетинг",
       "seo-ecommerce": "SEO для інтернет-магазинів"
     },
@@ -4258,15 +4285,28 @@
       "turkish": "Турецька",
       "urdu": "Урду",
       "hindi": "Гінді",
-      "malay": "Малайська"
+      "malay": "Малайська",
+      "chinese": "Китайська",
+      "japanese": "Японська"
     },
     "blog-posts": {
       "how-ai-chooses-sources": "Як ШІ обирає джерела",
       "why-seo-matters-in-2026": "Що таке SEO",
+      "multilingual-content-marketing-strategy": "Стратегія контент-маркетингу",
       "seo-content-marketing": "SEO-контент-маркетинг",
+      "promote-business-with-articles": "Статті для просування бізнесу",
+      "where-to-find-a-copywriter": "Як знайти копірайтера",
+      "writing-strategies": "10 технік письма",
+      "international-ppc": "Міжнародна PPC-реклама",
+      "international-seo-checklist": "Чек-лист міжнародного SEO",
+      "seo-international-site": "SEO міжнародного сайту",
       "seo-packages-comparison": "Порівняння пакетів SEO",
+      "real-competitors-websites-analysis": "Аналіз сайтів конкурентів",
       "semrush-competitor-analysis": "Аналіз конкурентів у Semrush",
-      "seo-plan": "SEO-план і терміни"
+      "seo-plan": "SEO-план і терміни",
+      "seo-promotion-analysis": "Аналіз SEO-просування",
+      "analysis-of-search-demand": "Аналіз пошукових запитів",
+      "gdpr-compliant": "Вимоги GDPR до сайту"
     },
     "positions": {
       "seo-expert": "SEO спеціаліст",
@@ -4277,7 +4317,10 @@
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "supreme-hot-bot-international-ppc": "Кейс міжнародної PPC-реклами",
+      "tradevoyage-travel-ppc": "PPC для туристичної сфери",
+      "product-launch-consulting": "Кейс стратегії виведення продукту"
     }
   }
 }

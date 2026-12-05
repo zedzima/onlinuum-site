@@ -383,7 +383,11 @@
           "thai"
         ],
         "blog-posts": [
-          "seo-content-marketing"
+          "multilingual-content-marketing-strategy",
+          "promote-business-with-articles",
+          "seo-content-marketing",
+          "where-to-find-a-copywriter",
+          "writing-strategies"
         ],
         "positions": [
           "business-development-manager",
@@ -715,7 +719,7 @@
     {
       "slug": "ppc",
       "url": "/services/ppc",
-      "title": "ניהול קמפיינים ממומנים ביותר מ-15 שפות",
+      "title": "ניהול קמפיינים ממומנים רב לשוניים ביותר מ-15 שפות",
       "description": "ניהול קמפיינים ממומנים בחיפוש, ב-Shopping וברימרקטינג, עם פרסום ממומן שמתומחר לכל שוק. התחילו מ-PPC Starter ב-$400 לחודש.",
       "menu": "PPC",
       "featured": true,
@@ -749,7 +753,9 @@
         ],
         "cases": [
           "alvadi",
-          "bamboo-ppc-landing-pages"
+          "bamboo-ppc-landing-pages",
+          "supreme-hot-bot-international-ppc",
+          "tradevoyage-travel-ppc"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -814,6 +820,9 @@
           "swedish",
           "thai"
         ],
+        "blog-posts": [
+          "international-ppc"
+        ],
         "positions": [
           "ppc-specialist",
           "business-development-manager",
@@ -856,6 +865,9 @@
         "experts": [
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "seo-ecommerce",
@@ -927,8 +939,14 @@
           "thai"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
+          "gdpr-compliant",
+          "international-seo-checklist",
+          "real-competitors-websites-analysis",
           "semrush-competitor-analysis",
+          "seo-international-site",
           "seo-plan",
+          "seo-promotion-analysis",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -1146,15 +1164,29 @@
       "seo-expert": "מומחה קידום אתרים"
     },
     "blog-posts": {
+      "multilingual-content-marketing-strategy": "אסטרטגיית שיווק תוכן",
+      "promote-business-with-articles": "פרסום כתבות לקידום העסק",
       "seo-content-marketing": "קידום אתרים באמצעות תוכן",
+      "where-to-find-a-copywriter": "איך מוצאים קופירייטר",
+      "writing-strategies": "10 אסטרטגיות כתיבה",
+      "international-ppc": "פרסום PPC בינלאומי",
+      "analysis-of-search-demand": "ניתוח שאילתות חיפוש",
+      "gdpr-compliant": "ציות ל-GDPR באתרים",
+      "international-seo-checklist": "צ'קליסט SEO בינלאומי",
+      "real-competitors-websites-analysis": "ניתוח אתרי מתחרים",
       "semrush-competitor-analysis": "ניתוח מתחרים ב-Semrush",
+      "seo-international-site": "SEO לאתר בינלאומי",
       "seo-plan": "תוכנית SEO ולוח זמנים",
+      "seo-promotion-analysis": "ניתוח קידום SEO",
       "seo-packages-comparison": "השוואת חבילות SEO",
       "why-seo-matters-in-2026": "למה SEO חשוב ב-2026"
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "supreme-hot-bot-international-ppc": "קייס סטאדי PPC בינלאומי",
+      "tradevoyage-travel-ppc": "PPC לענף התיירות",
+      "product-launch-consulting": "קייס אסטרטגיית השקת מוצר"
     }
   }
 }

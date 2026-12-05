@@ -126,6 +126,166 @@
           "english"
         ]
       }
+    },
+    {
+      "slug": "product-launch-consulting",
+      "url": "/cases/product-launch-consulting",
+      "title": "Arama Talebine Dayalı Yeni Ürün Lansmanı: Vaka Çalışması",
+      "card_title": "Ürün Lansman Stratejisi Vakası",
+      "description": "BT güvenlik ürünü için arama talebi ve pazar araştırması: varsayılan sorguların %80'i tutmadı, rakiplerde binlerce sayfa vardı, müşteri yön değiştirdi.",
+      "menu": "Ürün Lansman Stratejisi Vakası",
+      "featured": false,
+      "client": "",
+      "image": "/_media/images/cases/product-launch-consulting/product-launch-consulting-cover.svg",
+      "image_mode": "",
+      "service": "seo",
+      "industry": "saas",
+      "country": "usa",
+      "language": "english",
+      "results": [],
+      "primary_result": null,
+      "timeline": null,
+      "facets": {
+        "scopes": [
+          "seo-research"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "saas"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "ireland",
+          "france",
+          "germany"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "supreme-hot-bot-international-ppc",
+      "url": "/cases/supreme-hot-bot-international-ppc",
+      "title": "Uluslararası Google Ads Vakası: ABD ve Avrupa'da %483 ROI",
+      "card_title": "Uluslararası Google Ads Vakası",
+      "description": "ABD ve Avrupa'ya açılan bir Supreme drop uygulaması için uluslararası reklam: sezon satışlarının %34'ü, üç ayda %483 Google Ads ROI ve %52 gösterim payı.",
+      "menu": "Uluslararası Google Ads Vakası",
+      "featured": false,
+      "client": "Supreme Hot Bot",
+      "image": "/_media/images/cases/supreme-hot-bot-international-ppc/supreme-hot-bot-international-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "%483",
+          "label": "Üç aylık ROI"
+        },
+        {
+          "value": "%34",
+          "label": "Sezondaki tüm satın almalar içinde pay"
+        },
+        {
+          "value": "%77",
+          "label": "En üst sırada gösterilen gösterimler"
+        }
+      ],
+      "primary_result": {
+        "value": "%483",
+        "label": "Üç aylık ROI"
+      },
+      "timeline": {
+        "value": "%34",
+        "label": "Sezondaki tüm satın almalar içinde pay"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "tradevoyage-travel-ppc",
+      "url": "/cases/tradevoyage-travel-ppc",
+      "title": "Tur Reklamı Vakası: Seyahat Acentesinde CTR İki Katına",
+      "card_title": "Turizm Sektöründe Performans Pazarlama",
+      "description": "Tur acentesine arama ve görüntülü tur reklamı: Karadağ arama CTR'si bir yılda %11'den %24,5'e çıktı, tıklama 0,04-0,06 $, bölge ortalamasının altında.",
+      "menu": "Turizm Sektöründe Performans Pazarlama",
+      "featured": false,
+      "client": "TradeVoyage",
+      "image": "/_media/images/cases/tradevoyage-travel-ppc/tradevoyage-travel-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "hospitality",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "2,2x",
+          "label": "Arama CTR'si, Karadağ"
+        },
+        {
+          "value": "2,7x",
+          "label": "Arama CTR'si, İtalya"
+        },
+        {
+          "value": "-%33",
+          "label": "Tıklama başı maliyet, Karadağ"
+        }
+      ],
+      "primary_result": {
+        "value": "2,2x",
+        "label": "Arama CTR'si, Karadağ"
+      },
+      "timeline": {
+        "value": "2,7x",
+        "label": "Arama CTR'si, İtalya"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ]
+      }
+    },
+    {
+      "slug": "weight-loss-clinic-google-analytics",
+      "url": "/cases/weight-loss-clinic-google-analytics",
+      "title": "Alt Alan Adlarında Google Analytics Kurulumu: Vaka Çalışması",
+      "card_title": "Alt Alan Adları İçin Google Analytics",
+      "description": "Şehir başına alt alan adı olan bir klinikte Google Analytics kurulumu: şube raporları, tam URL filtresi, arama, form ve randevular için iki GTM etiketi.",
+      "menu": "Alt Alan Adları İçin Google Analytics",
+      "featured": false,
+      "client": "Weight-loss clinic chain",
+      "image": "/_media/images/cases/weight-loss-clinic-google-analytics/weight-loss-clinic-google-analytics-cover.svg",
+      "image_mode": "",
+      "service": "analytics",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [],
+      "primary_result": null,
+      "timeline": null
     }
   ],
   "labels": {
@@ -135,14 +295,16 @@
       "web-marketing": "Web Pazarlama"
     },
     "scopes": {
-      "google-ads-search": "Google Ads Arama Ağı"
+      "google-ads-search": "Google Ads Arama Ağı",
+      "seo-research": "SEO Araştırması"
     },
     "experts": {
       "dima-gerko": "Dima Gerko",
       "vitali-bakun": "Vitali Bakun"
     },
     "services": {
-      "ppc": "Performans Pazarlama"
+      "ppc": "Performans Pazarlama",
+      "seo": "SEO Hizmeti"
     },
     "industries": {
       "automotive": "Otomotiv",
@@ -151,10 +313,16 @@
     },
     "countries": {
       "eu": "Avrupa Birliği",
-      "estonia": "Estonya"
+      "estonia": "Estonya",
+      "usa": "ABD",
+      "uk": "Birleşik Krallık",
+      "ireland": "İrlanda",
+      "france": "France",
+      "germany": "Almanya"
     },
     "solutions": {
-      "b2b-digital-marketing": "B2B Dijital Pazarlama"
+      "b2b-digital-marketing": "B2B Dijital Pazarlama",
+      "digital-marketing-consulting": "Dijital Pazarlama Danışmanlığı"
     },
     "languages": {
       "english": "İngilizce"

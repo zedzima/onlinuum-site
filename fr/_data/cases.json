@@ -140,6 +140,185 @@
           "english"
         ]
       }
+    },
+    {
+      "slug": "product-launch-consulting",
+      "url": "/cases/product-launch-consulting",
+      "title": "Lancement de produit et demande de recherche : étude de cas",
+      "card_title": "Étude de cas sur une stratégie de lancement de produit",
+      "description": "Analyse de la demande pour un nouveau produit de sécurité IT : 80 % des requêtes supposées hors cible, des concurrents à milliers de pages, et un pivot.",
+      "menu": "Étude de cas sur une stratégie de lancement de produit",
+      "featured": false,
+      "client": "",
+      "image": "/_media/images/cases/product-launch-consulting/product-launch-consulting-cover.svg",
+      "image_mode": "",
+      "service": "seo",
+      "industry": "saas",
+      "country": "usa",
+      "language": "english",
+      "results": [],
+      "primary_result": null,
+      "timeline": null,
+      "facets": {
+        "scopes": [
+          "seo-research"
+        ],
+        "experts": [
+          "dmitriy-razakhatsky"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "saas"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "australia",
+          "ireland",
+          "france",
+          "germany"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "supreme-hot-bot-international-ppc",
+      "url": "/cases/supreme-hot-bot-international-ppc",
+      "title": "Étude de cas SEA international : 483 % de ROI US et Europe",
+      "card_title": "Étude de cas SEA international",
+      "description": "SEA (PPC) pour une app d'achat de drops Supreme aux États-Unis et en Europe : 34 % des achats de la saison, 483 % de ROI en trois mois, 52 % d'impressions.",
+      "menu": "Étude de cas SEA international",
+      "featured": false,
+      "client": "Supreme Hot Bot",
+      "image": "/_media/images/cases/supreme-hot-bot-international-ppc/supreme-hot-bot-international-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "483 %",
+          "label": "De ROI sur trois mois"
+        },
+        {
+          "value": "34 %",
+          "label": "Des achats de la saison"
+        },
+        {
+          "value": "77 %",
+          "label": "Des impressions en première position"
+        }
+      ],
+      "primary_result": {
+        "value": "483 %",
+        "label": "De ROI sur trois mois"
+      },
+      "timeline": {
+        "value": "34 %",
+        "label": "Des achats de la saison"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "solutions": [
+          "international-marketing"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "tradevoyage-travel-ppc",
+      "url": "/cases/tradevoyage-travel-ppc",
+      "title": "Publicité agence de voyage : le CTR doublé en SEA",
+      "card_title": "SEA pour le tourisme",
+      "description": "Annonces search et display pour une agence de voyage : CTR search Monténégro de 11 % à 24,5 % en un an, clic à 0,04-0,06 $, sous la moyenne régionale.",
+      "menu": "SEA pour le tourisme",
+      "featured": false,
+      "client": "TradeVoyage",
+      "image": "/_media/images/cases/tradevoyage-travel-ppc/tradevoyage-travel-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "hospitality",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "2,2x",
+          "label": "CTR search, Monténégro"
+        },
+        {
+          "value": "2,7x",
+          "label": "CTR search, Italie"
+        },
+        {
+          "value": "-33 %",
+          "label": "Coût par clic, Monténégro"
+        }
+      ],
+      "primary_result": {
+        "value": "2,2x",
+        "label": "CTR search, Monténégro"
+      },
+      "timeline": {
+        "value": "2,7x",
+        "label": "CTR search, Italie"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search",
+          "remarketing-display"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "industries": [
+          "hospitality"
+        ]
+      }
+    },
+    {
+      "slug": "weight-loss-clinic-google-analytics",
+      "url": "/cases/weight-loss-clinic-google-analytics",
+      "title": "Google Analytics sous-domaine : étude de cas d'une clinique",
+      "card_title": "Google Analytics pour sous-domaines",
+      "description": "Google Analytics pour une clinique avec un sous-domaine par ville : vues par agence, filtre d'URL complètes et deux balises GTM pour appels et formulaires.",
+      "menu": "Google Analytics pour sous-domaines",
+      "featured": false,
+      "client": "Weight-loss clinic chain",
+      "image": "/_media/images/cases/weight-loss-clinic-google-analytics/weight-loss-clinic-google-analytics-cover.svg",
+      "image_mode": "",
+      "service": "analytics",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [],
+      "primary_result": null,
+      "timeline": null,
+      "facets": {
+        "services": [
+          "analytics"
+        ],
+        "industries": [
+          "healthcare"
+        ]
+      }
     }
   ],
   "labels": {
@@ -152,30 +331,44 @@
       "google-ads-search": "Campagnes Google Ads",
       "content-localization": "Traduction et localisation",
       "transcreation": "Transcréation",
-      "cross-market-setup": "Configuration multi-marchés (hreflang)"
+      "cross-market-setup": "Configuration multi-marchés (hreflang)",
+      "seo-research": "Recherche SEO",
+      "remarketing-display": "Retargeting et display"
     },
     "experts": {
       "dima-gerko": "Dima Gerko",
       "vitali-bakun": "Vitali Bakun",
-      "elena-grakovich": "Elena Grakovich"
+      "elena-grakovich": "Elena Grakovich",
+      "dmitriy-razakhatsky": "Dmitry Rasakhatsky"
     },
     "solutions": {
       "international-marketing": "Marketing international",
-      "b2b-digital-marketing": "Marketing digital B2B"
+      "b2b-digital-marketing": "Marketing digital B2B",
+      "digital-marketing-consulting": "Conseil en marketing digital"
     },
     "services": {
       "ppc": "SEA",
-      "web-development": "Développement web"
+      "web-development": "Développement web",
+      "seo": "SEO",
+      "analytics": "Web analytics"
     },
     "industries": {
       "automotive": "Automobile",
       "ecommerce": "E-commerce et retail",
-      "saas": "Éditeurs SaaS"
+      "saas": "Éditeurs SaaS",
+      "hospitality": "Hôtellerie",
+      "healthcare": "Santé"
     },
     "countries": {
       "eu": "Union européenne",
       "estonia": "Estonie",
-      "latvia": "Lettonie"
+      "latvia": "Lettonie",
+      "usa": "États-Unis",
+      "uk": "Royaume-Uni",
+      "australia": "Australie",
+      "ireland": "Irlande",
+      "france": "France",
+      "germany": "Allemagne"
     },
     "languages": {
       "estonian": "Estonien",

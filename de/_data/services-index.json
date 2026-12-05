@@ -387,7 +387,11 @@
           "thai"
         ],
         "blog-posts": [
-          "seo-content-marketing"
+          "multilingual-content-marketing-strategy",
+          "promote-business-with-articles",
+          "seo-content-marketing",
+          "where-to-find-a-copywriter",
+          "writing-strategies"
         ],
         "positions": [
           "business-development-manager",
@@ -723,7 +727,7 @@
     {
       "slug": "ppc",
       "url": "/services/ppc",
-      "title": "Google Ads Agentur: Paid Search in 15+ Sprachen",
+      "title": "Mehrsprachige Google Ads Agentur: Paid Search, 15+ Sprachen",
       "description": "Google Ads Agentur für Suche, Shopping und Remarketing: Kampagnen je Markt, fester Preis pro Modul. Start mit PPC Starter ab 400 $/Monat.",
       "menu": "Google Ads",
       "featured": true,
@@ -757,7 +761,9 @@
         ],
         "cases": [
           "alvadi",
-          "bamboo-ppc-landing-pages"
+          "bamboo-ppc-landing-pages",
+          "supreme-hot-bot-international-ppc",
+          "tradevoyage-travel-ppc"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -823,6 +829,9 @@
           "swedish",
           "thai"
         ],
+        "blog-posts": [
+          "international-ppc"
+        ],
         "positions": [
           "ppc-specialist",
           "business-development-manager",
@@ -865,6 +874,9 @@
         "experts": [
           "dima-gerko",
           "alaaddin-saracyakupoglu"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "seo-ecommerce",
@@ -937,8 +949,14 @@
           "thai"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
+          "gdpr-compliant",
+          "international-seo-checklist",
+          "real-competitors-websites-analysis",
           "semrush-competitor-analysis",
+          "seo-international-site",
           "seo-plan",
+          "seo-promotion-analysis",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -1158,15 +1176,29 @@
       "seo-expert": "SEO Manager"
     },
     "blog-posts": {
+      "multilingual-content-marketing-strategy": "Content-Marketing-Strategie",
+      "promote-business-with-articles": "Presseartikel für Ihr Unternehmen",
       "seo-content-marketing": "SEO-Content-Marketing",
+      "where-to-find-a-copywriter": "Texter finden",
+      "writing-strategies": "10 Schreibstrategien",
+      "international-ppc": "Internationale PPC-Werbung",
+      "analysis-of-search-demand": "Suchanfragen-Analyse",
+      "gdpr-compliant": "DSGVO-konforme Website",
+      "international-seo-checklist": "Internationale SEO-Checkliste",
+      "real-competitors-websites-analysis": "Mitbewerberanalyse von Websites",
       "semrush-competitor-analysis": "Konkurrenzanalyse mit Semrush",
+      "seo-international-site": "SEO für internationale Websites",
       "seo-plan": "SEO-Plan und Zeitrahmen",
+      "seo-promotion-analysis": "SEO-Report als Beispiel",
       "seo-packages-comparison": "SEO-Pakete im Vergleich",
       "why-seo-matters-in-2026": "Warum SEO 2026 wichtig ist"
     },
     "cases": {
       "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "supreme-hot-bot-international-ppc": "Internationale PPC Case Study",
+      "tradevoyage-travel-ppc": "PPC für die Reisebranche",
+      "product-launch-consulting": "Case Study zur Markteinführung"
     }
   }
 }

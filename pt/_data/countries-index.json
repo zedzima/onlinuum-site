@@ -17,7 +17,7 @@
       "scope_count": 17,
       "service_count": 19,
       "expert_count": 10,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -61,6 +61,9 @@
           "md-solayman-rumon",
           "mohamed-isse",
           "muhammad-hijazi-siddiqui"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -1066,7 +1069,7 @@
     {
       "slug": "denmark",
       "url": "/countries/denmark",
-      "title": "Marketing na Dinamarca para empresas portuguesas",
+      "title": "Marketing internacional na Dinamarca: empresas de Portugal",
       "description": "Marketing para empresas portuguesas na Dinamarca e outras internacionais: âmbitos de preço fixo, dinamarquês só onde compensa, sem escritório em Copenhaga.",
       "menu": "Dinamarca",
       "featured": false,
@@ -1385,6 +1388,9 @@
           "finnish",
           "croatian"
         ],
+        "blog-posts": [
+          "gdpr-compliant"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -1505,7 +1511,7 @@
       "scope_count": 35,
       "service_count": 10,
       "expert_count": 10,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -1566,6 +1572,9 @@
           "gael-balouek",
           "moataz-yacoubian",
           "muhammad-hijazi-siddiqui"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -1642,7 +1651,7 @@
       "scope_count": 48,
       "service_count": 17,
       "expert_count": 10,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -1717,6 +1726,9 @@
           "moataz-yacoubian",
           "muhammad-hijazi-siddiqui",
           "valentina-soldatkina"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -2222,7 +2234,7 @@
       "scope_count": 14,
       "service_count": 19,
       "expert_count": 6,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -2259,6 +2271,9 @@
           "vitali-bakun",
           "dmitriy-razakhatsky",
           "vyacheslav-maletskiy"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -3696,7 +3711,7 @@
     {
       "slug": "romania",
       "url": "/countries/romania",
-      "title": "Mercado romeno: SEO e marketing digital na Roménia",
+      "title": "Mercado romeno: SEO e marketing digital internacional",
       "description": "Marketing digital na Roménia para empresas que entram num mercado da UE de 18,1 milhões: âmbitos de preço fixo e execução nativa em romeno. Veja.",
       "menu": "Roménia",
       "featured": false,
@@ -4962,7 +4977,7 @@
       "scope_count": 48,
       "service_count": 19,
       "expert_count": 16,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -5043,6 +5058,9 @@
           "syed-rafey",
           "tri-huy-do",
           "valentina-soldatkina"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -5234,7 +5252,7 @@
       "scope_count": 48,
       "service_count": 19,
       "expert_count": 21,
-      "case_count": 0,
+      "case_count": 2,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -5321,6 +5339,10 @@
           "valentina-soldatkina",
           "vyacheslav-maletskiy"
         ],
+        "cases": [
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
+        ],
         "solutions": [
           "ai-visibility",
           "b2b-digital-marketing",
@@ -5374,6 +5396,7 @@
           "spanish"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "semrush-competitor-analysis",
           "seo-packages-comparison",
@@ -5479,6 +5502,12 @@
       "ismail-aydogdu": "İsmail Aydoğdu",
       "syed-rafey": "Syed Rafey"
     },
+    "cases": {
+      "product-launch-consulting": "Caso de estudo de estratégia de lançamento de produto",
+      "alvadi": "ALVADI",
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "supreme-hot-bot-international-ppc": "Caso de estudo de PPC internacional"
+    },
     "solutions": {
       "ai-visibility": "Visibilidade em IA",
       "b2b-digital-marketing": "Marketing digital B2B",
@@ -5574,13 +5603,11 @@
     },
     "blog-posts": {
       "seo-packages-comparison": "Comparação de planos de SEO",
+      "gdpr-compliant": "Conformidade RGPD para sites",
       "how-ai-chooses-sources": "Como a IA escolhe fontes",
       "why-seo-matters-in-2026": "A importância do SEO em 2026",
+      "analysis-of-search-demand": "Análise de pesquisas",
       "semrush-competitor-analysis": "Análise da concorrência no Semrush"
-    },
-    "cases": {
-      "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
     }
   }
 }

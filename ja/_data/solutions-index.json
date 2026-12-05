@@ -3,11 +3,11 @@
     {
       "slug": "b2b-digital-marketing",
       "url": "/solutions/b2b-digital-marketing",
-      "title": "BtoBリードジェネレーション｜デマンドジェネレーション支援",
+      "title": "BtoBリードジェネレーション｜多言語デマンドジェネレーション支援",
       "description": "複数言語で行うBtoBのリードジェネレーションとデマンドジェネレーション。市場ごとにネイティブが書くアウトバウンドとインバウンド、ひとつのパイプラインと売上レポート。",
       "menu": "BtoBデジタルマーケティング",
       "featured": true,
-      "scope": "seo-research",
+      "scope": "linkedin-ads",
       "industry": "saas",
       "starting_price": 2500.0,
       "expert_count": 3,
@@ -25,19 +25,12 @@
           "app-marketing"
         ],
         "scopes": [
+          "google-ads-search",
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
           "content-strategy",
-          "content-writing",
           "copywriting",
-          "google-ads-search",
+          "content-writing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit",
@@ -146,7 +139,7 @@
       "industry": "saas",
       "starting_price": 2000.0,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "facets": {
         "domains": [
           "search-marketing",
@@ -184,6 +177,9 @@
         "experts": [
           "dima-gerko",
           "vitali-bakun"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "services": [
           "content",
@@ -469,6 +465,7 @@
           "thai"
         ],
         "blog-posts": [
+          "international-seo-checklist",
           "seo-packages-comparison",
           "why-seo-matters-in-2026"
         ],
@@ -481,7 +478,7 @@
     {
       "slug": "outsource-digital-marketing",
       "url": "/solutions/outsource-digital-marketing",
-      "title": "Webマーケティングの外注｜担当者を明示したシニア専門家",
+      "title": "Webマーケティングの外注｜多言語SEOも担当者明示のシニア専門家",
       "description": "デジタルマーケティングの外注を、担当者を明示したシニア専門家へ固定の対応範囲で。販売する言語で、社内チームの延長として実行します。",
       "menu": "マーケティングの外注",
       "featured": false,
@@ -505,19 +502,19 @@
         "scopes": [
           "seo-research",
           "technical-seo",
-          "aso-optimization",
-          "aso-localization",
-          "apple-search-ads",
-          "google-app-campaigns",
-          "paid-social-for-apps",
-          "app-store-cro",
-          "app-retention",
-          "content-strategy",
-          "content-writing",
-          "copywriting",
           "google-ads-search",
+          "content-strategy",
+          "copywriting",
+          "aso-optimization",
+          "google-app-campaigns",
+          "app-retention",
+          "app-store-cro",
+          "apple-search-ads",
+          "aso-localization",
+          "content-writing",
           "google-shopping",
           "local-services-ads",
+          "paid-social-for-apps",
           "ppc-audit",
           "seo-audit",
           "telegram-ads",
@@ -727,19 +724,12 @@
       "app-marketing": "アプリマーケティング"
     },
     "scopes": {
+      "google-ads-search": "Google広告・検索広告",
       "seo-research": "キーワード選定",
       "technical-seo": "テクニカルSEO",
-      "aso-optimization": "ASO対策",
-      "aso-localization": "アプリの多言語対応",
-      "apple-search-ads": "Apple Search Ads",
-      "google-app-campaigns": "Google アプリキャンペーン",
-      "paid-social-for-apps": "アプリのSNS広告",
-      "app-store-cro": "App Store CRO",
-      "app-retention": "アプリのリテンション",
       "content-strategy": "コンテンツ戦略",
-      "content-writing": "記事作成代行",
       "copywriting": "コピーライティング",
-      "google-ads-search": "Google広告・検索広告",
+      "content-writing": "記事作成代行",
       "local-services-ads": "ローカルサービス広告",
       "ppc-audit": "広告アカウント診断",
       "seo-audit": "SEO診断",
@@ -750,6 +740,13 @@
       "youtube-ads": "YouTube広告",
       "youtube-channel-management": "YouTubeチャンネル運用",
       "youtube-creator-pilot": "YouTuber PRパイロット",
+      "aso-optimization": "ASO対策",
+      "aso-localization": "アプリの多言語対応",
+      "apple-search-ads": "Apple Search Ads",
+      "google-app-campaigns": "Google アプリキャンペーン",
+      "paid-social-for-apps": "アプリのSNS広告",
+      "app-store-cro": "App Store CRO",
+      "app-retention": "アプリのリテンション",
       "google-shopping": "Googleショッピング広告"
     },
     "experts": {
@@ -758,7 +755,8 @@
       "alaaddin-saracyakupoglu": "アラアッディン・サラジュヤクプオール"
     },
     "cases": {
-      "bamboo-ppc-landing-pages": "Bamboo Group"
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "product-launch-consulting": "新製品のローンチ戦略の導入事例"
     },
     "services": {
       "content": "コンテンツマーケティング",
@@ -842,7 +840,8 @@
     "blog-posts": {
       "how-ai-chooses-sources": "AIが引用先を選ぶ基準",
       "seo-packages-comparison": "SEO対策の費用比較",
-      "why-seo-matters-in-2026": "2026年のSEOの必要性"
+      "why-seo-matters-in-2026": "2026年のSEOの必要性",
+      "international-seo-checklist": "海外SEOチェックリスト"
     }
   }
 }

@@ -126,6 +126,166 @@
           "english"
         ]
       }
+    },
+    {
+      "slug": "product-launch-consulting",
+      "url": "/cases/product-launch-consulting",
+      "title": "Strategie voor productlancering op basis van zoekvraag: case",
+      "card_title": "Case productlancering",
+      "description": "Zoekvraag voor de productlancering van een IT-securityproduct: 80% van de verwachte zoekopdrachten klopte niet en concurrenten hadden duizenden pagina's.",
+      "menu": "Case productlancering",
+      "featured": false,
+      "client": "",
+      "image": "/_media/images/cases/product-launch-consulting/product-launch-consulting-cover.svg",
+      "image_mode": "",
+      "service": "seo",
+      "industry": "saas",
+      "country": "usa",
+      "language": "english",
+      "results": [],
+      "primary_result": null,
+      "timeline": null,
+      "facets": {
+        "scopes": [
+          "seo-research"
+        ],
+        "solutions": [
+          "digital-marketing-consulting"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "saas"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "ireland",
+          "france",
+          "germany"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "supreme-hot-bot-international-ppc",
+      "url": "/cases/supreme-hot-bot-international-ppc",
+      "title": "Internationale SEA-case: 483% ROI in de VS en Europa",
+      "card_title": "Internationale SEA-case",
+      "description": "SEA case voor een app die Supreme-drops koopt, bij de start in de VS en Europa: 34% van alle aankopen van het seizoen en 483% ROI in drie maanden.",
+      "menu": "Internationale SEA-case",
+      "featured": false,
+      "client": "Supreme Hot Bot",
+      "image": "/_media/images/cases/supreme-hot-bot-international-ppc/supreme-hot-bot-international-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "483%",
+          "label": "ROI over drie maanden"
+        },
+        {
+          "value": "34%",
+          "label": "van alle aankopen in het seizoen"
+        },
+        {
+          "value": "77%",
+          "label": "van de vertoningen op de eerste positie"
+        }
+      ],
+      "primary_result": {
+        "value": "483%",
+        "label": "ROI over drie maanden"
+      },
+      "timeline": {
+        "value": "34%",
+        "label": "van alle aankopen in het seizoen"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
+      "slug": "tradevoyage-travel-ppc",
+      "url": "/cases/tradevoyage-travel-ppc",
+      "title": "Marketing voor een reisbureau: CTR verdubbeld met SEA",
+      "card_title": "SEA voor de reisbranche",
+      "description": "Zoek- en displayadvertenties voor een reisbureau: zoek-CTR voor Montenegro in een jaar van 11% naar 24,5%, klikken van $ 0,04-0,06, onder regiogemiddelde.",
+      "menu": "SEA voor de reisbranche",
+      "featured": false,
+      "client": "TradeVoyage",
+      "image": "/_media/images/cases/tradevoyage-travel-ppc/tradevoyage-travel-ppc-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "hospitality",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "2,2x",
+          "label": "Zoek-CTR, Montenegro"
+        },
+        {
+          "value": "2,7x",
+          "label": "Zoek-CTR, Italië"
+        },
+        {
+          "value": "-33%",
+          "label": "Kosten per klik, Montenegro"
+        }
+      ],
+      "primary_result": {
+        "value": "2,2x",
+        "label": "Zoek-CTR, Montenegro"
+      },
+      "timeline": {
+        "value": "2,7x",
+        "label": "Zoek-CTR, Italië"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ]
+      }
+    },
+    {
+      "slug": "weight-loss-clinic-google-analytics",
+      "url": "/cases/weight-loss-clinic-google-analytics",
+      "title": "Google Analytics voor subdomeinen: case over tracking",
+      "card_title": "Google Analytics voor subdomeinen",
+      "description": "Google Analytics instellen voor een kliniek met subdomein per stad: rapporten per vestiging, filter op volledige URL's, twee GTM-tags voor events.",
+      "menu": "Google Analytics voor subdomeinen",
+      "featured": false,
+      "client": "Weight-loss clinic chain",
+      "image": "/_media/images/cases/weight-loss-clinic-google-analytics/weight-loss-clinic-google-analytics-cover.svg",
+      "image_mode": "",
+      "service": "analytics",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [],
+      "primary_result": null,
+      "timeline": null
     }
   ],
   "labels": {
@@ -135,14 +295,16 @@
       "web-marketing": "Webmarketing"
     },
     "scopes": {
-      "google-ads-search": "Google Ads-zoekcampagnes"
+      "google-ads-search": "Google Ads-zoekcampagnes",
+      "seo-research": "Zoekwoordenonderzoek"
     },
     "experts": {
       "dima-gerko": "Dima Gerko",
       "vitali-bakun": "Vitali Bakun"
     },
     "services": {
-      "ppc": "SEA"
+      "ppc": "SEA",
+      "seo": "SEO"
     },
     "industries": {
       "automotive": "Autobranche",
@@ -151,10 +313,16 @@
     },
     "countries": {
       "eu": "Europese Unie",
-      "estonia": "Estland"
+      "estonia": "Estland",
+      "usa": "Verenigde Staten",
+      "uk": "Verenigd Koninkrijk",
+      "ireland": "Ierland",
+      "france": "Frankrijk",
+      "germany": "Duitsland"
     },
     "solutions": {
-      "b2b-digital-marketing": "B2B online marketing"
+      "b2b-digital-marketing": "B2B online marketing",
+      "digital-marketing-consulting": "Online marketing advies"
     },
     "languages": {
       "english": "Engels"

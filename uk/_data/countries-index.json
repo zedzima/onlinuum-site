@@ -17,7 +17,7 @@
       "scope_count": 17,
       "service_count": 19,
       "expert_count": 10,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -61,6 +61,9 @@
           "md-solayman-rumon",
           "mohamed-isse",
           "muhammad-hijazi-siddiqui"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -1066,7 +1069,7 @@
     {
       "slug": "denmark",
       "url": "/countries/denmark",
-      "title": "Маркетингова агенція в Данії: SEO і реклама",
+      "title": "Маркетингова агенція в Данії: міжнародне SEO і реклама",
       "description": "Маркетингова агенція в Данії для міжнародних компаній: модулі з фіксованою ціною, данська лише там, де вона окупається, без офісу в Копенгагені.",
       "menu": "Данія",
       "featured": false,
@@ -1385,6 +1388,9 @@
           "finnish",
           "croatian"
         ],
+        "blog-posts": [
+          "gdpr-compliant"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -1505,7 +1511,7 @@
       "scope_count": 35,
       "service_count": 10,
       "expert_count": 10,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -1566,6 +1572,9 @@
           "gael-balouek",
           "moataz-yacoubian",
           "muhammad-hijazi-siddiqui"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -1642,7 +1651,7 @@
       "scope_count": 48,
       "service_count": 17,
       "expert_count": 10,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -1717,6 +1726,9 @@
           "moataz-yacoubian",
           "muhammad-hijazi-siddiqui",
           "valentina-soldatkina"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -2222,7 +2234,7 @@
       "scope_count": 14,
       "service_count": 19,
       "expert_count": 6,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -2259,6 +2271,9 @@
           "vitali-bakun",
           "dmitriy-razakhatsky",
           "vyacheslav-maletskiy"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -4962,7 +4977,7 @@
       "scope_count": 48,
       "service_count": 19,
       "expert_count": 16,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -5043,6 +5058,9 @@
           "syed-rafey",
           "tri-huy-do",
           "valentina-soldatkina"
+        ],
+        "cases": [
+          "product-launch-consulting"
         ],
         "solutions": [
           "ai-visibility",
@@ -5234,7 +5252,7 @@
       "scope_count": 48,
       "service_count": 19,
       "expert_count": 21,
-      "case_count": 0,
+      "case_count": 2,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -5321,6 +5339,10 @@
           "valentina-soldatkina",
           "vyacheslav-maletskiy"
         ],
+        "cases": [
+          "product-launch-consulting",
+          "supreme-hot-bot-international-ppc"
+        ],
         "solutions": [
           "ai-visibility",
           "b2b-digital-marketing",
@@ -5374,6 +5396,7 @@
           "spanish"
         ],
         "blog-posts": [
+          "analysis-of-search-demand",
           "how-ai-chooses-sources",
           "semrush-competitor-analysis",
           "seo-packages-comparison",
@@ -5479,6 +5502,12 @@
       "ismail-aydogdu": "Ісмаїл Айдогду",
       "syed-rafey": "Сайєд Рафі"
     },
+    "cases": {
+      "product-launch-consulting": "Кейс стратегії виведення продукту",
+      "alvadi": "ALVADI",
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "supreme-hot-bot-international-ppc": "Кейс міжнародної PPC-реклами"
+    },
     "solutions": {
       "ai-visibility": "Видимість в AI",
       "b2b-digital-marketing": "B2B-маркетинг",
@@ -5574,13 +5603,11 @@
     },
     "blog-posts": {
       "seo-packages-comparison": "Порівняння пакетів SEO",
+      "gdpr-compliant": "Вимоги GDPR до сайту",
       "how-ai-chooses-sources": "Як ШІ обирає джерела",
       "why-seo-matters-in-2026": "Що таке SEO",
+      "analysis-of-search-demand": "Аналіз пошукових запитів",
       "semrush-competitor-analysis": "Аналіз конкурентів у Semrush"
-    },
-    "cases": {
-      "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group"
     }
   }
 }
