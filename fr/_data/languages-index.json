@@ -207,11 +207,14 @@
       "scope_count": 1,
       "service_count": 0,
       "expert_count": 0,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 0,
       "facets": {
         "scopes": [
           "paid-social-for-apps"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "countries": [
           "china",
@@ -644,7 +647,7 @@
       "scope_count": 48,
       "service_count": 19,
       "expert_count": 27,
-      "case_count": 3,
+      "case_count": 4,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -739,6 +742,7 @@
         ],
         "cases": [
           "bamboo-ppc-landing-pages",
+          "kooraroo-ppc-campaign",
           "product-launch-consulting",
           "supreme-hot-bot-international-ppc"
         ],
@@ -1060,7 +1064,7 @@
       "scope_count": 39,
       "service_count": 11,
       "expert_count": 8,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -1123,6 +1127,9 @@
           "gael-balouek",
           "moataz-yacoubian",
           "ndeye-binta-diouf"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "solutions": [
           "ai-visibility",
@@ -1924,9 +1931,12 @@
       "scope_count": 0,
       "service_count": 0,
       "expert_count": 0,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 0,
       "facets": {
+        "cases": [
+          "crypto-content-marketing"
+        ],
         "countries": [
           "south-korea"
         ],
@@ -2538,7 +2548,7 @@
       "scope_count": 29,
       "service_count": 9,
       "expert_count": 10,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -2592,6 +2602,9 @@
           "rita-pavide",
           "valentina-soldatkina",
           "vyacheslav-maletskiy"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "solutions": [
           "ai-visibility",
@@ -2856,7 +2869,7 @@
       "scope_count": 36,
       "service_count": 9,
       "expert_count": 7,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -2915,6 +2928,9 @@
           "can-erim",
           "gael-balouek",
           "robmar-macallums"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "solutions": [
           "ai-visibility",
@@ -3185,7 +3201,7 @@
       "scope_count": 10,
       "service_count": 12,
       "expert_count": 3,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 10,
       "facets": {
         "domains": [
@@ -3213,6 +3229,9 @@
           "alaaddin-saracyakupoglu",
           "can-erim",
           "ismail-aydogdu"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "solutions": [
           "ai-visibility",
@@ -3569,7 +3588,9 @@
       "social-media-manager": "Social media manager"
     },
     "cases": {
+      "crypto-content-marketing": "Content marketing pour la crypto",
       "bamboo-ppc-landing-pages": "Bamboo Group",
+      "kooraroo-ppc-campaign": "Étude de cas : gestion de campagne SEA",
       "product-launch-consulting": "Étude de cas sur une stratégie de lancement de produit",
       "supreme-hot-bot-international-ppc": "Étude de cas SEA international",
       "alvadi": "ALVADI"

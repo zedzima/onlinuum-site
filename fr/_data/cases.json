@@ -142,6 +142,169 @@
       }
     },
     {
+      "slug": "cryomed-content-seo",
+      "url": "/cases/cryomed-content-seo",
+      "title": "Trafic organique : 10 000+ visiteurs par mois, étude de cas",
+      "card_title": "Étude de cas content marketing SEO",
+      "description": "70+ articles, une centaine de réponses FAQ et des fiches produit réécrites : de 0 à 10 000+ visiteurs organiques par mois pour un fabricant de cryosaunas.",
+      "menu": "Étude de cas content marketing SEO",
+      "featured": false,
+      "client": "Cryomed",
+      "image": "/_media/logos/cryomed.svg",
+      "image_mode": "logo",
+      "service": "content",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "10 000+",
+          "label": "Visiteurs organiques par mois"
+        },
+        {
+          "value": "70+",
+          "label": "Articles et actualités"
+        },
+        {
+          "value": "~100",
+          "label": "Réponses FAQ"
+        }
+      ],
+      "primary_result": {
+        "value": "10 000+",
+        "label": "Visiteurs organiques par mois"
+      },
+      "timeline": {
+        "value": "70+",
+        "label": "Articles et actualités"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing",
+          "on-page-seo"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "healthcare"
+        ]
+      }
+    },
+    {
+      "slug": "crypto-content-marketing",
+      "url": "/cases/crypto-content-marketing",
+      "title": "RP crypto : 5 articles gratuits en 4 langues, étude de cas",
+      "card_title": "Content marketing pour la crypto",
+      "description": "Des RP auprès des médias crypto en 7 langues : 5 articles gratuits en 2,5 mois, plus de 300 e-mails, 50 messages et des règles propres à chaque marché.",
+      "menu": "Content marketing pour la crypto",
+      "featured": false,
+      "client": "Explorateur de tokens Ethereum | Sept versions linguistiques",
+      "image": "/_media/images/cases/crypto-content-marketing/crypto-content-marketing-cover.svg",
+      "image_mode": "",
+      "service": "content",
+      "industry": "crypto",
+      "country": "spain",
+      "language": "russian",
+      "results": [
+        {
+          "value": "5",
+          "label": "Articles gratuits publiés"
+        },
+        {
+          "value": "4",
+          "label": "Langues avec des retombées presse"
+        },
+        {
+          "value": "2,5",
+          "label": "Mois de prospection"
+        }
+      ],
+      "primary_result": {
+        "value": "5",
+        "label": "Articles gratuits publiés"
+      },
+      "timeline": {
+        "value": "4",
+        "label": "Langues avec des retombées presse"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing",
+          "content-localization"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "crypto"
+        ],
+        "countries": [
+          "spain"
+        ],
+        "languages": [
+          "russian",
+          "spanish",
+          "french",
+          "turkish",
+          "chinese",
+          "korean"
+        ]
+      }
+    },
+    {
+      "slug": "kooraroo-ppc-campaign",
+      "url": "/cases/kooraroo-ppc-campaign",
+      "title": "Optimisation SEA : 8 fois plus de conversions, étude de cas",
+      "card_title": "Étude de cas : gestion de campagne SEA",
+      "description": "Annonces Google Ads pour un serveur multimédia DLNA : en trois mois, de 10 à 82 conversions par mois et un coût par conversion passé de 20,53 $ à 4,83 $.",
+      "menu": "Étude de cas : gestion de campagne SEA",
+      "featured": false,
+      "client": "KooRaRoo",
+      "image": "/_media/images/cases/kooraroo-ppc-campaign/kooraroo-ppc-campaign-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "8,2x",
+          "label": "Conversions sur 30 jours"
+        },
+        {
+          "value": "-76 %",
+          "label": "Coût par conversion"
+        },
+        {
+          "value": "3,2x",
+          "label": "Taux de conversion"
+        }
+      ],
+      "primary_result": {
+        "value": "8,2x",
+        "label": "Conversions sur 30 jours"
+      },
+      "timeline": {
+        "value": "-76 %",
+        "label": "Coût par conversion"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
       "slug": "product-launch-consulting",
       "url": "/cases/product-launch-consulting",
       "title": "Lancement de produit et demande de recherche : étude de cas",
@@ -332,6 +495,8 @@
       "content-localization": "Traduction et localisation",
       "transcreation": "Transcréation",
       "cross-market-setup": "Configuration multi-marchés (hreflang)",
+      "content-writing": "Rédaction web",
+      "on-page-seo": "SEO on-page",
       "seo-research": "Recherche SEO",
       "remarketing-display": "Retargeting et display"
     },
@@ -349,6 +514,7 @@
     "services": {
       "ppc": "SEA",
       "web-development": "Développement web",
+      "content": "Content marketing",
       "seo": "SEO",
       "analytics": "Web analytics"
     },
@@ -356,13 +522,15 @@
       "automotive": "Automobile",
       "ecommerce": "E-commerce et retail",
       "saas": "Éditeurs SaaS",
-      "hospitality": "Hôtellerie",
-      "healthcare": "Santé"
+      "healthcare": "Santé",
+      "crypto": "Crypto et Web3",
+      "hospitality": "Hôtellerie"
     },
     "countries": {
       "eu": "Union européenne",
       "estonia": "Estonie",
       "latvia": "Lettonie",
+      "spain": "Espagne",
       "usa": "États-Unis",
       "uk": "Royaume-Uni",
       "australia": "Australie",
@@ -373,7 +541,13 @@
     "languages": {
       "estonian": "Estonien",
       "latvian": "Letton",
-      "english": "Anglais"
+      "english": "Anglais",
+      "russian": "Russe",
+      "spanish": "Espagnol",
+      "french": "Français",
+      "turkish": "Turc",
+      "chinese": "Chinois",
+      "korean": "Coréen"
     }
   }
 }

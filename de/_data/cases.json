@@ -128,6 +128,160 @@
       }
     },
     {
+      "slug": "cryomed-content-seo",
+      "url": "/cases/cryomed-content-seo",
+      "title": "SEO Case Study: 10.000+ organische Besucher pro Monat",
+      "card_title": "SEO-Content-Marketing: Case Study",
+      "description": "Wie 70+ Blogbeiträge, rund 100 FAQ-Antworten und neue Produktseiten einem Kryotherapie-Hersteller von null auf 10.000+ organische Besucher im Monat halfen.",
+      "menu": "SEO-Content-Marketing: Case Study",
+      "featured": false,
+      "client": "Cryomed",
+      "image": "/_media/logos/cryomed.svg",
+      "image_mode": "logo",
+      "service": "content",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "10.000+",
+          "label": "Organische Besucher pro Monat"
+        },
+        {
+          "value": "70+",
+          "label": "Artikel und News-Beiträge"
+        },
+        {
+          "value": "~100",
+          "label": "FAQ-Antworten"
+        }
+      ],
+      "primary_result": {
+        "value": "10.000+",
+        "label": "Organische Besucher pro Monat"
+      },
+      "timeline": {
+        "value": "70+",
+        "label": "Artikel und News-Beiträge"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ]
+      }
+    },
+    {
+      "slug": "crypto-content-marketing",
+      "url": "/cases/crypto-content-marketing",
+      "title": "Krypto-Pressearbeit: 5 kostenlose Artikel in 4 Sprachen",
+      "card_title": "Content-Marketing für Krypto",
+      "description": "Pressearbeit bei Krypto-Medien in 7 Sprachen: 5 kostenlose Artikel in 2,5 Monaten mit 300+ E-Mails, 50+ Social-Media-Nachrichten und Regeln je Markt.",
+      "menu": "Content-Marketing für Krypto",
+      "featured": false,
+      "client": "Ethereum-Token-Explorer | Sieben Sprachversionen",
+      "image": "/_media/images/cases/crypto-content-marketing/crypto-content-marketing-cover.svg",
+      "image_mode": "",
+      "service": "content",
+      "industry": "crypto",
+      "country": "spain",
+      "language": "spanish",
+      "results": [
+        {
+          "value": "5",
+          "label": "Kostenlos veröffentlichte Artikel"
+        },
+        {
+          "value": "4",
+          "label": "Sprachen mit Berichterstattung"
+        },
+        {
+          "value": "2,5",
+          "label": "Monate Medienarbeit"
+        }
+      ],
+      "primary_result": {
+        "value": "5",
+        "label": "Kostenlos veröffentlichte Artikel"
+      },
+      "timeline": {
+        "value": "4",
+        "label": "Sprachen mit Berichterstattung"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "crypto"
+        ],
+        "countries": [
+          "spain"
+        ],
+        "languages": [
+          "spanish",
+          "korean"
+        ]
+      }
+    },
+    {
+      "slug": "kooraroo-ppc-campaign",
+      "url": "/cases/kooraroo-ppc-campaign",
+      "title": "Google-Ads-Kampagne als Case Study: 8x mehr Conversions",
+      "card_title": "Case Study: Betreuung einer PPC-Kampagne",
+      "description": "Google Ads für einen DLNA-Medienserver: in drei Monaten 82 statt 10 Conversions pro Monat, Kosten pro Conversion von 20,53 $ auf 4,83 $ gesenkt.",
+      "menu": "Case Study: Betreuung einer PPC-Kampagne",
+      "featured": false,
+      "client": "KooRaRoo",
+      "image": "/_media/images/cases/kooraroo-ppc-campaign/kooraroo-ppc-campaign-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "8,2x",
+          "label": "Conversions in 30 Tagen"
+        },
+        {
+          "value": "-76 %",
+          "label": "Kosten pro Conversion"
+        },
+        {
+          "value": "3,2x",
+          "label": "Conversion-Rate"
+        }
+      ],
+      "primary_result": {
+        "value": "8,2x",
+        "label": "Conversions in 30 Tagen"
+      },
+      "timeline": {
+        "value": "-76 %",
+        "label": "Kosten pro Conversion"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
       "slug": "product-launch-consulting",
       "url": "/cases/product-launch-consulting",
       "title": "Markteinführung auf Basis der Suchnachfrage: Case Study",
@@ -296,6 +450,7 @@
     },
     "scopes": {
       "google-ads-search": "Google Ads Suchkampagnen",
+      "content-writing": "Texterstellung",
       "seo-research": "SEO-Recherche"
     },
     "experts": {
@@ -304,16 +459,19 @@
     },
     "services": {
       "ppc": "Google Ads",
+      "content": "Content-Marketing",
       "seo": "SEO-Leistungen"
     },
     "industries": {
       "automotive": "Automobilbranche",
       "ecommerce": "E-Commerce",
-      "saas": "SaaS"
+      "saas": "SaaS",
+      "crypto": "Krypto"
     },
     "countries": {
       "eu": "Europäische Union",
       "estonia": "Estland",
+      "spain": "Spanien",
       "usa": "USA",
       "uk": "Vereinigtes Königreich",
       "ireland": "Irland",
@@ -325,7 +483,9 @@
       "digital-marketing-consulting": "Online-Marketing-Beratung"
     },
     "languages": {
-      "english": "Englisch"
+      "english": "Englisch",
+      "spanish": "Spanisch",
+      "korean": "Koreanisch"
     }
   }
 }

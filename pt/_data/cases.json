@@ -142,6 +142,169 @@
       }
     },
     {
+      "slug": "cryomed-content-seo",
+      "url": "/cases/cryomed-content-seo",
+      "title": "Conteúdo SEO: de 0 a 10 000+ Visitantes Orgânicos por Mês",
+      "card_title": "Conteúdo SEO: caso de estudo",
+      "description": "Mais de 70 artigos, cerca de 100 respostas FAQ e páginas de produto reescritas levaram um fabricante de crioterapia de 0 a 10 000+ visitantes/mês.",
+      "menu": "Conteúdo SEO: caso de estudo",
+      "featured": false,
+      "client": "Cryomed",
+      "image": "/_media/logos/cryomed.svg",
+      "image_mode": "logo",
+      "service": "content",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "10 000+",
+          "label": "Visitantes orgânicos por mês"
+        },
+        {
+          "value": "70+",
+          "label": "Artigos e notícias"
+        },
+        {
+          "value": "~100",
+          "label": "Respostas FAQ"
+        }
+      ],
+      "primary_result": {
+        "value": "10 000+",
+        "label": "Visitantes orgânicos por mês"
+      },
+      "timeline": {
+        "value": "70+",
+        "label": "Artigos e notícias"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing",
+          "on-page-seo"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "healthcare"
+        ]
+      }
+    },
+    {
+      "slug": "crypto-content-marketing",
+      "url": "/cases/crypto-content-marketing",
+      "title": "Outreach Cripto: 5 Artigos Gratuitos em Media de 4 Línguas",
+      "card_title": "Marketing de conteúdos cripto",
+      "description": "Como o outreach a media cripto em 7 línguas obteve 5 artigos gratuitos em 2,5 meses: mais de 300 emails, 50 mensagens e regras diferentes por mercado.",
+      "menu": "Marketing de conteúdos cripto",
+      "featured": false,
+      "client": "Explorador de tokens Ethereum | Sete versões linguísticas",
+      "image": "/_media/images/cases/crypto-content-marketing/crypto-content-marketing-cover.svg",
+      "image_mode": "",
+      "service": "content",
+      "industry": "crypto",
+      "country": "spain",
+      "language": "russian",
+      "results": [
+        {
+          "value": "5",
+          "label": "Artigos gratuitos publicados"
+        },
+        {
+          "value": "4",
+          "label": "Línguas com cobertura"
+        },
+        {
+          "value": "2,5",
+          "label": "Meses de outreach"
+        }
+      ],
+      "primary_result": {
+        "value": "5",
+        "label": "Artigos gratuitos publicados"
+      },
+      "timeline": {
+        "value": "4",
+        "label": "Línguas com cobertura"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing",
+          "content-localization"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "crypto"
+        ],
+        "countries": [
+          "spain"
+        ],
+        "languages": [
+          "russian",
+          "spanish",
+          "french",
+          "turkish",
+          "chinese",
+          "korean"
+        ]
+      }
+    },
+    {
+      "slug": "kooraroo-ppc-campaign",
+      "url": "/cases/kooraroo-ppc-campaign",
+      "title": "Custo por Conversão −76 % e 8x Mais Conversões no Google Ads",
+      "card_title": "Gestão de campanhas Google Ads: caso de estudo",
+      "description": "Anúncios de pesquisa para um servidor DLNA: em três meses, as conversões subiram de 10 para 82 por mês e o custo por conversão caiu de $20,53 para $4,83.",
+      "menu": "Gestão de campanhas Google Ads",
+      "featured": false,
+      "client": "KooRaRoo",
+      "image": "/_media/images/cases/kooraroo-ppc-campaign/kooraroo-ppc-campaign-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "8,2x",
+          "label": "Conversões em 30 dias"
+        },
+        {
+          "value": "-76 %",
+          "label": "Custo por conversão"
+        },
+        {
+          "value": "3,2x",
+          "label": "Taxa de conversão"
+        }
+      ],
+      "primary_result": {
+        "value": "8,2x",
+        "label": "Conversões em 30 dias"
+      },
+      "timeline": {
+        "value": "-76 %",
+        "label": "Custo por conversão"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
       "slug": "product-launch-consulting",
       "url": "/cases/product-launch-consulting",
       "title": "Lançamento de Produto com Base na Procura: Caso de Estudo",
@@ -332,6 +495,8 @@
       "content-localization": "Localização de conteúdos",
       "transcreation": "Transcriação",
       "cross-market-setup": "Configuração multimercado",
+      "content-writing": "Redação de conteúdos",
+      "on-page-seo": "SEO on-page",
       "seo-research": "Pesquisa SEO",
       "remarketing-display": "Remarketing e display"
     },
@@ -349,6 +514,7 @@
     "services": {
       "ppc": "Google Ads",
       "web-development": "Criação de sites",
+      "content": "Marketing de conteúdos",
       "seo": "Serviços de SEO",
       "analytics": "Analítica e dados"
     },
@@ -356,13 +522,15 @@
       "automotive": "Automóvel",
       "ecommerce": "Comércio eletrónico",
       "saas": "SaaS",
-      "hospitality": "Hotelaria",
-      "healthcare": "Saúde"
+      "healthcare": "Saúde",
+      "crypto": "Cripto e web3",
+      "hospitality": "Hotelaria"
     },
     "countries": {
       "eu": "União Europeia",
       "estonia": "Estónia",
       "latvia": "Letónia",
+      "spain": "Espanha",
       "usa": "Estados Unidos",
       "uk": "Reino Unido",
       "australia": "Austrália",
@@ -373,7 +541,13 @@
     "languages": {
       "estonian": "Estónio",
       "latvian": "Letão",
-      "english": "Inglês"
+      "english": "Inglês",
+      "russian": "Russo",
+      "spanish": "Espanhol",
+      "french": "Francês",
+      "turkish": "Turco",
+      "chinese": "Chinês",
+      "korean": "Coreano"
     }
   }
 }

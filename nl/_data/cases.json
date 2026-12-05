@@ -128,6 +128,160 @@
       }
     },
     {
+      "slug": "cryomed-content-seo",
+      "url": "/cases/cryomed-content-seo",
+      "title": "SEO-case: organisch verkeer naar 10.000+ bezoekers per maand",
+      "card_title": "SEO-contentmarketing: case",
+      "description": "Hoe 70+ blogposts, zo'n 100 FAQ-antwoorden en nieuwe productpagina's een maker van cryotherapie-apparatuur van 0 naar 10.000+ bezoekers per maand brachten.",
+      "menu": "SEO-contentmarketing: case",
+      "featured": false,
+      "client": "Cryomed",
+      "image": "/_media/logos/cryomed.svg",
+      "image_mode": "logo",
+      "service": "content",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "10.000+",
+          "label": "Organische bezoekers per maand"
+        },
+        {
+          "value": "70+",
+          "label": "Artikelen en nieuwsberichten"
+        },
+        {
+          "value": "~100",
+          "label": "FAQ-antwoorden"
+        }
+      ],
+      "primary_result": {
+        "value": "10.000+",
+        "label": "Organische bezoekers per maand"
+      },
+      "timeline": {
+        "value": "70+",
+        "label": "Artikelen en nieuwsberichten"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ]
+      }
+    },
+    {
+      "slug": "crypto-content-marketing",
+      "url": "/cases/crypto-content-marketing",
+      "title": "Persbericht naar cryptomedia: 5 gratis artikelen in 4 talen",
+      "card_title": "Contentmarketing voor crypto",
+      "description": "Hoe media outreach naar cryptomedia in 7 talen in 2,5 maand vijf gratis artikelen opleverde: 300+ e-mails, 50+ sociale berichten, eigen regels per markt.",
+      "menu": "Contentmarketing voor crypto",
+      "featured": false,
+      "client": "Ethereum-token-explorer | Zeven taalversies",
+      "image": "/_media/images/cases/crypto-content-marketing/crypto-content-marketing-cover.svg",
+      "image_mode": "",
+      "service": "content",
+      "industry": "crypto",
+      "country": "spain",
+      "language": "spanish",
+      "results": [
+        {
+          "value": "5",
+          "label": "Gratis gepubliceerde artikelen"
+        },
+        {
+          "value": "4",
+          "label": "Talen met berichtgeving"
+        },
+        {
+          "value": "2,5",
+          "label": "Maanden outreach"
+        }
+      ],
+      "primary_result": {
+        "value": "5",
+        "label": "Gratis gepubliceerde artikelen"
+      },
+      "timeline": {
+        "value": "4",
+        "label": "Talen met berichtgeving"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "crypto"
+        ],
+        "countries": [
+          "spain"
+        ],
+        "languages": [
+          "spanish",
+          "korean"
+        ]
+      }
+    },
+    {
+      "slug": "kooraroo-ppc-campaign",
+      "url": "/cases/kooraroo-ppc-campaign",
+      "title": "Google Ads-conversies: 8x meer met SEA-campagnebeheer",
+      "card_title": "SEA-case: beheer van een PPC-campagne",
+      "description": "Zoekadvertenties voor een DLNA-mediaserver: in drie maanden van 10 naar 82 Google Ads-conversies per maand, kosten per conversie van $ 20,53 naar $ 4,83.",
+      "menu": "SEA-case: beheer van een PPC-campagne",
+      "featured": false,
+      "client": "KooRaRoo",
+      "image": "/_media/images/cases/kooraroo-ppc-campaign/kooraroo-ppc-campaign-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "8,2x",
+          "label": "Conversies in 30 dagen"
+        },
+        {
+          "value": "-76%",
+          "label": "Kosten per conversie"
+        },
+        {
+          "value": "3,2x",
+          "label": "Conversieratio"
+        }
+      ],
+      "primary_result": {
+        "value": "8,2x",
+        "label": "Conversies in 30 dagen"
+      },
+      "timeline": {
+        "value": "-76%",
+        "label": "Kosten per conversie"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
       "slug": "product-launch-consulting",
       "url": "/cases/product-launch-consulting",
       "title": "Strategie voor productlancering op basis van zoekvraag: case",
@@ -296,6 +450,7 @@
     },
     "scopes": {
       "google-ads-search": "Google Ads-zoekcampagnes",
+      "content-writing": "Teksten schrijven",
       "seo-research": "Zoekwoordenonderzoek"
     },
     "experts": {
@@ -304,16 +459,19 @@
     },
     "services": {
       "ppc": "SEA",
+      "content": "Contentmarketing",
       "seo": "SEO"
     },
     "industries": {
       "automotive": "Autobranche",
       "ecommerce": "Webshops",
-      "saas": "SaaS"
+      "saas": "SaaS",
+      "crypto": "Cryptobedrijven"
     },
     "countries": {
       "eu": "Europese Unie",
       "estonia": "Estland",
+      "spain": "Spanje",
       "usa": "Verenigde Staten",
       "uk": "Verenigd Koninkrijk",
       "ireland": "Ierland",
@@ -325,7 +483,9 @@
       "digital-marketing-consulting": "Online marketing advies"
     },
     "languages": {
-      "english": "Engels"
+      "english": "Engels",
+      "spanish": "Spaans",
+      "korean": "Koreaans"
     }
   }
 }

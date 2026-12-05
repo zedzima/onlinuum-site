@@ -134,7 +134,7 @@
       "scope_count": 14,
       "service_count": 9,
       "expert_count": 0,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 5,
       "facets": {
         "domains": [
@@ -163,6 +163,9 @@
           "apple-search-ads",
           "app-store-cro",
           "app-retention"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -807,6 +810,7 @@
     },
     "cases": {
       "alvadi": "ALVADI",
+      "crypto-content-marketing": "Kripto İçin İçerik Pazarlaması",
       "bamboo-ppc-landing-pages": "Bamboo Group",
       "product-launch-consulting": "Ürün Lansman Stratejisi Vakası"
     },

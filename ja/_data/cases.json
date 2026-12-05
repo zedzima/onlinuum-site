@@ -128,6 +128,160 @@
       }
     },
     {
+      "slug": "cryomed-content-seo",
+      "url": "/cases/cryomed-content-seo",
+      "title": "コンテンツマーケティングの事例：月間1万人超の自然流入",
+      "card_title": "コンテンツSEOの導入事例",
+      "description": "70本超のブログ記事、約100件のFAQ、書き直した製品ページで、冷却療法機器メーカーのオーガニック検索からの訪問者をゼロから月間1万人超に伸ばした方法。",
+      "menu": "コンテンツSEOの導入事例",
+      "featured": false,
+      "client": "Cryomed",
+      "image": "/_media/logos/cryomed.svg",
+      "image_mode": "logo",
+      "service": "content",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "1万+",
+          "label": "月間のオーガニック訪問者"
+        },
+        {
+          "value": "70+",
+          "label": "記事とニュース"
+        },
+        {
+          "value": "約100",
+          "label": "FAQの回答"
+        }
+      ],
+      "primary_result": {
+        "value": "1万+",
+        "label": "月間のオーガニック訪問者"
+      },
+      "timeline": {
+        "value": "70+",
+        "label": "記事とニュース"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ]
+      }
+    },
+    {
+      "slug": "crypto-content-marketing",
+      "url": "/cases/crypto-content-marketing",
+      "title": "仮想通貨の海外PR事例：4言語で無料記事5本を獲得",
+      "card_title": "仮想通貨のコンテンツマーケティング",
+      "description": "7言語の仮想通貨メディアへのアプローチで、2.5か月に無料記事5本を獲得。300通超のメール、50件超のSNSメッセージ、市場ごとに異なるルールへの対応。",
+      "menu": "仮想通貨のコンテンツマーケティング",
+      "featured": false,
+      "client": "イーサリアムのトークンエクスプローラー｜7つの言語版",
+      "image": "/_media/images/cases/crypto-content-marketing/crypto-content-marketing-cover.svg",
+      "image_mode": "",
+      "service": "content",
+      "industry": "crypto",
+      "country": "spain",
+      "language": "spanish",
+      "results": [
+        {
+          "value": "5",
+          "label": "掲載された無料記事"
+        },
+        {
+          "value": "4",
+          "label": "掲載を獲得した言語"
+        },
+        {
+          "value": "2.5",
+          "label": "アプローチの期間（か月）"
+        }
+      ],
+      "primary_result": {
+        "value": "5",
+        "label": "掲載された無料記事"
+      },
+      "timeline": {
+        "value": "4",
+        "label": "掲載を獲得した言語"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "crypto"
+        ],
+        "countries": [
+          "spain"
+        ],
+        "languages": [
+          "spanish",
+          "korean"
+        ]
+      }
+    },
+    {
+      "slug": "kooraroo-ppc-campaign",
+      "url": "/cases/kooraroo-ppc-campaign",
+      "title": "CPA改善の広告運用事例：コンバージョン数が8倍に",
+      "card_title": "リスティング広告の運用事例",
+      "description": "DLNAメディアサーバーの検索広告。3か月で月間コンバージョン数は10件から82件に増え、コンバージョン単価は$20.53から$4.83に下がりました。",
+      "menu": "リスティング広告の運用事例",
+      "featured": false,
+      "client": "KooRaRoo",
+      "image": "/_media/images/cases/kooraroo-ppc-campaign/kooraroo-ppc-campaign-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "8.2倍",
+          "label": "30日間のコンバージョン数"
+        },
+        {
+          "value": "-76%",
+          "label": "コンバージョン単価"
+        },
+        {
+          "value": "3.2倍",
+          "label": "コンバージョン率"
+        }
+      ],
+      "primary_result": {
+        "value": "8.2倍",
+        "label": "30日間のコンバージョン数"
+      },
+      "timeline": {
+        "value": "-76%",
+        "label": "コンバージョン単価"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
       "slug": "product-launch-consulting",
       "url": "/cases/product-launch-consulting",
       "title": "需要調査にもとづく新製品のローンチ戦略：導入事例",
@@ -296,6 +450,7 @@
     },
     "scopes": {
       "google-ads-search": "Google広告・検索広告",
+      "content-writing": "記事作成代行",
       "seo-research": "キーワード選定"
     },
     "experts": {
@@ -304,16 +459,19 @@
     },
     "services": {
       "ppc": "リスティング広告",
+      "content": "コンテンツマーケティング",
       "seo": "SEO対策"
     },
     "industries": {
       "automotive": "自動車",
       "ecommerce": "EC",
-      "saas": "SaaS"
+      "saas": "SaaS",
+      "crypto": "仮想通貨"
     },
     "countries": {
       "eu": "欧州連合",
       "estonia": "エストニア",
+      "spain": "スペイン",
       "usa": "アメリカ",
       "uk": "イギリス",
       "ireland": "アイルランド",
@@ -325,7 +483,9 @@
       "digital-marketing-consulting": "マーケティングコンサルティング"
     },
     "languages": {
-      "english": "英語"
+      "english": "英語",
+      "spanish": "スペイン語",
+      "korean": "韓国語"
     }
   }
 }

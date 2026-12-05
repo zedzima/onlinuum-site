@@ -2559,7 +2559,7 @@
       "scope_count": 17,
       "service_count": 6,
       "expert_count": 2,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -2594,6 +2594,9 @@
         "experts": [
           "vitali-bakun",
           "dima-gerko"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "solutions": [
           "global-seo",
@@ -3172,7 +3175,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 2,
+      "case_count": 3,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -3219,6 +3222,7 @@
           "alaaddin-saracyakupoglu"
         ],
         "cases": [
+          "kooraroo-ppc-campaign",
           "product-launch-consulting",
           "supreme-hot-bot-international-ppc"
         ],
@@ -3383,6 +3387,8 @@
       "alvadi": "ALVADI",
       "bamboo-ppc-landing-pages": "Bamboo Group",
       "product-launch-consulting": "Ürün Lansman Stratejisi Vakası",
+      "crypto-content-marketing": "Kripto İçin İçerik Pazarlaması",
+      "kooraroo-ppc-campaign": "PPC Reklam Kampanyası Yönetimi Vakası",
       "supreme-hot-bot-international-ppc": "Uluslararası Google Ads Vakası"
     }
   }

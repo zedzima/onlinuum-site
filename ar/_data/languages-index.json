@@ -249,7 +249,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 3,
+      "case_count": 4,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -297,6 +297,7 @@
         ],
         "cases": [
           "bamboo-ppc-landing-pages",
+          "kooraroo-ppc-campaign",
           "product-launch-consulting",
           "supreme-hot-bot-international-ppc"
         ],
@@ -703,9 +704,12 @@
       "scope_count": 0,
       "service_count": 0,
       "expert_count": 0,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 0,
       "facets": {
+        "cases": [
+          "crypto-content-marketing"
+        ],
         "countries": [
           "south-korea"
         ],
@@ -899,7 +903,7 @@
       "scope_count": 18,
       "service_count": 6,
       "expert_count": 1,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -934,6 +938,9 @@
         ],
         "experts": [
           "vitali-bakun"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1259,8 +1266,10 @@
     },
     "cases": {
       "bamboo-ppc-landing-pages": "Bamboo Group",
+      "kooraroo-ppc-campaign": "دراسة حالة في إدارة حملات PPC",
       "product-launch-consulting": "دراسة حالة استراتيجية إطلاق منتج",
-      "supreme-hot-bot-international-ppc": "دراسة حالة PPC دولية"
+      "supreme-hot-bot-international-ppc": "دراسة حالة PPC دولية",
+      "crypto-content-marketing": "التسويق بالمحتوى للعملات الرقمية"
     },
     "blog-posts": {
       "analysis-of-search-demand": "تحليل استعلامات البحث",

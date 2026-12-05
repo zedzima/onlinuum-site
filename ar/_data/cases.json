@@ -128,6 +128,160 @@
       }
     },
     {
+      "slug": "cryomed-content-seo",
+      "url": "/cases/cryomed-content-seo",
+      "title": "SEO case study للمحتوى: أكثر من 10,000 زائر شهريًا",
+      "card_title": "دراسة حالة في تسويق محتوى SEO",
+      "description": "كيف نقلت أكثر من 70 مقالة ونحو 100 إجابة FAQ وصفحات منتجات معاد كتابتها مصنّعًا لأجهزة العلاج بالتبريد من الصفر إلى أكثر من 10,000 زائر عضوي شهريًا.",
+      "menu": "دراسة حالة في تسويق محتوى SEO",
+      "featured": false,
+      "client": "Cryomed",
+      "image": "/_media/logos/cryomed.svg",
+      "image_mode": "logo",
+      "service": "content",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "10,000+",
+          "label": "زائر عضوي شهريًا"
+        },
+        {
+          "value": "70+",
+          "label": "مقالة وخبر"
+        },
+        {
+          "value": "~100",
+          "label": "إجابة FAQ"
+        }
+      ],
+      "primary_result": {
+        "value": "10,000+",
+        "label": "زائر عضوي شهريًا"
+      },
+      "timeline": {
+        "value": "70+",
+        "label": "مقالة وخبر"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ]
+      }
+    },
+    {
+      "slug": "crypto-content-marketing",
+      "url": "/cases/crypto-content-marketing",
+      "title": "Crypto content marketing: 5 مقالات مجانية بأربع لغات",
+      "card_title": "التسويق بالمحتوى للعملات الرقمية",
+      "description": "كيف حقق التواصل مع وسائل إعلام الكريبتو بسبع لغات خمس مقالات مجانية خلال 2.5 شهر: أكثر من 300 رسالة بريدية و50 رسالة اجتماعية، وقواعد مختلفة لكل سوق.",
+      "menu": "التسويق بالمحتوى للعملات الرقمية",
+      "featured": false,
+      "client": "مستكشف رموز Ethereum | سبع نسخ لغوية",
+      "image": "/_media/images/cases/crypto-content-marketing/crypto-content-marketing-cover.svg",
+      "image_mode": "",
+      "service": "content",
+      "industry": "crypto",
+      "country": "spain",
+      "language": "spanish",
+      "results": [
+        {
+          "value": "5",
+          "label": "مقالات مجانية منشورة"
+        },
+        {
+          "value": "4",
+          "label": "لغات حظيت بالتغطية"
+        },
+        {
+          "value": "2.5",
+          "label": "شهر من التواصل"
+        }
+      ],
+      "primary_result": {
+        "value": "5",
+        "label": "مقالات مجانية منشورة"
+      },
+      "timeline": {
+        "value": "4",
+        "label": "لغات حظيت بالتغطية"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "crypto"
+        ],
+        "countries": [
+          "spain"
+        ],
+        "languages": [
+          "spanish",
+          "korean"
+        ]
+      }
+    },
+    {
+      "slug": "kooraroo-ppc-campaign",
+      "url": "/cases/kooraroo-ppc-campaign",
+      "title": "PPC campaign management: تحويلات أكثر بـ8 أضعاف",
+      "card_title": "دراسة حالة في إدارة حملات PPC",
+      "description": "إعلانات بحث لخادم وسائط DLNA: خلال ثلاثة أشهر ارتفعت التحويلات الشهرية من 10 إلى 82، وانخفضت تكلفة التحويل من $20.53 إلى $4.83.",
+      "menu": "دراسة حالة في إدارة حملات PPC",
+      "featured": false,
+      "client": "KooRaRoo",
+      "image": "/_media/images/cases/kooraroo-ppc-campaign/kooraroo-ppc-campaign-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "8.2x",
+          "label": "التحويلات خلال 30 يومًا"
+        },
+        {
+          "value": "-76%",
+          "label": "تكلفة التحويل"
+        },
+        {
+          "value": "3.2x",
+          "label": "معدل التحويل"
+        }
+      ],
+      "primary_result": {
+        "value": "8.2x",
+        "label": "التحويلات خلال 30 يومًا"
+      },
+      "timeline": {
+        "value": "-76%",
+        "label": "تكلفة التحويل"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
       "slug": "product-launch-consulting",
       "url": "/cases/product-launch-consulting",
       "title": "Product launch strategy مبنية على الطلب في البحث: دراسة حالة",
@@ -296,6 +450,7 @@
     },
     "scopes": {
       "google-ads-search": "إعلانات جوجل للبحث",
+      "content-writing": "كتابة المحتوى",
       "seo-research": "أبحاث السيو"
     },
     "experts": {
@@ -304,16 +459,19 @@
     },
     "services": {
       "ppc": "PPC",
+      "content": "التسويق بالمحتوى",
       "seo": "سيو SEO"
     },
     "industries": {
       "automotive": "السيارات",
       "ecommerce": "التجارة الإلكترونية",
-      "saas": "SaaS"
+      "saas": "SaaS",
+      "crypto": "العملات المشفرة"
     },
     "countries": {
       "eu": "الاتحاد الأوروبي",
       "estonia": "إستونيا",
+      "spain": "إسبانيا",
       "usa": "الولايات المتحدة",
       "uk": "المملكة المتحدة",
       "ireland": "أيرلندا",
@@ -325,7 +483,9 @@
       "digital-marketing-consulting": "استشارات التسويق الرقمي"
     },
     "languages": {
-      "english": "الإنجليزية"
+      "english": "الإنجليزية",
+      "spanish": "الإسبانية",
+      "korean": "الكورية"
     }
   }
 }

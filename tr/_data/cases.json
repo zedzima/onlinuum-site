@@ -128,6 +128,161 @@
       }
     },
     {
+      "slug": "cryomed-content-seo",
+      "url": "/cases/cryomed-content-seo",
+      "title": "İçerikle Organik Hit: Ayda 10.000+ Ziyaretçi Vakası",
+      "card_title": "SEO İçerik Pazarlaması Vakası",
+      "description": "70'ten fazla blog yazısı, yaklaşık 100 SSS yanıtı ve yenilenen ürün sayfaları, bir kriyoterapi üreticisini sıfırdan ayda 10.000+ organik hite taşıdı.",
+      "menu": "SEO İçerik Pazarlaması Vakası",
+      "featured": false,
+      "client": "Cryomed",
+      "image": "/_media/logos/cryomed.svg",
+      "image_mode": "logo",
+      "service": "content",
+      "industry": "healthcare",
+      "country": "",
+      "language": "",
+      "results": [
+        {
+          "value": "10.000+",
+          "label": "Aylık organik ziyaretçi"
+        },
+        {
+          "value": "70+",
+          "label": "Makale ve haber yazısı"
+        },
+        {
+          "value": "~100",
+          "label": "SSS yanıtı"
+        }
+      ],
+      "primary_result": {
+        "value": "10.000+",
+        "label": "Aylık organik ziyaretçi"
+      },
+      "timeline": {
+        "value": "70+",
+        "label": "Makale ve haber yazısı"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ]
+      }
+    },
+    {
+      "slug": "crypto-content-marketing",
+      "url": "/cases/crypto-content-marketing",
+      "title": "Kripto Haber Sitelerinde 4 Dilde 5 Ücretsiz Makale",
+      "card_title": "Kripto İçin İçerik Pazarlaması",
+      "description": "7 dilde kripto haber sitelerine ulaşarak 2,5 ayda beş ücretsiz makale: 300'den fazla e-posta, 50'den fazla mesaj ve her pazarda farklı kurallar.",
+      "menu": "Kripto İçin İçerik Pazarlaması",
+      "featured": false,
+      "client": "Ethereum token gezgini | Yedi dil sürümü",
+      "image": "/_media/images/cases/crypto-content-marketing/crypto-content-marketing-cover.svg",
+      "image_mode": "",
+      "service": "content",
+      "industry": "crypto",
+      "country": "spain",
+      "language": "spanish",
+      "results": [
+        {
+          "value": "5",
+          "label": "Yayımlanan ücretsiz makale"
+        },
+        {
+          "value": "4",
+          "label": "Haber çıkan dil"
+        },
+        {
+          "value": "2,5",
+          "label": "Aylık erişim çalışması"
+        }
+      ],
+      "primary_result": {
+        "value": "5",
+        "label": "Yayımlanan ücretsiz makale"
+      },
+      "timeline": {
+        "value": "4",
+        "label": "Haber çıkan dil"
+      },
+      "facets": {
+        "scopes": [
+          "content-writing"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "crypto"
+        ],
+        "countries": [
+          "spain"
+        ],
+        "languages": [
+          "spanish",
+          "turkish",
+          "korean"
+        ]
+      }
+    },
+    {
+      "slug": "kooraroo-ppc-campaign",
+      "url": "/cases/kooraroo-ppc-campaign",
+      "title": "PPC Reklam Vakası: 8 Kat Daha Fazla Dönüşüm",
+      "card_title": "PPC Reklam Kampanyası Yönetimi Vakası",
+      "description": "Bir DLNA medya sunucusu için PPC reklam: üç ayda aylık dönüşüm 10'dan 82'ye çıktı, dönüşüm başı maliyet 20,53 $'dan 4,83 $'a düştü.",
+      "menu": "PPC Reklam Kampanyası Yönetimi Vakası",
+      "featured": false,
+      "client": "KooRaRoo",
+      "image": "/_media/images/cases/kooraroo-ppc-campaign/kooraroo-ppc-campaign-cover.svg",
+      "image_mode": "",
+      "service": "ppc",
+      "industry": "",
+      "country": "usa",
+      "language": "english",
+      "results": [
+        {
+          "value": "8,2x",
+          "label": "30 günde dönüşüm"
+        },
+        {
+          "value": "-%76",
+          "label": "Dönüşüm başı maliyet"
+        },
+        {
+          "value": "3,2x",
+          "label": "Dönüşüm oranı"
+        }
+      ],
+      "primary_result": {
+        "value": "8,2x",
+        "label": "30 günde dönüşüm"
+      },
+      "timeline": {
+        "value": "-%76",
+        "label": "Dönüşüm başı maliyet"
+      },
+      "facets": {
+        "scopes": [
+          "google-ads-search"
+        ],
+        "services": [
+          "ppc"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
       "slug": "product-launch-consulting",
       "url": "/cases/product-launch-consulting",
       "title": "Arama Talebine Dayalı Yeni Ürün Lansmanı: Vaka Çalışması",
@@ -296,6 +451,7 @@
     },
     "scopes": {
       "google-ads-search": "Google Ads Arama Ağı",
+      "content-writing": "İçerik Yazarlığı",
       "seo-research": "SEO Araştırması"
     },
     "experts": {
@@ -304,16 +460,19 @@
     },
     "services": {
       "ppc": "Performans Pazarlama",
+      "content": "İçerik Pazarlama",
       "seo": "SEO Hizmeti"
     },
     "industries": {
       "automotive": "Otomotiv",
       "ecommerce": "E-ticaret",
-      "saas": "SaaS"
+      "saas": "SaaS",
+      "crypto": "Kripto ve Web3"
     },
     "countries": {
       "eu": "Avrupa Birliği",
       "estonia": "Estonya",
+      "spain": "İspanya",
       "usa": "ABD",
       "uk": "Birleşik Krallık",
       "ireland": "İrlanda",
@@ -325,7 +484,10 @@
       "digital-marketing-consulting": "Dijital Pazarlama Danışmanlığı"
     },
     "languages": {
-      "english": "İngilizce"
+      "english": "İngilizce",
+      "spanish": "İspanyolca",
+      "turkish": "Türkçe",
+      "korean": "Korece"
     }
   }
 }

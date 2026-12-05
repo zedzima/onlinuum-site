@@ -248,7 +248,7 @@
       "scope_count": 25,
       "service_count": 11,
       "expert_count": 3,
-      "case_count": 3,
+      "case_count": 4,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -296,6 +296,7 @@
         ],
         "cases": [
           "bamboo-ppc-landing-pages",
+          "kooraroo-ppc-campaign",
           "product-launch-consulting",
           "supreme-hot-bot-international-ppc"
         ],
@@ -701,9 +702,12 @@
       "scope_count": 0,
       "service_count": 0,
       "expert_count": 0,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 0,
       "facets": {
+        "cases": [
+          "crypto-content-marketing"
+        ],
         "countries": [
           "south-korea"
         ],
@@ -897,7 +901,7 @@
       "scope_count": 18,
       "service_count": 6,
       "expert_count": 1,
-      "case_count": 0,
+      "case_count": 1,
       "solution_count": 6,
       "facets": {
         "domains": [
@@ -932,6 +936,9 @@
         ],
         "experts": [
           "vitali-bakun"
+        ],
+        "cases": [
+          "crypto-content-marketing"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1256,8 +1263,10 @@
     },
     "cases": {
       "bamboo-ppc-landing-pages": "Bamboo Group",
+      "kooraroo-ppc-campaign": "リスティング広告の運用事例",
       "product-launch-consulting": "新製品のローンチ戦略の導入事例",
-      "supreme-hot-bot-international-ppc": "海外リスティング広告の導入事例"
+      "supreme-hot-bot-international-ppc": "海外リスティング広告の導入事例",
+      "crypto-content-marketing": "仮想通貨のコンテンツマーケティング"
     },
     "blog-posts": {
       "analysis-of-search-demand": "検索クエリ分析",
