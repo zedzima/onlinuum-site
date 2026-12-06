@@ -1188,7 +1188,7 @@
         <div class="hero-actions">
             
                 
-                <a href="#task-picker" class="btn btn-primary">
+                <a href="scopes/seo-research/#task-picker" class="btn btn-primary">
                     Map One Demand Cluster — $300
                 </a>
                 
@@ -1210,8 +1210,8 @@
             </div>
             
             <div class="hero-stat">
-                <span class="hero-stat-value text-gradient">$200</span>
-                <span class="hero-stat-label">Starting price</span>
+                <span class="hero-stat-value text-gradient">From $200</span>
+                <span class="hero-stat-label">Individual tasks</span>
             </div>
             
             <div class="hero-stat">
@@ -1668,7 +1668,7 @@
                             <button class="tier-btn"
                                     data-price="300"
                                     data-monthly-price="300"
-                                    data-tier-name="S"
+                                    data-tier-name="S" data-featured-quote-tier
                                     data-tier-label="1 cluster"
                                     
                                     aria-pressed="false"
@@ -2394,6 +2394,34 @@
         });
     });
 
+
+    // Select the advertised tier through the same path as a manual click.
+    var featuredTier = section.querySelector('[data-featured-quote-tier]');
+    var awaitingCart = false;
+    function selectFeaturedTier() {
+        var item = featuredTier.closest('.task-picker-item');
+        if (featuredTier.getAttribute('aria-pressed') !== 'true') featuredTier.click();
+        setExpanded(item, true);
+        featuredTier.focus({ preventScroll: true });
+    }
+    if (featuredTier) {
+        document.addEventListener('click', function(e) {
+            var link = e.target.closest('a.btn-primary[href]');
+            if (!link || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            if (link.origin !== location.origin || link.pathname !== location.pathname || link.hash !== '#' + section.id) return;
+            e.preventDefault();
+            section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            if (window.OnlinuumApp?.cartInitialized) {
+                selectFeaturedTier();
+            } else if (!awaitingCart) {
+                awaitingCart = true;
+                document.addEventListener('taskPickerSynced', function() {
+                    awaitingCart = false;
+                    selectFeaturedTier();
+                }, { once: true });
+            }
+        });
+    }
     // cart.js restores selections from storage; mirror them into the confirmations
     document.addEventListener('taskPickerSynced', function() {
         section.querySelectorAll('.task-picker-item').forEach(function(item) {
@@ -4639,7 +4667,7 @@
         
         <div class="cta-actions">
             
-            <a href="#task-picker" class="btn btn-primary">
+            <a href="scopes/seo-research/#task-picker" class="btn btn-primary">
                 Map One Demand Cluster from $300
             </a>
             

@@ -1190,7 +1190,7 @@
         <div class="hero-actions">
             
                 
-                <a href="#task-picker" class="btn btn-primary">
+                <a href="scopes/seo-research/#task-picker" class="btn btn-primary">
                     Разобрать один кластер спроса — $300
                 </a>
                 
@@ -1212,8 +1212,8 @@
             </div>
             
             <div class="hero-stat">
-                <span class="hero-stat-value text-gradient">$200</span>
-                <span class="hero-stat-label">Цена от</span>
+                <span class="hero-stat-value text-gradient">От $200</span>
+                <span class="hero-stat-label">Отдельные задачи</span>
             </div>
             
             <div class="hero-stat">
@@ -1593,13 +1593,13 @@
     
     <div class="task-picker-items">
         
-        <div class="task-picker-item" data-task-slug="task-1">
+        <div class="task-picker-item" data-task-slug="search-demand-strategy-keyword-to-page-architecture">
 
             <!-- Task Header (always visible) -->
             <div class="task-picker-head">
                 <label class="task-picker-check" onclick="event.stopPropagation()">
                     <input type="checkbox" class="task-select-cb"
-                           data-slug="task-1"
+                           data-slug="search-demand-strategy-keyword-to-page-architecture"
                            data-title="Семантическое ядро и архитектура запрос-страница">
                     <span class="task-check-box"></span>
                     <span class="sr-only">Добавить в расчёт: Семантическое ядро и архитектура запрос-страница</span>
@@ -1612,7 +1612,7 @@
                     <p class="task-picker-desc">Проверяем один или несколько связных кластеров спроса, классифицируем намерение и связываем запросы с текущими или планируемыми страницами. Один кластер включает до 100 вручную проверенных запросов и до 10 приоритетных страниц; проектирование таксономии для всего сайта считается индивидуально.</p>
                     
                 </div>
-                <button type="button" class="task-picker-toggle" aria-expanded="false" aria-controls="task-details-task-1" aria-label="Развернуть детали: Семантическое ядро и архитектура запрос-страница">
+                <button type="button" class="task-picker-toggle" aria-expanded="false" aria-controls="task-details-search-demand-strategy-keyword-to-page-architecture" aria-label="Развернуть детали: Семантическое ядро и архитектура запрос-страница">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
                         <polyline points="6 9 12 15 18 9"></polyline>
                     </svg>
@@ -1625,7 +1625,7 @@
             </p>
 
             <!-- Task Details (expandable) -->
-            <div class="task-picker-details" id="task-details-task-1">
+            <div class="task-picker-details" id="task-details-search-demand-strategy-keyword-to-page-architecture">
                 <div class="task-picker-details-inner">
 
                     
@@ -1665,12 +1665,12 @@
                     
                     <div class="task-picker-tiers">
                         <p class="task-picker-subheading">Уровни объёма</p>
-                        <div class="tier-selector" data-task-slug="task-1">
+                        <div class="tier-selector" data-task-slug="search-demand-strategy-keyword-to-page-architecture">
                             
                             <button class="tier-btn"
                                     data-price="300"
                                     data-monthly-price="300"
-                                    data-tier-name="S"
+                                    data-tier-name="S" data-featured-quote-tier
                                     data-tier-label="1 кластер"
                                     
                                     aria-pressed="false"
@@ -2396,6 +2396,34 @@
         });
     });
 
+
+    // Select the advertised tier through the same path as a manual click.
+    var featuredTier = section.querySelector('[data-featured-quote-tier]');
+    var awaitingCart = false;
+    function selectFeaturedTier() {
+        var item = featuredTier.closest('.task-picker-item');
+        if (featuredTier.getAttribute('aria-pressed') !== 'true') featuredTier.click();
+        setExpanded(item, true);
+        featuredTier.focus({ preventScroll: true });
+    }
+    if (featuredTier) {
+        document.addEventListener('click', function(e) {
+            var link = e.target.closest('a.btn-primary[href]');
+            if (!link || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            if (link.origin !== location.origin || link.pathname !== location.pathname || link.hash !== '#' + section.id) return;
+            e.preventDefault();
+            section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            if (window.OnlinuumApp?.cartInitialized) {
+                selectFeaturedTier();
+            } else if (!awaitingCart) {
+                awaitingCart = true;
+                document.addEventListener('taskPickerSynced', function() {
+                    awaitingCart = false;
+                    selectFeaturedTier();
+                }, { once: true });
+            }
+        });
+    }
     // cart.js restores selections from storage; mirror them into the confirmations
     document.addEventListener('taskPickerSynced', function() {
         section.querySelectorAll('.task-picker-item').forEach(function(item) {
@@ -4447,7 +4475,7 @@
         
         <div class="cta-actions">
             
-            <a href="#task-picker" class="btn btn-primary">
+            <a href="scopes/seo-research/#task-picker" class="btn btn-primary">
                 Разобрать один кластер спроса от $300
             </a>
             

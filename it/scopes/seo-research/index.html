@@ -1190,7 +1190,7 @@
         <div class="hero-actions">
             
                 
-                <a href="#task-picker" class="btn btn-primary">
+                <a href="scopes/seo-research/#task-picker" class="btn btn-primary">
                     Mappa un cluster di domanda a 300 $
                 </a>
                 
@@ -1212,8 +1212,8 @@
             </div>
             
             <div class="hero-stat">
-                <span class="hero-stat-value text-gradient">$200</span>
-                <span class="hero-stat-label">Prezzo di partenza</span>
+                <span class="hero-stat-value text-gradient">Da $200</span>
+                <span class="hero-stat-label">Attività singole</span>
             </div>
             
             <div class="hero-stat">
@@ -1593,13 +1593,13 @@
     
     <div class="task-picker-items">
         
-        <div class="task-picker-item" data-task-slug="strategia-della-domanda-e-architettura-parole-chiave-pagine">
+        <div class="task-picker-item" data-task-slug="search-demand-strategy-keyword-to-page-architecture">
 
             <!-- Task Header (always visible) -->
             <div class="task-picker-head">
                 <label class="task-picker-check" onclick="event.stopPropagation()">
                     <input type="checkbox" class="task-select-cb"
-                           data-slug="strategia-della-domanda-e-architettura-parole-chiave-pagine"
+                           data-slug="search-demand-strategy-keyword-to-page-architecture"
                            data-title="Strategia della domanda e architettura parole chiave/pagine">
                     <span class="task-check-box"></span>
                     <span class="sr-only">Aggiungi al preventivo: Strategia della domanda e architettura parole chiave/pagine</span>
@@ -1612,7 +1612,7 @@
                     <p class="task-picker-desc">Valida uno o più cluster di domanda coerenti, classifica l&#39;intento e mappa le query sulle pagine esistenti o proposte. Un cluster comprende fino a 100 query validate manualmente e fino a 10 destinazioni prioritarie; il disegno della tassonomia dell&#39;intero sito viene quotato su misura.</p>
                     
                 </div>
-                <button type="button" class="task-picker-toggle" aria-expanded="false" aria-controls="task-details-strategia-della-domanda-e-architettura-parole-chiave-pagine" aria-label="Espandi i dettagli: Strategia della domanda e architettura parole chiave/pagine">
+                <button type="button" class="task-picker-toggle" aria-expanded="false" aria-controls="task-details-search-demand-strategy-keyword-to-page-architecture" aria-label="Espandi i dettagli: Strategia della domanda e architettura parole chiave/pagine">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
                         <polyline points="6 9 12 15 18 9"></polyline>
                     </svg>
@@ -1625,7 +1625,7 @@
             </p>
 
             <!-- Task Details (expandable) -->
-            <div class="task-picker-details" id="task-details-strategia-della-domanda-e-architettura-parole-chiave-pagine">
+            <div class="task-picker-details" id="task-details-search-demand-strategy-keyword-to-page-architecture">
                 <div class="task-picker-details-inner">
 
                     
@@ -1665,12 +1665,12 @@
                     
                     <div class="task-picker-tiers">
                         <p class="task-picker-subheading">Livelli di volume</p>
-                        <div class="tier-selector" data-task-slug="strategia-della-domanda-e-architettura-parole-chiave-pagine">
+                        <div class="tier-selector" data-task-slug="search-demand-strategy-keyword-to-page-architecture">
                             
                             <button class="tier-btn"
                                     data-price="300"
                                     data-monthly-price="300"
-                                    data-tier-name="S"
+                                    data-tier-name="S" data-featured-quote-tier
                                     data-tier-label="Un cluster"
                                     
                                     aria-pressed="false"
@@ -2396,6 +2396,34 @@
         });
     });
 
+
+    // Select the advertised tier through the same path as a manual click.
+    var featuredTier = section.querySelector('[data-featured-quote-tier]');
+    var awaitingCart = false;
+    function selectFeaturedTier() {
+        var item = featuredTier.closest('.task-picker-item');
+        if (featuredTier.getAttribute('aria-pressed') !== 'true') featuredTier.click();
+        setExpanded(item, true);
+        featuredTier.focus({ preventScroll: true });
+    }
+    if (featuredTier) {
+        document.addEventListener('click', function(e) {
+            var link = e.target.closest('a.btn-primary[href]');
+            if (!link || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            if (link.origin !== location.origin || link.pathname !== location.pathname || link.hash !== '#' + section.id) return;
+            e.preventDefault();
+            section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            if (window.OnlinuumApp?.cartInitialized) {
+                selectFeaturedTier();
+            } else if (!awaitingCart) {
+                awaitingCart = true;
+                document.addEventListener('taskPickerSynced', function() {
+                    awaitingCart = false;
+                    selectFeaturedTier();
+                }, { once: true });
+            }
+        });
+    }
     // cart.js restores selections from storage; mirror them into the confirmations
     document.addEventListener('taskPickerSynced', function() {
         section.querySelectorAll('.task-picker-item').forEach(function(item) {
@@ -4467,7 +4495,7 @@
         
         <div class="cta-actions">
             
-            <a href="#task-picker" class="btn btn-primary">
+            <a href="scopes/seo-research/#task-picker" class="btn btn-primary">
                 Mappa un cluster di domanda da 300 $
             </a>
             

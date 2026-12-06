@@ -1162,7 +1162,7 @@
         <div class="hero-actions">
             
                 
-                <a href="#task-picker" class="btn btn-primary">
+                <a href="scopes/ppc-audit/#task-picker" class="btn btn-primary">
                     התחילו PPC Audit מ-$300
                 </a>
                 
@@ -1184,8 +1184,8 @@
             </div>
             
             <div class="hero-stat">
-                <span class="hero-stat-value text-gradient">$200</span>
-                <span class="hero-stat-label">מחיר החל מ</span>
+                <span class="hero-stat-value text-gradient">החל מ־$200</span>
+                <span class="hero-stat-label">משימות נפרדות</span>
             </div>
             
             <div class="hero-stat">
@@ -1565,13 +1565,13 @@
     
     <div class="task-picker-items">
         
-        <div class="task-picker-item" data-task-slug="task-1">
+        <div class="task-picker-item" data-task-slug="account-audit-waste-analysis">
 
             <!-- Task Header (always visible) -->
             <div class="task-picker-head">
                 <label class="task-picker-check" onclick="event.stopPropagation()">
                     <input type="checkbox" class="task-select-cb"
-                           data-slug="task-1"
+                           data-slug="account-audit-waste-analysis"
                            data-title="בדיקת חשבון וניתוח בזבוז">
                     <span class="task-check-box"></span>
                     <span class="sr-only">הוספה להצעת המחיר: בדיקת חשבון וניתוח בזבוז</span>
@@ -1584,7 +1584,7 @@
                     <p class="task-picker-desc">בדיקת חשבון שמתמקדת במקום שבו התקציב דולף: מבנה קמפיינים, טירגוט מילות מפתח, בזבוז במונחי חיפוש, חלוקת תקציב וחוסר יעילות ברור בהצעות המחיר.</p>
                     
                 </div>
-                <button type="button" class="task-picker-toggle" aria-expanded="false" aria-controls="task-details-task-1" aria-label="הרחבת פרטים: בדיקת חשבון וניתוח בזבוז">
+                <button type="button" class="task-picker-toggle" aria-expanded="false" aria-controls="task-details-account-audit-waste-analysis" aria-label="הרחבת פרטים: בדיקת חשבון וניתוח בזבוז">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
                         <polyline points="6 9 12 15 18 9"></polyline>
                     </svg>
@@ -1597,7 +1597,7 @@
             </p>
 
             <!-- Task Details (expandable) -->
-            <div class="task-picker-details" id="task-details-task-1">
+            <div class="task-picker-details" id="task-details-account-audit-waste-analysis">
                 <div class="task-picker-details-inner">
 
                     
@@ -1632,12 +1632,12 @@
                     
                     <div class="task-picker-tiers">
                         <p class="task-picker-subheading">היקף הבדיקה</p>
-                        <div class="tier-selector" data-task-slug="task-1">
+                        <div class="tier-selector" data-task-slug="account-audit-waste-analysis">
                             
                             <button class="tier-btn"
                                     data-price="300"
                                     data-monthly-price="300"
-                                    data-tier-name="S"
+                                    data-tier-name="S" data-featured-quote-tier
                                     data-tier-label="פלטפורמה אחת"
                                     
                                     aria-pressed="false"
@@ -2165,6 +2165,34 @@
         });
     });
 
+
+    // Select the advertised tier through the same path as a manual click.
+    var featuredTier = section.querySelector('[data-featured-quote-tier]');
+    var awaitingCart = false;
+    function selectFeaturedTier() {
+        var item = featuredTier.closest('.task-picker-item');
+        if (featuredTier.getAttribute('aria-pressed') !== 'true') featuredTier.click();
+        setExpanded(item, true);
+        featuredTier.focus({ preventScroll: true });
+    }
+    if (featuredTier) {
+        document.addEventListener('click', function(e) {
+            var link = e.target.closest('a.btn-primary[href]');
+            if (!link || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            if (link.origin !== location.origin || link.pathname !== location.pathname || link.hash !== '#' + section.id) return;
+            e.preventDefault();
+            section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            if (window.OnlinuumApp?.cartInitialized) {
+                selectFeaturedTier();
+            } else if (!awaitingCart) {
+                awaitingCart = true;
+                document.addEventListener('taskPickerSynced', function() {
+                    awaitingCart = false;
+                    selectFeaturedTier();
+                }, { once: true });
+            }
+        });
+    }
     // cart.js restores selections from storage; mirror them into the confirmations
     document.addEventListener('taskPickerSynced', function() {
         section.querySelectorAll('.task-picker-item').forEach(function(item) {
@@ -4068,7 +4096,7 @@
         
         <div class="cta-actions">
             
-            <a href="#task-picker" class="btn btn-primary">
+            <a href="scopes/ppc-audit/#task-picker" class="btn btn-primary">
                 התחילו PPC Audit מ-$300
             </a>
             
