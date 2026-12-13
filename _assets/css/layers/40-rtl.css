@@ -108,16 +108,6 @@
     right: 0;
 }
 
-[dir="rtl"] .icon-bar {
-    border-right: none;
-    border-left: 1px solid var(--border);
-}
-
-[dir="rtl"] .icon-bar-link.active::after {
-    right: auto;
-    left: calc(-1 * ((var(--icon-bar-width) - var(--icon-bar-link-width)) / 2));
-}
-
 [dir="rtl"] .sidebar-action {
     right: auto;
     left: 0;
@@ -164,13 +154,6 @@
     [dir="rtl"] main {
         margin-left: 0;
         margin-right: var(--icon-bar-width);
-    }
-}
-
-@media (min-width: 801px) and (max-width: 1599px) {
-    [dir="rtl"] .icon-bar-link.active::after {
-        right: auto;
-        left: calc(-1 * ((var(--icon-bar-width) - 78px) / 2));
     }
 }
 

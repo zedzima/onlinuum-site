@@ -126,7 +126,6 @@
             var orderShown = false;
             var contactShown = false;
 
-            document.body.classList.add('sidebar-nav-split');
             document.body.classList.toggle('sidebar-nav-hidden', leftState.widthHidden);
             document.body.classList.toggle('sidebar-action-docked', rightState.docked);
             app.overlay?.classList.toggle('active', overlayOpen);
@@ -287,7 +286,6 @@
         });
 
         app.btnMenuSelectors?.addEventListener('click', function() {
-            if (!document.body.classList.contains('sidebar-nav-split')) return;
             app.toggleNavPanel('selectors');
         });
 

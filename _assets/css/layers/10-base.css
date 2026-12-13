@@ -339,20 +339,47 @@ p, li, dd, blockquote {
 }
 
 /* ==========================================================================
-   Left Sidebar - Icon Bar
+   Left Sidebar - Navigation Rail
    ========================================================================== */
 
+/* The rail is as wide as the longest menu label of the current language, so
+   no label is shrunk, clipped or pressed against the edge. base.html sets
+   --nav-label-chars on <html>; --icon-bar-char is the advance of one
+   LABEL CAPS glyph in em (JetBrains Mono 0.6 + 0.05 tracking). The width is
+   known before layout and is shared with <main>, the header and the
+   dropdowns through --icon-bar-width.
+
+   Two forms, picked by viewport height:
+   - stacked (icon above label) while every item fits at a comfortable height;
+   - row (icon and label on one line) below that. */
 :root {
-    --icon-bar-width: 112px;
-    --icon-bar-link-width: 84px;
-    --icon-bar-link-height: 58px;
-    --icon-bar-link-gap: 0;
+    --nav-label-chars: 10;
+    --icon-bar-char: 0.65;
+    --icon-bar-label-width: calc(var(--nav-label-chars) * var(--icon-bar-char) * var(--font-size-caption) + 2px);
+    --icon-bar-pad: var(--space-sm);
+    --icon-bar-link-pad: var(--space-sm);
+    --icon-bar-link-gap: 0px;
+    --icon-bar-link-min: calc(52px * var(--scale));
+    --icon-bar-link-max: calc(62px * var(--scale));
     --icon-bar-icon-size: 28px;
     --icon-bar-nav-gap: var(--space-xs);
-    --icon-bar-nav-padding-inline: var(--space-sm);
-    --icon-bar-bottom-gap: var(--space-sm);
-    --icon-bar-bottom-padding-block: var(--space-md);
-    --icon-bar-button-size: var(--btn-height);
+    --icon-bar-width: calc(var(--icon-bar-label-width) + 2 * (var(--icon-bar-pad) + var(--icon-bar-link-pad)));
+}
+
+/* Scripts set in a fallback face have wider glyphs, and the face differs per
+   platform, so their estimate carries extra room. */
+:root:lang(ar),
+:root:lang(he) {
+    --icon-bar-char: 0.8;
+}
+
+:root:lang(ja),
+:root:lang(zh) {
+    --icon-bar-char: 1.1;
+}
+
+:root:lang(ko) {
+    --icon-bar-char: 1;
 }
 
 .sidebar-nav {
@@ -365,12 +392,11 @@ p, li, dd, blockquote {
     overscroll-behavior: contain;
 }
 
-/* Icon Bar - always visible on desktop */
 .icon-bar {
     width: var(--icon-bar-width);
     height: 100%;
     background: var(--bg-card);
-    border-right: 1px solid var(--border);
+    border-inline-end: 1px solid var(--border);
     display: flex;
     flex-direction: column;
     padding: var(--space-md) 0;
@@ -382,15 +408,18 @@ p, li, dd, blockquote {
     min-height: 0;
     display: flex;
     flex-direction: column;
-    align-items: center;
     gap: var(--icon-bar-nav-gap);
-    padding: 0 var(--icon-bar-nav-padding-inline);
+    padding: 0 var(--icon-bar-pad);
     overflow-y: auto;
     overflow-x: hidden;
     overscroll-behavior: contain;
     -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
 }
 
+/* Items share the free height between their min and max, so the list stays
+   even on any screen and scrolls only when the minimum no longer fits. */
 .icon-bar-link {
     display: flex;
     flex-direction: column;
@@ -398,9 +427,9 @@ p, li, dd, blockquote {
     justify-content: center;
     gap: var(--icon-bar-link-gap);
     position: relative;
-    width: var(--icon-bar-link-width);
-    height: var(--icon-bar-link-height);
-    border: 1px solid transparent;
+    flex: 1 0 var(--icon-bar-link-min);
+    max-height: var(--icon-bar-link-max);
+    padding: 0 var(--icon-bar-link-pad);
     border-radius: var(--radius-md);
     color: var(--text-secondary);
     text-decoration: none;
@@ -408,20 +437,26 @@ p, li, dd, blockquote {
 }
 
 .icon-bar-link:hover {
-    background: var(--bg-card);
-    border-color: transparent;
+    background: var(--bg-tertiary);
     color: var(--accent);
 }
 
 .icon-bar-link.active {
-    background: var(--bg-card);
+    background: var(--accent-soft-bg);
     color: var(--accent);
 }
 
+.icon-bar-link:focus-visible,
+.icon-bar-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+}
+
+/* Current-section marker on the rail's inner edge */
 .icon-bar-link.active::after {
     content: "";
     position: absolute;
-    right: calc(-1 * ((var(--icon-bar-width) - var(--icon-bar-link-width)) / 2));
+    inset-inline-end: calc(-1 * var(--icon-bar-pad));
     top: 4px;
     bottom: 4px;
     width: 4px;
@@ -435,42 +470,44 @@ p, li, dd, blockquote {
 }
 
 .icon-bar-link svg {
+    flex-shrink: 0;
     width: var(--icon-bar-icon-size);
     height: var(--icon-bar-icon-size);
 }
 
-.icon-bar-label {
-    font-family: var(--font-mono);
+/* A label that fits the rail stays on one line; only a label longer than the
+   cap in base.html wraps, at a word boundary. */
+.icon-bar-label,
+.icon-bar-btn-label {
+    max-width: 100%;
     color: var(--text-muted);
-    margin-top: 0;
-    opacity: 1;
-    white-space: nowrap;
     text-align: center;
+    overflow-wrap: break-word;
+    text-wrap: balance;
 }
 
-/* Long translated labels ("НАПРАВЛЕНИЯ", "DIENSTLEISTUNGEN") must fit the rail */
-.icon-bar-label.icon-bar-label-long {
-    letter-spacing: 0;
-    font-size: 0.6875rem; /* 11px: the legibility floor for nav labels */
-}
-
+/* Selectors panel (theme, language, cookies): the header switches the rail
+   between this panel and the menu through data-panel on .sidebar-nav. */
 .icon-bar-bottom {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: var(--icon-bar-bottom-gap);
-    padding: var(--icon-bar-bottom-padding-block) var(--space-sm);
-    border-top: 1px solid var(--border);
+    gap: var(--space-sm);
+    padding: 0 var(--icon-bar-pad);
+}
+
+.sidebar-nav[data-panel="menu"] .icon-bar-bottom,
+.sidebar-nav[data-panel="selectors"] .icon-bar-nav {
+    display: none;
 }
 
 .icon-bar-btn {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    flex-direction: column;
     gap: var(--space-xs);
-    width: var(--icon-bar-button-size);
-    height: var(--icon-bar-button-size);
+    min-height: var(--icon-bar-link-min);
+    padding: var(--space-sm) var(--icon-bar-link-pad);
     border: 1px solid var(--border-strong);
     border-radius: var(--radius-md);
     background: var(--bg-card);
@@ -491,80 +528,59 @@ p, li, dd, blockquote {
 
 .icon-bar-btn-glyph {
     display: flex;
+    flex-shrink: 0;
     align-items: center;
     justify-content: center;
 }
 
-.icon-bar-btn-label {
-    display: none;
-}
-
-@media (min-width: 801px) and (max-height: 920px) {
+/* Tighter content column: a smaller stacked icon */
+@media (max-width: 1599px) {
     :root {
-        --icon-bar-width: 104px;
-        --icon-bar-link-width: 76px;
-        --icon-bar-link-height: 50px;
-        --icon-bar-icon-size: 24px;
-        --icon-bar-nav-gap: 0.18rem;
-        --icon-bar-nav-padding-inline: 0.42rem;
-        --icon-bar-bottom-gap: 0.42rem;
-        --icon-bar-bottom-padding-block: 0.6rem;
-        --icon-bar-button-size: 44px;
-    }
-
-    .icon-bar {
-        padding: 0.55rem 0;
-    }
-
-    .icon-bar-label {
-        font-size: 0.6875rem;
-        letter-spacing: 0.04em;
+        --icon-bar-icon-size: var(--icon-lg);
+        --icon-bar-link-max: calc(58px * var(--scale));
     }
 }
 
-@media (min-width: 801px) and (max-height: 760px) {
+/* Row form. Thirteen stacked items need about 860px of viewport height
+   (13 x 54px, gaps, rail padding, header); below that the icon and the label
+   share one line and the rail grows by the icon column. */
+@media (max-height: 860px) {
     :root {
-        --icon-bar-width: 138px;
-        --icon-bar-link-width: 118px;
-        --icon-bar-link-height: 42px;
-        --icon-bar-icon-size: 18px;
-        --icon-bar-nav-gap: 0.16rem;
-        --icon-bar-nav-padding-inline: 0.45rem;
-        --icon-bar-bottom-gap: 0.35rem;
-        --icon-bar-bottom-padding-block: 0.45rem;
-        --icon-bar-button-size: 50px;
+        --icon-bar-link-pad: calc(var(--space-sm) + var(--space-xs));
+        --icon-bar-link-gap: calc(var(--space-sm) + var(--space-xs));
+        --icon-bar-link-min: calc(36px * var(--scale));
+        --icon-bar-link-max: calc(44px * var(--scale));
+        --icon-bar-icon-size: var(--icon-md);
+        --icon-bar-nav-gap: calc(var(--space-xs) / 2);
+        --icon-bar-width: calc(
+            var(--icon-bar-label-width)
+            + var(--icon-bar-icon-size)
+            + var(--icon-bar-link-gap)
+            + 2 * (var(--icon-bar-pad) + var(--icon-bar-link-pad))
+        );
     }
 
     .icon-bar-link,
     .icon-bar-btn {
         flex-direction: row;
         justify-content: flex-start;
-        gap: 0.45rem;
-        padding: 0 0.55rem;
     }
 
-    .icon-bar-link {
-        align-items: center;
+    .icon-bar-btn {
+        gap: var(--icon-bar-link-gap);
     }
 
     .icon-bar-label,
     .icon-bar-btn-label {
-        display: block;
-        font-size: 0.6875rem;
-        line-height: 1.05;
         text-align: start;
-        white-space: normal;
-        max-width: 82px;
-        overflow: hidden;
     }
+}
 
-    .icon-bar-btn-label {
-        color: var(--text-muted);
-    }
-
-    .icon-bar-link svg,
-    .icon-bar-btn svg {
-        flex-shrink: 0;
+/* Touch: keep every row a full 44px target */
+@media (max-height: 860px) and (pointer: coarse) {
+    :root {
+        --icon-bar-link-min: 44px;
+        --icon-bar-link-max: 48px;
     }
 }
 
@@ -714,118 +730,6 @@ p, li, dd, blockquote {
 .dropdown-option svg {
     width: 16px;
     height: 16px;
-}
-
-body.sidebar-nav-split .sidebar-nav[data-panel="menu"] .icon-bar-bottom {
-    display: none;
-}
-
-body.sidebar-nav-split .sidebar-nav[data-panel="selectors"] .icon-bar-nav {
-    display: none;
-}
-
-body.sidebar-nav-split .sidebar-nav[data-panel="selectors"] .icon-bar {
-    justify-content: flex-start;
-}
-
-body.sidebar-nav-split .sidebar-nav[data-panel="selectors"] .icon-bar-bottom {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
-    gap: var(--space-md);
-    padding: var(--space-xl) var(--space-sm);
-    border-top: none;
-}
-
-body.sidebar-nav-split .sidebar-nav[data-panel="selectors"] .icon-bar-btn {
-    width: 100%;
-    max-width: 84px;
-    height: auto;
-    padding: var(--space-sm) var(--space-xs);
-}
-
-body.sidebar-nav-split .sidebar-nav[data-panel="selectors"] .icon-bar-btn-label {
-    display: block;
-    line-height: 1.3;
-}
-
-@media (min-width: 801px) and (max-width: 1599px) {
-    :root {
-        --icon-bar-width: 102px;
-    }
-
-    .icon-bar-nav {
-        padding: 0 var(--space-xs);
-    }
-
-    .icon-bar-link {
-        width: 78px;
-        height: 54px;
-    }
-
-    .icon-bar-link.active::after {
-        right: calc(-1 * ((var(--icon-bar-width) - 78px) / 2));
-    }
-
-    .icon-bar-link svg {
-        width: 24px;
-        height: 24px;
-    }
-
-    .icon-bar-label {
-        font-size: var(--font-size-caption);
-    }
-
-    .icon-bar-bottom {
-        gap: var(--space-xs);
-        padding: var(--space-sm) var(--space-xs);
-    }
-
-    .icon-bar-btn {
-        width: 36px;
-        height: 36px;
-    }
-
-    .icon-bar-btn svg {
-        width: 18px;
-        height: 18px;
-    }
-}
-
-@media (min-width: 801px) and (max-width: 1599px) and (max-height: 760px) {
-    :root {
-        --icon-bar-width: 134px;
-        --icon-bar-link-width: 114px;
-        --icon-bar-link-height: 42px;
-        --icon-bar-icon-size: 18px;
-        --icon-bar-nav-gap: 0.16rem;
-        --icon-bar-nav-padding-inline: 0.4rem;
-        --icon-bar-bottom-gap: 0.32rem;
-        --icon-bar-bottom-padding-block: 0.4rem;
-        --icon-bar-button-size: 46px;
-    }
-
-    .icon-bar-link,
-    .icon-bar-btn {
-        width: var(--icon-bar-link-width);
-    }
-
-    .icon-bar-link.active::after {
-        right: calc(-1 * ((var(--icon-bar-width) - var(--icon-bar-link-width)) / 2));
-    }
-
-    .icon-bar-label,
-    .icon-bar-btn-label {
-        display: block;
-        font-size: 0.56rem;
-        line-height: 1.05;
-        text-align: start;
-        white-space: normal;
-        max-width: 78px;
-        overflow: hidden;
-    }
 }
 
 /* Mobile: hide sidebar, show on menu click */
