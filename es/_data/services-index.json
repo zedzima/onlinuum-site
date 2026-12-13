@@ -283,7 +283,7 @@
       "menu": "Marketing de contenidos",
       "featured": false,
       "scope_count": 4,
-      "expert_count": 2,
+      "expert_count": 3,
       "starting_price": 600.0,
       "from_price": 600.0,
       "industry_count": 7,
@@ -311,6 +311,7 @@
           "copywriting"
         ],
         "experts": [
+          "elena-grakovich",
           "dima-gerko",
           "alaaddin-saracyakupoglu"
         ],
@@ -410,7 +411,7 @@
       "menu": "CRO",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 0,
+      "expert_count": 1,
       "starting_price": 500.0,
       "from_price": 500.0,
       "industry_count": 2,
@@ -431,6 +432,9 @@
         ],
         "scopes": [
           "copywriting"
+        ],
+        "experts": [
+          "elena-grakovich"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -495,7 +499,7 @@
       "menu": "Email marketing",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 0,
+      "expert_count": 1,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 2,
@@ -514,6 +518,9 @@
         ],
         "scopes": [
           "copywriting"
+        ],
+        "experts": [
+          "elena-grakovich"
         ],
         "industries": [
           "ecommerce",
@@ -736,7 +743,7 @@
       "menu": "PPC",
       "featured": true,
       "scope_count": 6,
-      "expert_count": 2,
+      "expert_count": 3,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 6,
@@ -760,6 +767,7 @@
           "copywriting"
         ],
         "experts": [
+          "elena-grakovich",
           "dima-gerko",
           "vitali-bakun"
         ],
@@ -851,7 +859,7 @@
       "menu": "SEO",
       "featured": true,
       "scope_count": 7,
-      "expert_count": 2,
+      "expert_count": 3,
       "starting_price": 1990.0,
       "from_price": 1990.0,
       "industry_count": 7,
@@ -877,7 +885,8 @@
         ],
         "experts": [
           "dima-gerko",
-          "alaaddin-saracyakupoglu"
+          "alaaddin-saracyakupoglu",
+          "elena-grakovich"
         ],
         "cases": [
           "product-launch-consulting"
@@ -1097,6 +1106,7 @@
     },
     "experts": {
       "dima-gerko": "Dima Gerko",
+      "elena-grakovich": "Elena Grakovich",
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu",
       "vitali-bakun": "Vitali Bakun"
     },
