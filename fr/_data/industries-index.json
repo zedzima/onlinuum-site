@@ -163,7 +163,9 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist"
         ]
       }
@@ -281,6 +283,8 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
+          "digital-pr-specialist",
           "social-media-manager"
         ]
       }
@@ -503,11 +507,16 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -700,7 +709,10 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
           "social-media-manager"
         ]
@@ -918,6 +930,7 @@
         "positions": [
           "aso-specialist",
           "ppc-specialist",
+          "digital-pr-specialist",
           "social-media-manager"
         ]
       }
@@ -1089,7 +1102,10 @@
         "positions": [
           "seo-expert",
           "aso-specialist",
-          "marketing-consultant"
+          "content-writer",
+          "digital-pr-specialist",
+          "marketing-consultant",
+          "orm-specialist"
         ]
       }
     },
@@ -1378,6 +1394,9 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "orm-specialist",
           "ppc-specialist"
         ]
       }
@@ -1542,6 +1561,8 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
           "ppc-specialist"
         ]
       }
@@ -2005,9 +2026,14 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     }
@@ -2237,11 +2263,17 @@
     },
     "positions": {
       "seo-expert": "Consultant SEO",
+      "content-writer": "Rédacteur web",
       "marketing-consultant": "Consultant marketing",
+      "orm-specialist": "Responsable e-réputation",
       "ppc-specialist": "Spécialiste SEA",
+      "affiliate-marketing-manager": "Affiliate marketing manager",
+      "digital-pr-specialist": "Spécialiste digital PR",
       "social-media-manager": "Social media manager",
       "aso-specialist": "Spécialiste ASO",
-      "business-development-manager": "Business developer"
+      "business-development-manager": "Business developer",
+      "email-marketing-specialist": "Spécialiste email marketing",
+      "video-marketing-specialist": "Spécialiste marketing vidéo"
     }
   }
 }

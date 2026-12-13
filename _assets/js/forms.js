@@ -38,6 +38,12 @@
         return normalized === 'contact' || normalized.startsWith('contact/') || normalized.startsWith('contact?');
     }
 
+    // Label of the CTA that opened the contact panel (e.g. "Enquire About Essential"),
+    // sent with the sidebar contact form as `cta_clicked` next to page_url.
+    function rememberContactCta(el) {
+        app.contactCta = el ? getBtnLabel(el).slice(0, 120) : '';
+    }
+
     function isSidebarContactHref(href) {
         return (href || '').trim().toLowerCase() === '#sidebar-contact';
     }
@@ -230,6 +236,7 @@
                     return;
                 } else if (isContactHref(href) || isSidebarContactHref(href)) {
                     e.preventDefault();
+                    rememberContactCta(link);
                     openContactSidebar();
                     return;
                 }
@@ -252,6 +259,7 @@
 
             if (ctaAction === 'open-contact') {
                 e.preventDefault();
+                rememberContactCta(btn);
                 openContactSidebar();
                 return;
             }
@@ -730,6 +738,7 @@
                     message: formData.message || '(no message)',
                     phone: formData.phone || '',
                     source: formData.source || '',
+                    cta_clicked: app.contactCta || '',
                     privacy_ack: legalChecks.length ? 'yes' : ''
                 }, submitBtn, function(state) {
                     app.pushDL?.('contact', {

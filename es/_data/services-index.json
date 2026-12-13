@@ -396,6 +396,7 @@
         ],
         "positions": [
           "business-development-manager",
+          "content-writer",
           "marketing-consultant",
           "social-media-manager"
         ]
@@ -564,6 +565,9 @@
           "slovak",
           "swedish",
           "thai"
+        ],
+        "positions": [
+          "email-marketing-specialist"
         ]
       }
     },
@@ -718,6 +722,9 @@
           "italian",
           "slovak",
           "swedish"
+        ],
+        "positions": [
+          "orm-specialist"
         ]
       }
     },
@@ -1166,7 +1173,10 @@
       "aso-specialist": "ASO manager",
       "business-development-manager": "Responsable de desarrollo de negocio",
       "marketing-consultant": "Consultor de marketing",
+      "content-writer": "Redactor de contenidos",
       "social-media-manager": "Social media manager",
+      "email-marketing-specialist": "Especialista en email marketing",
+      "orm-specialist": "Gestor de reputación online",
       "ppc-specialist": "Especialista SEM",
       "seo-expert": "Especialista SEO"
     },

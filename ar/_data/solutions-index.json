@@ -123,9 +123,13 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -261,7 +265,8 @@
           "business-development-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -368,6 +373,8 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant"
         ]
       }
@@ -475,6 +482,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant"
         ]
       }
@@ -603,9 +611,13 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -839,9 +851,13 @@
     "positions": {
       "seo-expert": "خبير SEO",
       "business-development-manager": "مدير تطوير الأعمال",
+      "content-writer": "كاتب محتوى",
+      "digital-pr-specialist": "متخصص Digital PR",
+      "email-marketing-specialist": "متخصص التسويق عبر البريد الإلكتروني",
       "marketing-consultant": "مستشار تسويق",
       "ppc-specialist": "متخصص PPC",
       "social-media-manager": "أخصائي سوشيال ميديا",
+      "video-marketing-specialist": "متخصص التسويق بالفيديو",
       "aso-specialist": "متخصص ASO"
     },
     "blog-posts": {

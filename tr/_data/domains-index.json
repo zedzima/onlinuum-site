@@ -198,7 +198,11 @@
         ],
         "positions": [
           "business-development-manager",
-          "social-media-manager"
+          "content-writer",
+          "digital-pr-specialist",
+          "orm-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -298,7 +302,9 @@
           "swedish"
         ],
         "positions": [
-          "social-media-manager"
+          "email-marketing-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -401,7 +407,9 @@
           "turkish"
         ],
         "positions": [
+          "affiliate-marketing-manager",
           "business-development-manager",
+          "email-marketing-specialist",
           "marketing-consultant"
         ]
       }
@@ -487,6 +495,9 @@
           "swedish",
           "thai",
           "turkish"
+        ],
+        "positions": [
+          "email-marketing-specialist"
         ]
       }
     },
@@ -595,9 +606,11 @@
           "turkish"
         ],
         "positions": [
+          "affiliate-marketing-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -699,6 +712,10 @@
           "swedish",
           "thai",
           "turkish"
+        ],
+        "positions": [
+          "content-writer",
+          "digital-pr-specialist"
         ]
       }
     },
@@ -822,6 +839,8 @@
         "positions": [
           "seo-expert",
           "aso-specialist",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant",
           "ppc-specialist"
         ]
@@ -940,6 +959,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant"
         ]
       }
@@ -1065,7 +1085,13 @@
     "positions": {
       "aso-specialist": "ASO Uzmanı",
       "business-development-manager": "İş Geliştirme Yöneticisi",
+      "content-writer": "İçerik Yazarı",
+      "digital-pr-specialist": "Dijital PR Uzmanı",
+      "orm-specialist": "Online İtibar Yöneticisi",
       "social-media-manager": "Sosyal Medya Uzmanı",
+      "video-marketing-specialist": "Video Pazarlama Uzmanı",
+      "email-marketing-specialist": "E-posta Pazarlama Uzmanı",
+      "affiliate-marketing-manager": "Affiliate Marketing Yöneticisi",
       "marketing-consultant": "Pazarlama Danışmanı",
       "ppc-specialist": "Google Ads Uzmanı",
       "seo-expert": "SEO Uzmanı"

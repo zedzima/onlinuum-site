@@ -124,9 +124,13 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -263,7 +267,8 @@
           "business-development-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -371,6 +376,8 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant"
         ]
       }
@@ -479,6 +486,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant"
         ]
       }
@@ -608,9 +616,13 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -846,9 +858,13 @@
     "positions": {
       "seo-expert": "SEO Uzmanı",
       "business-development-manager": "İş Geliştirme Yöneticisi",
+      "content-writer": "İçerik Yazarı",
+      "digital-pr-specialist": "Dijital PR Uzmanı",
+      "email-marketing-specialist": "E-posta Pazarlama Uzmanı",
       "marketing-consultant": "Pazarlama Danışmanı",
       "ppc-specialist": "Google Ads Uzmanı",
       "social-media-manager": "Sosyal Medya Uzmanı",
+      "video-marketing-specialist": "Video Pazarlama Uzmanı",
       "aso-specialist": "ASO Uzmanı"
     },
     "blog-posts": {

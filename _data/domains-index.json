@@ -299,7 +299,11 @@
         ],
         "positions": [
           "business-development-manager",
-          "social-media-manager"
+          "content-writer",
+          "digital-pr-specialist",
+          "orm-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -453,7 +457,9 @@
           "swedish"
         ],
         "positions": [
-          "social-media-manager"
+          "email-marketing-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -605,7 +611,9 @@
           "urdu"
         ],
         "positions": [
+          "affiliate-marketing-manager",
           "business-development-manager",
+          "email-marketing-specialist",
           "marketing-consultant"
         ]
       }
@@ -726,6 +734,9 @@
           "swedish",
           "thai",
           "turkish"
+        ],
+        "positions": [
+          "email-marketing-specialist"
         ]
       }
     },
@@ -894,9 +905,11 @@
           "urdu"
         ],
         "positions": [
+          "affiliate-marketing-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -1046,6 +1059,10 @@
           "swedish",
           "thai",
           "turkish"
+        ],
+        "positions": [
+          "content-writer",
+          "digital-pr-specialist"
         ]
       }
     },
@@ -1244,6 +1261,8 @@
         "positions": [
           "seo-expert",
           "aso-specialist",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant",
           "ppc-specialist"
         ]
@@ -1417,6 +1436,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant"
         ]
       }
@@ -1652,7 +1672,13 @@
     "positions": {
       "aso-specialist": "ASO Specialist",
       "business-development-manager": "Business Development Manager",
+      "content-writer": "Content Writer",
+      "digital-pr-specialist": "Digital PR Specialist",
+      "orm-specialist": "Online Reputation Manager",
       "social-media-manager": "Social Media Manager",
+      "video-marketing-specialist": "Video Marketing Specialist",
+      "email-marketing-specialist": "Email Marketing Specialist",
+      "affiliate-marketing-manager": "Affiliate Marketing Manager",
       "marketing-consultant": "Marketing Consultant",
       "ppc-specialist": "PPC Specialist",
       "seo-expert": "SEO Expert"

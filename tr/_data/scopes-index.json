@@ -494,6 +494,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant",
           "social-media-manager"
         ]
@@ -558,6 +559,9 @@
           "ai-in-content-marketing",
           "promote-business-with-articles",
           "where-to-find-a-copywriter"
+        ],
+        "positions": [
+          "content-writer"
         ]
       },
       "case_count": 2,
@@ -627,6 +631,8 @@
           "writing-strategies"
         ],
         "positions": [
+          "content-writer",
+          "email-marketing-specialist",
           "social-media-manager"
         ]
       },
@@ -1645,6 +1651,9 @@
         ],
         "languages": [
           "english"
+        ],
+        "positions": [
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1700,7 +1709,8 @@
           "indonesian"
         ],
         "positions": [
-          "ppc-specialist"
+          "ppc-specialist",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1744,7 +1754,8 @@
           "english"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1792,7 +1803,8 @@
           "english"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1902,8 +1914,11 @@
       "aso-specialist": "ASO Uzmanı",
       "marketing-consultant": "Pazarlama Danışmanı",
       "seo-expert": "SEO Uzmanı",
+      "content-writer": "İçerik Yazarı",
       "social-media-manager": "Sosyal Medya Uzmanı",
-      "ppc-specialist": "Google Ads Uzmanı"
+      "email-marketing-specialist": "E-posta Pazarlama Uzmanı",
+      "ppc-specialist": "Google Ads Uzmanı",
+      "video-marketing-specialist": "Video Pazarlama Uzmanı"
     },
     "blog-posts": {
       "ai-in-content-marketing": "İçerik pazarlamasında yapay zeka",

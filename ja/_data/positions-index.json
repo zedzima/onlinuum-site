@@ -1,6 +1,136 @@
 {
   "positions": [
     {
+      "slug": "affiliate-marketing-manager",
+      "url": "/positions/affiliate-marketing-manager",
+      "title": "アフィリエイトマネージャーの求人",
+      "description": "Onlinuumのアフィリエイトマネージャー募集。パートナーの獲得、報酬設計、不正対策を担い、売上の40%を受け取るフルリモートの業務委託です。",
+      "menu": "アフィリエイトマネージャー",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "12言語のアフィリエイトマネージャーをネットワークに迎えています",
+        "badge_active": "優先言語すべてで採用中",
+        "apply_label": "応募する／自己紹介を送る",
+        "label_service": "中心となるサービス",
+        "label_countries": "優先市場",
+        "label_languages": "募集中の言語",
+        "label_industries": "優先業界",
+        "label_experience": "経験レベル",
+        "label_engagement": "契約形態",
+        "label_commitment": "稼働時間",
+        "engagement_type": "案件単位／パートタイム",
+        "working_hours": "稼働中のメニューに応じて週10〜30時間",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "ドイツ",
+          "オーストリア",
+          "スイス",
+          "フランス",
+          "ベルギー",
+          "スペイン",
+          "メキシコ",
+          "イタリア",
+          "オランダ",
+          "ポーランド",
+          "ポルトガル",
+          "ブラジル",
+          "イスラエル",
+          "アラブ首長国連邦",
+          "日本",
+          "韓国",
+          "ウクライナ"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-affiliate-marketing-manager",
+        "experience_requirements": "主要なアフィリエイトネットワークの少なくとも1つで、アフィリエイトまたはパートナープログラムを運営した3年以上の経験。",
+        "education_requirements": "学歴の要件はありません"
+      },
+      "facets": {
+        "domains": [
+          "growth-marketing",
+          "performance-marketing"
+        ],
+        "industries": [
+          "ecommerce",
+          "crypto"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "spain",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "affiliate"
+      ],
+      "scopes": [],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
       "slug": "aso-specialist",
       "url": "/positions/aso-specialist",
       "title": "ASO担当のアプリマーケター",
@@ -12,8 +142,8 @@
       "hiring": {
         "status": "active",
         "experience_level": "mid-senior",
-        "heading_active": "ASO担当をネットワークに積極的に迎えています",
-        "badge_active": "稼働中のメニューで積極採用中",
+        "heading_active": "ドイツ語、フランス語、スペイン語、イタリア語、ポルトガル語、日本語、韓国語で働けるASO担当をネットワークに迎えています",
+        "badge_active": "採用中: 7言語",
         "apply_label": "応募する／自己紹介を送る",
         "label_service": "中心となるサービス",
         "label_countries": "優先市場",
@@ -28,7 +158,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "ドイツ",
@@ -37,7 +167,7 @@
           "フランス",
           "ポーランド"
         ],
-        "date_posted": "2026-04-08",
+        "date_posted": "2026-12-13",
         "direct_apply": true,
         "identifier": "onlinuum-aso-specialist",
         "experience_requirements": "キーワード選定、メタデータ最適化、A/Bテストにわたる2年以上のASOの実務経験。",
@@ -84,7 +214,9 @@
         "languages": [
           "english",
           "spanish",
-          "polish"
+          "italian",
+          "japanese",
+          "korean"
         ]
       },
       "services": [
@@ -112,10 +244,11 @@
         "english",
         "german",
         "french",
-        "russian",
         "spanish",
-        "polish",
-        "portuguese"
+        "italian",
+        "portuguese",
+        "japanese",
+        "korean"
       ]
     },
     {
@@ -146,7 +279,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "ドイツ",
@@ -230,6 +363,442 @@
       ]
     },
     {
+      "slug": "content-writer",
+      "url": "/positions/content-writer",
+      "title": "Webライター・コピーライターの求人",
+      "description": "OnlinuumのWebライター・コピーライター募集。11言語のネイティブが記事とコピーを担当し、売上の40%を受け取るフルリモートの業務委託です。",
+      "menu": "Webライター",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "11言語のネイティブのライターをネットワークに迎えています",
+        "badge_active": "採用中: 11言語",
+        "apply_label": "応募する／自己紹介を送る",
+        "label_service": "中心となるサービス",
+        "label_countries": "優先市場",
+        "label_languages": "募集中の執筆言語",
+        "label_industries": "優先業界",
+        "label_experience": "経験レベル",
+        "label_engagement": "契約形態",
+        "label_commitment": "稼働時間",
+        "engagement_type": "案件単位／パートタイム",
+        "working_hours": "稼働中のメニューに応じて週10〜30時間",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "ドイツ",
+          "オーストリア",
+          "スイス",
+          "スペイン",
+          "メキシコ",
+          "イタリア",
+          "オランダ",
+          "ベルギー",
+          "ポーランド",
+          "ポルトガル",
+          "ブラジル",
+          "アラブ首長国連邦",
+          "イスラエル",
+          "日本",
+          "韓国",
+          "ウクライナ"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-content-writer",
+        "experience_requirements": "母語で書いた、公開済みのマーケティングまたは編集コンテンツの3年以上の実績。共有できるサンプルがあること。",
+        "education_requirements": "学歴の要件はありません"
+      },
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "brand-marketing",
+          "web-marketing",
+          "product-marketing"
+        ],
+        "scopes": [
+          "content-writing",
+          "copywriting",
+          "content-strategy"
+        ],
+        "solutions": [
+          "multilingual-seo",
+          "global-seo",
+          "b2b-digital-marketing",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "spain",
+          "italy",
+          "netherlands",
+          "belgium",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "arabic",
+          "hebrew",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "content"
+      ],
+      "scopes": [
+        "content-writing",
+        "copywriting",
+        "content-rewriting",
+        "transcreation",
+        "content-localization",
+        "content-strategy"
+      ],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "belgium",
+        "poland",
+        "portugal",
+        "brazil",
+        "uae",
+        "israel",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "arabic",
+        "hebrew",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
+      "slug": "digital-pr-specialist",
+      "url": "/positions/digital-pr-specialist",
+      "title": "広報・PRの求人",
+      "description": "Onlinuumの広報・デジタルPR募集。ご存じの市場の言語で記者にアプローチし、売上の40%を受け取るフルリモートの業務委託です。ご応募をお待ちしています。",
+      "menu": "デジタルPR担当",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "12言語のデジタルPR担当をネットワークに迎えています",
+        "badge_active": "優先言語すべてで採用中",
+        "apply_label": "応募する／自己紹介を送る",
+        "label_service": "中心となるサービス",
+        "label_countries": "優先市場",
+        "label_languages": "募集中の言語",
+        "label_industries": "優先業界",
+        "label_experience": "経験レベル",
+        "label_engagement": "契約形態",
+        "label_commitment": "稼働時間",
+        "engagement_type": "案件単位／パートタイム",
+        "working_hours": "稼働中のメニューに応じて週10〜30時間",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "ドイツ",
+          "オーストリア",
+          "スイス",
+          "フランス",
+          "ベルギー",
+          "スペイン",
+          "メキシコ",
+          "イタリア",
+          "オランダ",
+          "ポーランド",
+          "ポルトガル",
+          "ブラジル",
+          "イスラエル",
+          "アラブ首長国連邦",
+          "日本",
+          "韓国",
+          "ウクライナ"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-digital-pr-specialist",
+        "experience_requirements": "広報、メディアリレーションズ、またはアウトリーチの3年以上の経験。自分で獲得して示せる掲載記事や編集リンクがあること。",
+        "education_requirements": "学歴の要件はありません"
+      },
+      "facets": {
+        "domains": [
+          "brand-marketing",
+          "product-marketing",
+          "search-marketing"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "global-seo",
+          "outsource-digital-marketing"
+        ],
+        "industries": [
+          "saas",
+          "fintech",
+          "manufacturing",
+          "crypto"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "spain",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "pr"
+      ],
+      "scopes": [
+        "link-building"
+      ],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
+      "slug": "email-marketing-specialist",
+      "url": "/positions/email-marketing-specialist",
+      "title": "CRM・メールマーケティングの求人",
+      "description": "OnlinuumのCRM・メールマーケティング募集。ステップメール、CRM連携、到達率改善を担い、売上の40%を受け取るフルリモートの業務委託です。",
+      "menu": "メールマーケティング担当",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "12言語のメールマーケティング担当をネットワークに迎えています",
+        "badge_active": "優先言語すべてで採用中",
+        "apply_label": "応募する／自己紹介を送る",
+        "label_service": "中心となるサービス",
+        "label_countries": "優先市場",
+        "label_languages": "募集中の言語",
+        "label_industries": "優先業界",
+        "label_experience": "経験レベル",
+        "label_engagement": "契約形態",
+        "label_commitment": "稼働時間",
+        "engagement_type": "案件単位／パートタイム",
+        "working_hours": "稼働中のメニューに応じて週10〜30時間",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "ドイツ",
+          "オーストリア",
+          "スイス",
+          "フランス",
+          "ベルギー",
+          "スペイン",
+          "メキシコ",
+          "イタリア",
+          "オランダ",
+          "ポーランド",
+          "ポルトガル",
+          "ブラジル",
+          "イスラエル",
+          "アラブ首長国連邦",
+          "日本",
+          "韓国",
+          "ウクライナ"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-email-marketing-specialist",
+        "experience_requirements": "主要なESPの少なくとも1つでメールのプログラムを運用した3年以上の経験。自動化したステップメールのフローと到達率の改善を含むこと。",
+        "education_requirements": "学歴の要件はありません"
+      },
+      "facets": {
+        "domains": [
+          "growth-marketing",
+          "community-marketing",
+          "marketing-operations"
+        ],
+        "scopes": [
+          "copywriting"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "email"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "spain",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "email",
+        "automation"
+      ],
+      "scopes": [
+        "copywriting"
+      ],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
       "slug": "marketing-consultant",
       "url": "/positions/marketing-consultant",
       "title": "1つの市場を担当するマーケティングコンサルタントの求人",
@@ -257,7 +826,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "ドイツ",
@@ -374,6 +943,140 @@
       ]
     },
     {
+      "slug": "orm-specialist",
+      "url": "/positions/orm-specialist",
+      "title": "風評被害対策の求人",
+      "description": "Onlinuumの風評被害対策担当の募集。指名検索、口コミ、危機対応を海外ブランド向けに担い、売上の40%を受け取るフルリモートの業務委託です。",
+      "menu": "風評被害対策担当",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "12言語のオンラインレピュテーション担当をネットワークに迎えています",
+        "badge_active": "優先言語すべてで採用中",
+        "apply_label": "応募する／自己紹介を送る",
+        "label_service": "中心となるサービス",
+        "label_countries": "優先市場",
+        "label_languages": "募集中の言語",
+        "label_industries": "優先業界",
+        "label_experience": "経験レベル",
+        "label_engagement": "契約形態",
+        "label_commitment": "稼働時間",
+        "engagement_type": "案件単位／パートタイム",
+        "working_hours": "稼働中のメニューに応じて週10〜30時間",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "ドイツ",
+          "オーストリア",
+          "スイス",
+          "フランス",
+          "ベルギー",
+          "スペイン",
+          "メキシコ",
+          "イタリア",
+          "オランダ",
+          "ポーランド",
+          "ポルトガル",
+          "ブラジル",
+          "イスラエル",
+          "アラブ首長国連邦",
+          "日本",
+          "韓国",
+          "ウクライナ"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-orm-specialist",
+        "experience_requirements": "オンラインレピュテーション管理、口コミ管理、PR、または指名検索に関わるSEOの3年以上の経験。",
+        "education_requirements": "学歴の要件はありません"
+      },
+      "facets": {
+        "domains": [
+          "brand-marketing"
+        ],
+        "services": [
+          "orm"
+        ],
+        "industries": [
+          "saas",
+          "ecommerce",
+          "fintech",
+          "automotive"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "spain",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "orm"
+      ],
+      "scopes": [],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
       "slug": "ppc-specialist",
       "url": "/positions/ppc-specialist",
       "title": "広告運用担当の求人",
@@ -385,8 +1088,8 @@
       "hiring": {
         "status": "active",
         "experience_level": "mid-senior",
-        "heading_active": "広告運用担当をネットワークに積極的に迎えています",
-        "badge_active": "稼働中のメニューで積極採用中",
+        "heading_active": "ドイツ語、スペイン語、イタリア語、オランダ語、ポーランド語、ポルトガル語、ヘブライ語、アラビア語、日本語、韓国語、ウクライナ語で働ける広告運用担当をネットワークに迎えています",
+        "badge_active": "採用中: 11言語",
         "apply_label": "応募する／自己紹介を送る",
         "label_service": "中心となるサービス",
         "label_countries": "優先市場",
@@ -401,7 +1104,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "米国",
@@ -410,7 +1113,7 @@
           "フランス",
           "ポーランド"
         ],
-        "date_posted": "2026-04-12",
+        "date_posted": "2026-12-13",
         "direct_apply": true,
         "identifier": "onlinuum-ppc-specialist",
         "experience_requirements": "Google広告に加えて少なくとも1つのメニューを含む、2年以上のPPC運用の実務経験。",
@@ -459,6 +1162,13 @@
         "languages": [
           "english",
           "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean",
           "indonesian"
         ]
       },
@@ -485,8 +1195,16 @@
       "languages": [
         "english",
         "german",
-        "french",
-        "spanish"
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
       ]
     },
     {
@@ -501,8 +1219,8 @@
       "hiring": {
         "status": "active",
         "experience_level": "senior",
-        "heading_active": "SEO担当をネットワークに積極的に迎えています",
-        "badge_active": "稼働中のメニューで積極採用中",
+        "heading_active": "ドイツ語、イタリア語、ポーランド語、ポルトガル語、アラビア語、ヘブライ語、日本語、韓国語、ウクライナ語で働けるSEO担当をネットワークに迎えています",
+        "badge_active": "採用中: 9言語",
         "apply_label": "応募する／自己紹介を送る",
         "label_service": "中心となるサービス",
         "label_countries": "優先市場",
@@ -517,7 +1235,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "ドイツ",
@@ -526,7 +1244,7 @@
           "フランス",
           "米国"
         ],
-        "date_posted": "2026-03-31",
+        "date_posted": "2026-12-13",
         "direct_apply": true,
         "identifier": "onlinuum-seo-expert",
         "experience_requirements": "テクニカル、内部対策、海外向け検索のいずれかを含む5年以上のSEOの実務経験。",
@@ -607,18 +1325,18 @@
         ],
         "languages": [
           "english",
-          "spanish",
+          "italian",
           "polish",
-          "japanese",
           "arabic",
+          "hebrew",
+          "japanese",
+          "korean",
           "croatian",
           "dutch",
           "greek",
-          "hebrew",
           "indonesian",
-          "italian",
-          "korean",
           "slovak",
+          "spanish",
           "swedish",
           "thai"
         ],
@@ -652,13 +1370,14 @@
       "languages": [
         "english",
         "german",
-        "french",
-        "russian",
-        "spanish",
+        "italian",
         "polish",
         "portuguese",
-        "chinese",
-        "japanese"
+        "arabic",
+        "hebrew",
+        "japanese",
+        "korean",
+        "ukrainian"
       ]
     },
     {
@@ -673,8 +1392,8 @@
       "hiring": {
         "status": "active",
         "experience_level": "mid-senior",
-        "heading_active": "SNS運用担当をネットワークに積極的に迎えています",
-        "badge_active": "SNSとTelegramの仕事で積極採用中",
+        "heading_active": "ドイツ語、フランス語、スペイン語、イタリア語、ポーランド語、オランダ語、ポルトガル語、ウクライナ語、アラビア語、ヘブライ語で働けるSNS運用担当をネットワークに迎えています",
+        "badge_active": "採用中: 10言語",
         "apply_label": "応募する／自己紹介を送る",
         "label_service": "中心となるサービス",
         "label_countries": "優先市場",
@@ -689,7 +1408,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "タイ",
@@ -699,7 +1418,7 @@
           "ドイツ",
           "ポーランド"
         ],
-        "date_posted": "2026-11-06",
+        "date_posted": "2026-12-13",
         "direct_apply": true,
         "identifier": "onlinuum-social-media-manager",
         "experience_requirements": "ブランドのSNSアカウントを運用した経験、またはSNSやTelegramの広告枠を買い付けた経験が3年以上あり、その成果を示せること。",
@@ -746,8 +1465,12 @@
         ],
         "languages": [
           "english",
+          "spanish",
+          "italian",
           "polish",
-          "spanish"
+          "dutch",
+          "arabic",
+          "hebrew"
         ]
       },
       "services": [
@@ -779,24 +1502,236 @@
       ],
       "languages": [
         "english",
-        "russian",
-        "ukrainian",
         "german",
-        "polish",
+        "french",
         "spanish",
-        "turkish"
+        "italian",
+        "polish",
+        "dutch",
+        "portuguese",
+        "ukrainian",
+        "arabic",
+        "hebrew"
+      ]
+    },
+    {
+      "slug": "video-marketing-specialist",
+      "url": "/positions/video-marketing-specialist",
+      "title": "YouTubeマネージャー・動画マーケティングの求人",
+      "description": "OnlinuumのYouTube運用・動画マーケティング募集。チャンネル運用、制作、クリエイター施策を担い、売上の40%を受け取るフルリモートの業務委託です。",
+      "menu": "動画マーケティング担当",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "11言語の動画マーケティング担当をネットワークに迎えています",
+        "badge_active": "採用中: 11言語",
+        "apply_label": "応募する／自己紹介を送る",
+        "label_service": "中心となるサービス",
+        "label_countries": "優先市場",
+        "label_languages": "募集中の言語",
+        "label_industries": "優先業界",
+        "label_experience": "経験レベル",
+        "label_engagement": "契約形態",
+        "label_commitment": "稼働時間",
+        "engagement_type": "案件単位／パートタイム",
+        "working_hours": "稼働中のメニューに応じて週10〜30時間",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "ドイツ",
+          "オーストリア",
+          "スイス",
+          "フランス",
+          "ベルギー",
+          "イタリア",
+          "オランダ",
+          "ポーランド",
+          "ポルトガル",
+          "ブラジル",
+          "イスラエル",
+          "アラブ首長国連邦",
+          "日本",
+          "韓国",
+          "ウクライナ"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-video-marketing-specialist",
+        "experience_requirements": "ブランドのYouTubeチャンネルまたは動画マーケティングのプログラムを運用した3年以上の経験。示せるチャンネルの成果があること。",
+        "education_requirements": "学歴の要件はありません"
+      },
+      "facets": {
+        "domains": [
+          "community-marketing",
+          "brand-marketing",
+          "performance-marketing"
+        ],
+        "scopes": [
+          "youtube-channel-management",
+          "video-content-production",
+          "youtube-creator-pilot",
+          "youtube-ads"
+        ],
+        "solutions": [
+          "digital-marketing-consulting",
+          "b2b-digital-marketing",
+          "outsource-digital-marketing"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "video"
+      ],
+      "scopes": [
+        "video-marketing-audit",
+        "youtube-channel-management",
+        "video-content-production",
+        "youtube-creator-collaborations",
+        "youtube-creator-pilot",
+        "youtube-ads"
+      ],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
       ]
     }
   ],
   "labels": {
     "domains": {
+      "growth-marketing": "グロースマーケティング",
+      "performance-marketing": "パフォーマンスマーケティング",
       "app-marketing": "アプリマーケティング",
       "search-marketing": "検索マーケティング",
-      "growth-marketing": "グロースマーケティング",
       "brand-marketing": "ブランドマーケティング",
-      "performance-marketing": "パフォーマンスマーケティング",
       "web-marketing": "Webマーケティング",
-      "community-marketing": "コミュニティマーケティング"
+      "product-marketing": "プロダクトマーケティング",
+      "community-marketing": "コミュニティマーケティング",
+      "marketing-operations": "マーケティングオペレーション"
+    },
+    "industries": {
+      "ecommerce": "EC",
+      "crypto": "仮想通貨",
+      "saas": "SaaS",
+      "fintech": "フィンテック",
+      "manufacturing": "製造業",
+      "automotive": "自動車"
+    },
+    "countries": {
+      "germany": "ドイツ",
+      "austria": "オーストリア",
+      "switzerland": "スイス",
+      "france": "フランス",
+      "belgium": "ベルギー",
+      "spain": "スペイン",
+      "italy": "イタリア",
+      "netherlands": "オランダ",
+      "poland": "ポーランド",
+      "portugal": "ポルトガル",
+      "israel": "イスラエル",
+      "japan": "日本",
+      "south-korea": "韓国",
+      "usa": "アメリカ",
+      "uk": "イギリス",
+      "sweden": "スウェーデン",
+      "indonesia": "インドネシア",
+      "malaysia": "マレーシア",
+      "singapore": "シンガポール",
+      "thailand": "タイ",
+      "bulgaria": "ブルガリア",
+      "canada": "カナダ",
+      "china": "中国",
+      "czechia": "チェコ",
+      "denmark": "デンマーク",
+      "estonia": "エストニア",
+      "eu": "欧州連合",
+      "finland": "フィンランド",
+      "greece": "ギリシャ",
+      "ireland": "アイルランド",
+      "luxembourg": "ルクセンブルク",
+      "malta": "マルタ",
+      "new-zealand": "ニュージーランド",
+      "romania": "ルーマニア",
+      "slovakia": "スロバキア",
+      "slovenia": "スロベニア",
+      "taiwan": "台湾"
+    },
+    "languages": {
+      "english": "英語",
+      "spanish": "スペイン語",
+      "italian": "イタリア語",
+      "dutch": "オランダ語",
+      "polish": "ポーランド語",
+      "hebrew": "ヘブライ語",
+      "arabic": "アラビア語",
+      "japanese": "日本語",
+      "korean": "韓国語",
+      "swedish": "スウェーデン語",
+      "indonesian": "インドネシア語",
+      "croatian": "クロアチア語",
+      "greek": "ギリシャ語",
+      "slovak": "スロバキア語",
+      "thai": "タイ語"
     },
     "scopes": {
       "aso-optimization": "ASO対策",
@@ -806,9 +1741,11 @@
       "app-retention": "アプリのリテンション",
       "google-app-campaigns": "Google アプリキャンペーン",
       "paid-social-for-apps": "アプリのSNS広告",
+      "content-writing": "記事作成代行",
+      "copywriting": "コピーライティング",
+      "content-strategy": "コンテンツ戦略",
       "seo-research": "キーワード選定",
       "local-seo": "MEO対策・ローカルSEO",
-      "content-strategy": "コンテンツ戦略",
       "telegram-ads": "Telegram Ads",
       "ppc-audit": "広告アカウント診断",
       "google-ads-search": "Google広告・検索広告",
@@ -820,15 +1757,15 @@
       "telegram-channel-placements": "Telegramチャンネル純広告",
       "youtube-creator-pilot": "YouTuber PRパイロット",
       "youtube-channel-management": "YouTubeチャンネル運用",
-      "copywriting": "コピーライティング",
-      "social-media-audit-strategy": "SNS診断・戦略"
+      "social-media-audit-strategy": "SNS診断・戦略",
+      "video-content-production": "動画制作"
     },
     "solutions": {
       "digital-marketing-consulting": "マーケティングコンサルティング",
       "outsource-digital-marketing": "マーケティングの外注",
       "b2b-digital-marketing": "BtoBデジタルマーケティング",
-      "global-seo": "グローバルSEO",
       "multilingual-seo": "多言語SEO",
+      "global-seo": "グローバルSEO",
       "seo-ecommerce": "ECサイトのSEO対策"
     },
     "services": {
@@ -838,71 +1775,9 @@
       "seo": "SEO対策",
       "ppc": "リスティング広告",
       "content": "コンテンツマーケティング",
+      "email": "メールマーケティング",
+      "orm": "風評被害対策",
       "social-media": "SNS運用代行"
-    },
-    "industries": {
-      "saas": "SaaS",
-      "fintech": "フィンテック",
-      "ecommerce": "EC",
-      "manufacturing": "製造業",
-      "automotive": "自動車",
-      "crypto": "仮想通貨"
-    },
-    "countries": {
-      "germany": "ドイツ",
-      "usa": "アメリカ",
-      "uk": "イギリス",
-      "france": "フランス",
-      "austria": "オーストリア",
-      "poland": "ポーランド",
-      "portugal": "ポルトガル",
-      "spain": "スペイン",
-      "italy": "イタリア",
-      "netherlands": "オランダ",
-      "sweden": "スウェーデン",
-      "japan": "日本",
-      "indonesia": "インドネシア",
-      "malaysia": "マレーシア",
-      "singapore": "シンガポール",
-      "thailand": "タイ",
-      "belgium": "ベルギー",
-      "bulgaria": "ブルガリア",
-      "canada": "カナダ",
-      "china": "中国",
-      "czechia": "チェコ",
-      "denmark": "デンマーク",
-      "estonia": "エストニア",
-      "eu": "欧州連合",
-      "finland": "フィンランド",
-      "greece": "ギリシャ",
-      "ireland": "アイルランド",
-      "israel": "イスラエル",
-      "luxembourg": "ルクセンブルク",
-      "malta": "マルタ",
-      "new-zealand": "ニュージーランド",
-      "romania": "ルーマニア",
-      "slovakia": "スロバキア",
-      "slovenia": "スロベニア",
-      "south-korea": "韓国",
-      "switzerland": "スイス",
-      "taiwan": "台湾"
-    },
-    "languages": {
-      "english": "英語",
-      "spanish": "スペイン語",
-      "polish": "ポーランド語",
-      "italian": "イタリア語",
-      "dutch": "オランダ語",
-      "arabic": "アラビア語",
-      "swedish": "スウェーデン語",
-      "japanese": "日本語",
-      "indonesian": "インドネシア語",
-      "croatian": "クロアチア語",
-      "greek": "ギリシャ語",
-      "hebrew": "ヘブライ語",
-      "korean": "韓国語",
-      "slovak": "スロバキア語",
-      "thai": "タイ語"
     },
     "experts": {
       "alaaddin-saracyakupoglu": "アラアッディン・サラジュヤクプオール"

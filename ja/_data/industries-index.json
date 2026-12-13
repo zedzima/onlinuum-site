@@ -116,7 +116,9 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist"
         ]
       }
@@ -200,6 +202,8 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
+          "digital-pr-specialist",
           "social-media-manager"
         ]
       }
@@ -344,11 +348,16 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -480,7 +489,10 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
           "social-media-manager"
         ]
@@ -600,6 +612,8 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
           "ppc-specialist"
         ]
       }
@@ -745,9 +759,14 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     }
@@ -884,11 +903,17 @@
     },
     "positions": {
       "seo-expert": "SEO担当",
+      "content-writer": "Webライター",
       "marketing-consultant": "マーケティングコンサルタント",
+      "orm-specialist": "風評被害対策担当",
       "ppc-specialist": "広告運用担当",
+      "affiliate-marketing-manager": "アフィリエイトマネージャー",
+      "digital-pr-specialist": "デジタルPR担当",
       "social-media-manager": "SNS運用担当",
       "aso-specialist": "ASO担当",
-      "business-development-manager": "事業開発マネージャー"
+      "business-development-manager": "事業開発マネージャー",
+      "email-marketing-specialist": "メールマーケティング担当",
+      "video-marketing-specialist": "動画マーケティング担当"
     }
   }
 }

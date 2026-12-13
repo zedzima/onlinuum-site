@@ -1,6 +1,136 @@
 {
   "positions": [
     {
+      "slug": "affiliate-marketing-manager",
+      "url": "/positions/affiliate-marketing-manager",
+      "title": "제휴 마케팅 채용: 제휴 마케팅 매니저",
+      "description": "Onlinuum의 원격 제휴 마케팅 채용. Impact·Awin에서 파트너 모집과 검증, 수수료 설계, 부정 트래픽 차단을 맡고 수익 40%를 배분받습니다. 지금 지원하십시오.",
+      "menu": "제휴 마케팅 채용",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "12개 언어로 일할 수 있는 제휴 마케팅 매니저를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 우선 언어 전체",
+        "apply_label": "지원 / 자기소개 보내기",
+        "label_service": "핵심 서비스",
+        "label_countries": "우선 시장",
+        "label_languages": "업무 언어",
+        "label_industries": "우선 산업",
+        "label_experience": "경력 수준",
+        "label_engagement": "협업 형태",
+        "label_commitment": "투입 시간",
+        "engagement_type": "프로젝트 단위 / 파트타임",
+        "working_hours": "활성 모듈에 따라 주 10~30시간",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "독일",
+          "오스트리아",
+          "스위스",
+          "프랑스",
+          "벨기에",
+          "스페인",
+          "멕시코",
+          "이탈리아",
+          "네덜란드",
+          "폴란드",
+          "포르투갈",
+          "브라질",
+          "이스라엘",
+          "아랍에미리트",
+          "일본",
+          "한국",
+          "우크라이나"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-affiliate-marketing-manager",
+        "experience_requirements": "하나 이상의 주요 제휴 네트워크에서 제휴 또는 파트너 프로그램을 관리한 3년 이상의 경력.",
+        "education_requirements": "학력 요건 없음"
+      },
+      "facets": {
+        "domains": [
+          "growth-marketing",
+          "performance-marketing"
+        ],
+        "industries": [
+          "ecommerce",
+          "crypto"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "spain",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "affiliate"
+      ],
+      "scopes": [],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
       "slug": "aso-specialist",
       "url": "/positions/aso-specialist",
       "title": "ASO 전문가 채용",
@@ -12,8 +142,8 @@
       "hiring": {
         "status": "active",
         "experience_level": "mid-senior",
-        "heading_active": "ASO 전문가를 네트워크에 적극적으로 영입하고 있습니다",
-        "badge_active": "활성 모듈 채용 진행 중",
+        "heading_active": "독일어, 프랑스어, 스페인어, 이탈리아어, 포르투갈어, 일본어 및 한국어로 일할 수 있는 ASO 전문가를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 7개 언어",
         "apply_label": "지원 / 자기소개 보내기",
         "label_service": "핵심 서비스",
         "label_countries": "우선 시장",
@@ -28,7 +158,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "독일",
@@ -37,7 +167,7 @@
           "프랑스",
           "폴란드"
         ],
-        "date_posted": "2026-04-08",
+        "date_posted": "2026-12-13",
         "direct_apply": true,
         "identifier": "onlinuum-aso-specialist",
         "experience_requirements": "키워드 분석, 메타데이터 최적화, A/B 테스트를 아우르는 2년 이상의 실무 ASO 경험.",
@@ -84,7 +214,9 @@
         "languages": [
           "english",
           "spanish",
-          "polish"
+          "italian",
+          "japanese",
+          "korean"
         ]
       },
       "services": [
@@ -112,10 +244,11 @@
         "english",
         "german",
         "french",
-        "russian",
         "spanish",
-        "polish",
-        "portuguese"
+        "italian",
+        "portuguese",
+        "japanese",
+        "korean"
       ]
     },
     {
@@ -146,7 +279,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "독일",
@@ -230,6 +363,442 @@
       ]
     },
     {
+      "slug": "content-writer",
+      "url": "/positions/content-writer",
+      "title": "콘텐츠 에디터 채용: 원어민 콘텐츠 라이터와 카피라이터",
+      "description": "Onlinuum의 원격 콘텐츠 에디터 채용. 11개 언어 원어민 카피라이터와 콘텐츠 작가가 아티클과 웹 카피를 쓰고 수익 40%를 배분받습니다. 지금 지원하십시오.",
+      "menu": "콘텐츠 라이터 채용",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "독일어, 스페인어, 이탈리아어, 네덜란드어, 폴란드어, 포르투갈어, 아랍어, 히브리어, 일본어, 한국어 및 우크라이나어 원어민 콘텐츠 라이터를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 11개 언어",
+        "apply_label": "지원 / 자기소개 보내기",
+        "label_service": "핵심 서비스",
+        "label_countries": "우선 시장",
+        "label_languages": "채용 중인 작성 언어",
+        "label_industries": "우선 산업",
+        "label_experience": "경력 수준",
+        "label_engagement": "협업 형태",
+        "label_commitment": "투입 시간",
+        "engagement_type": "프로젝트 단위 / 파트타임",
+        "working_hours": "활성 모듈에 따라 주 10~30시간",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "독일",
+          "오스트리아",
+          "스위스",
+          "스페인",
+          "멕시코",
+          "이탈리아",
+          "네덜란드",
+          "벨기에",
+          "폴란드",
+          "포르투갈",
+          "브라질",
+          "아랍에미리트",
+          "이스라엘",
+          "일본",
+          "한국",
+          "우크라이나"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-content-writer",
+        "experience_requirements": "모국어로 발행한 마케팅 또는 에디토리얼 콘텐츠 3년 이상의 경력과 공유 가능한 작업물 샘플.",
+        "education_requirements": "학력 요건 없음"
+      },
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "brand-marketing",
+          "web-marketing",
+          "product-marketing"
+        ],
+        "scopes": [
+          "content-writing",
+          "copywriting",
+          "content-strategy"
+        ],
+        "solutions": [
+          "multilingual-seo",
+          "global-seo",
+          "b2b-digital-marketing",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "content"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "spain",
+          "italy",
+          "netherlands",
+          "belgium",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "arabic",
+          "hebrew",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "content"
+      ],
+      "scopes": [
+        "content-writing",
+        "copywriting",
+        "content-rewriting",
+        "transcreation",
+        "content-localization",
+        "content-strategy"
+      ],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "belgium",
+        "poland",
+        "portugal",
+        "brazil",
+        "uae",
+        "israel",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "arabic",
+        "hebrew",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
+      "slug": "digital-pr-specialist",
+      "url": "/positions/digital-pr-specialist",
+      "title": "PR 채용: 해외 시장을 위한 디지털 PR 담당자",
+      "description": "Onlinuum의 원격 PR 채용. 기자에게 피칭하고 에디토리얼 링크를 확보하는 디지털 PR 담당자를 찾습니다. 수익 40% 배분. 지금 지원하십시오.",
+      "menu": "PR 채용",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "12개 언어로 일할 수 있는 디지털 PR 담당자를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 우선 언어 전체",
+        "apply_label": "지원 / 자기소개 보내기",
+        "label_service": "핵심 서비스",
+        "label_countries": "우선 시장",
+        "label_languages": "업무 언어",
+        "label_industries": "우선 산업",
+        "label_experience": "경력 수준",
+        "label_engagement": "협업 형태",
+        "label_commitment": "투입 시간",
+        "engagement_type": "프로젝트 단위 / 파트타임",
+        "working_hours": "활성 모듈에 따라 주 10~30시간",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "독일",
+          "오스트리아",
+          "스위스",
+          "프랑스",
+          "벨기에",
+          "스페인",
+          "멕시코",
+          "이탈리아",
+          "네덜란드",
+          "폴란드",
+          "포르투갈",
+          "브라질",
+          "이스라엘",
+          "아랍에미리트",
+          "일본",
+          "한국",
+          "우크라이나"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-digital-pr-specialist",
+        "experience_requirements": "PR, 미디어 릴레이션 또는 아웃리치 3년 이상의 경력과 직접 확보해 보여 줄 수 있는 보도 및 에디토리얼 링크 실적.",
+        "education_requirements": "학력 요건 없음"
+      },
+      "facets": {
+        "domains": [
+          "brand-marketing",
+          "product-marketing",
+          "search-marketing"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "global-seo",
+          "outsource-digital-marketing"
+        ],
+        "industries": [
+          "saas",
+          "fintech",
+          "manufacturing",
+          "crypto"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "spain",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "pr"
+      ],
+      "scopes": [
+        "link-building"
+      ],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
+      "slug": "email-marketing-specialist",
+      "url": "/positions/email-marketing-specialist",
+      "title": "CRM 마케터 채용: 라이프사이클, 이메일, 자동화",
+      "description": "Onlinuum의 원격 CRM 마케터 채용. 해외 고객사의 라이프사이클 플로우와 CRM 자동화, 전달률을 맡고 수익 40%를 배분받습니다. 지금 지원하십시오.",
+      "menu": "CRM 마케터 채용",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "12개 언어로 일할 수 있는 CRM·이메일 마케터를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 우선 언어 전체",
+        "apply_label": "지원 / 자기소개 보내기",
+        "label_service": "핵심 서비스",
+        "label_countries": "우선 시장",
+        "label_languages": "업무 언어",
+        "label_industries": "우선 산업",
+        "label_experience": "경력 수준",
+        "label_engagement": "협업 형태",
+        "label_commitment": "투입 시간",
+        "engagement_type": "프로젝트 단위 / 파트타임",
+        "working_hours": "활성 모듈에 따라 주 10~30시간",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "독일",
+          "오스트리아",
+          "스위스",
+          "프랑스",
+          "벨기에",
+          "스페인",
+          "멕시코",
+          "이탈리아",
+          "네덜란드",
+          "폴란드",
+          "포르투갈",
+          "브라질",
+          "이스라엘",
+          "아랍에미리트",
+          "일본",
+          "한국",
+          "우크라이나"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-email-marketing-specialist",
+        "experience_requirements": "하나 이상의 주요 이메일 발송 플랫폼(ESP)에서 자동화된 라이프사이클 플로우와 전달률 개선을 포함해 이메일 프로그램을 운영한 3년 이상의 경력.",
+        "education_requirements": "학력 요건 없음"
+      },
+      "facets": {
+        "domains": [
+          "growth-marketing",
+          "community-marketing",
+          "marketing-operations"
+        ],
+        "scopes": [
+          "copywriting"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "email"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "spain",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "email",
+        "automation"
+      ],
+      "scopes": [
+        "copywriting"
+      ],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
       "slug": "marketing-consultant",
       "url": "/positions/marketing-consultant",
       "title": "한 시장을 맡는 마케팅 프리랜서",
@@ -257,7 +826,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "독일",
@@ -374,6 +943,140 @@
       ]
     },
     {
+      "slug": "orm-specialist",
+      "url": "/positions/orm-specialist",
+      "title": "온라인 평판 관리 담당자(ORM 전문가)",
+      "description": "Onlinuum의 원격 온라인 평판 관리 채용. 해외 브랜드의 검색 결과와 리뷰, 위기 대응을 맡고 수익 40%를 배분받습니다. 지금 지원하십시오.",
+      "menu": "온라인 평판 관리 채용",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "12개 언어로 일할 수 있는 온라인 평판 관리 담당자를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 우선 언어 전체",
+        "apply_label": "지원 / 자기소개 보내기",
+        "label_service": "핵심 서비스",
+        "label_countries": "우선 시장",
+        "label_languages": "업무 언어",
+        "label_industries": "우선 산업",
+        "label_experience": "경력 수준",
+        "label_engagement": "협업 형태",
+        "label_commitment": "투입 시간",
+        "engagement_type": "프로젝트 단위 / 파트타임",
+        "working_hours": "활성 모듈에 따라 주 10~30시간",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "독일",
+          "오스트리아",
+          "스위스",
+          "프랑스",
+          "벨기에",
+          "스페인",
+          "멕시코",
+          "이탈리아",
+          "네덜란드",
+          "폴란드",
+          "포르투갈",
+          "브라질",
+          "이스라엘",
+          "아랍에미리트",
+          "일본",
+          "한국",
+          "우크라이나"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-orm-specialist",
+        "experience_requirements": "온라인 평판 관리, 리뷰 관리, PR 또는 브랜드 검색 결과 대상 SEO 업무 3년 이상의 경력.",
+        "education_requirements": "학력 요건 없음"
+      },
+      "facets": {
+        "domains": [
+          "brand-marketing"
+        ],
+        "services": [
+          "orm"
+        ],
+        "industries": [
+          "saas",
+          "ecommerce",
+          "fintech",
+          "automotive"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "spain",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "orm"
+      ],
+      "scopes": [],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "spain",
+        "mexico",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
+      ]
+    },
+    {
       "slug": "ppc-specialist",
       "url": "/positions/ppc-specialist",
       "title": "퍼포먼스 마케터 채용",
@@ -385,8 +1088,8 @@
       "hiring": {
         "status": "active",
         "experience_level": "mid-senior",
-        "heading_active": "퍼포먼스 마케터를 네트워크에 적극적으로 영입하고 있습니다",
-        "badge_active": "활성 모듈 채용 진행 중",
+        "heading_active": "독일어, 스페인어, 이탈리아어, 네덜란드어, 폴란드어, 포르투갈어, 히브리어, 아랍어, 일본어, 한국어 및 우크라이나어로 일할 수 있는 퍼포먼스 마케터를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 11개 언어",
         "apply_label": "지원 / 자기소개 보내기",
         "label_service": "핵심 서비스",
         "label_countries": "우선 시장",
@@ -401,7 +1104,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "미국",
@@ -410,7 +1113,7 @@
           "프랑스",
           "폴란드"
         ],
-        "date_posted": "2026-04-12",
+        "date_posted": "2026-12-13",
         "direct_apply": true,
         "identifier": "onlinuum-ppc-specialist",
         "experience_requirements": "구글애즈와 최소 한 개 추가 모듈을 아우르는 2년 이상의 실무 검색광고 운영 경험.",
@@ -459,6 +1162,13 @@
         "languages": [
           "english",
           "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean",
           "indonesian"
         ]
       },
@@ -485,8 +1195,16 @@
       "languages": [
         "english",
         "german",
-        "french",
-        "spanish"
+        "spanish",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
       ]
     },
     {
@@ -501,8 +1219,8 @@
       "hiring": {
         "status": "active",
         "experience_level": "senior",
-        "heading_active": "SEO 담당자를 네트워크에 적극적으로 영입하고 있습니다",
-        "badge_active": "활성 모듈 채용 진행 중",
+        "heading_active": "독일어, 이탈리아어, 폴란드어, 포르투갈어, 아랍어, 히브리어, 일본어, 한국어 및 우크라이나어로 일할 수 있는 SEO 담당자를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 9개 언어",
         "apply_label": "지원 / 자기소개 보내기",
         "label_service": "핵심 서비스",
         "label_countries": "우선 시장",
@@ -517,7 +1235,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "독일",
@@ -526,7 +1244,7 @@
           "프랑스",
           "미국"
         ],
-        "date_posted": "2026-03-31",
+        "date_posted": "2026-12-13",
         "direct_apply": true,
         "identifier": "onlinuum-seo-expert",
         "experience_requirements": "기술, 온페이지, 해외 검색 모듈을 아우르는 5년 이상의 실무 SEO 경험.",
@@ -607,18 +1325,18 @@
         ],
         "languages": [
           "english",
-          "spanish",
+          "italian",
           "polish",
-          "japanese",
           "arabic",
+          "hebrew",
+          "japanese",
+          "korean",
           "croatian",
           "dutch",
           "greek",
-          "hebrew",
           "indonesian",
-          "italian",
-          "korean",
           "slovak",
+          "spanish",
           "swedish",
           "thai"
         ],
@@ -652,13 +1370,14 @@
       "languages": [
         "english",
         "german",
-        "french",
-        "russian",
-        "spanish",
+        "italian",
         "polish",
         "portuguese",
-        "chinese",
-        "japanese"
+        "arabic",
+        "hebrew",
+        "japanese",
+        "korean",
+        "ukrainian"
       ]
     },
     {
@@ -673,8 +1392,8 @@
       "hiring": {
         "status": "active",
         "experience_level": "mid-senior",
-        "heading_active": "SNS 마케터를 네트워크에 적극적으로 영입하고 있습니다",
-        "badge_active": "SNS·텔레그램 업무 채용 진행 중",
+        "heading_active": "독일어, 프랑스어, 스페인어, 이탈리아어, 폴란드어, 네덜란드어, 포르투갈어, 우크라이나어, 아랍어 및 히브리어로 일할 수 있는 SNS 마케터를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 10개 언어",
         "apply_label": "지원 / 자기소개 보내기",
         "label_service": "핵심 서비스",
         "label_countries": "우선 시장",
@@ -689,7 +1408,7 @@
           "PART_TIME",
           "CONTRACTOR"
         ],
-        "jobposting_enabled": false,
+        "jobposting_enabled": true,
         "job_location_type": "TELECOMMUTE",
         "applicant_location_requirements": [
           "태국",
@@ -699,7 +1418,7 @@
           "독일",
           "폴란드"
         ],
-        "date_posted": "2026-11-06",
+        "date_posted": "2026-12-13",
         "direct_apply": true,
         "identifier": "onlinuum-social-media-manager",
         "experience_requirements": "브랜드의 SNS 채널을 운영하거나 SNS·텔레그램 광고를 구매한 3년 이상의 경력과 보여 줄 수 있는 성과.",
@@ -746,8 +1465,12 @@
         ],
         "languages": [
           "english",
+          "spanish",
+          "italian",
           "polish",
-          "spanish"
+          "dutch",
+          "arabic",
+          "hebrew"
         ]
       },
       "services": [
@@ -779,24 +1502,236 @@
       ],
       "languages": [
         "english",
-        "russian",
-        "ukrainian",
         "german",
-        "polish",
+        "french",
         "spanish",
-        "turkish"
+        "italian",
+        "polish",
+        "dutch",
+        "portuguese",
+        "ukrainian",
+        "arabic",
+        "hebrew"
+      ]
+    },
+    {
+      "slug": "video-marketing-specialist",
+      "url": "/positions/video-marketing-specialist",
+      "title": "유튜브 마케팅 채용: 영상 마케팅 담당자와 유튜브 매니저",
+      "description": "Onlinuum의 원격 유튜브 매니저·영상 마케팅 채용. 채널 운영과 영상 제작, 크리에이터 캠페인을 맡고 수익 40%를 배분받습니다. 지금 지원하십시오.",
+      "menu": "유튜브 마케팅 채용",
+      "featured": false,
+      "expert_count": 0,
+      "project_count": 0,
+      "hiring": {
+        "status": "active",
+        "experience_level": "mid-senior",
+        "heading_active": "11개 언어로 일할 수 있는 영상 마케팅 담당자를 네트워크에 영입하고 있습니다",
+        "badge_active": "채용 중: 11개 언어",
+        "apply_label": "지원 / 자기소개 보내기",
+        "label_service": "핵심 서비스",
+        "label_countries": "우선 시장",
+        "label_languages": "업무 언어",
+        "label_industries": "우선 산업",
+        "label_experience": "경력 수준",
+        "label_engagement": "협업 형태",
+        "label_commitment": "투입 시간",
+        "engagement_type": "프로젝트 단위 / 파트타임",
+        "working_hours": "활성 모듈에 따라 주 10~30시간",
+        "employment_type": [
+          "PART_TIME",
+          "CONTRACTOR"
+        ],
+        "jobposting_enabled": true,
+        "job_location_type": "TELECOMMUTE",
+        "applicant_location_requirements": [
+          "독일",
+          "오스트리아",
+          "스위스",
+          "프랑스",
+          "벨기에",
+          "이탈리아",
+          "네덜란드",
+          "폴란드",
+          "포르투갈",
+          "브라질",
+          "이스라엘",
+          "아랍에미리트",
+          "일본",
+          "한국",
+          "우크라이나"
+        ],
+        "date_posted": "2026-12-13",
+        "direct_apply": true,
+        "identifier": "onlinuum-video-marketing-specialist",
+        "experience_requirements": "브랜드의 유튜브 채널 또는 영상 마케팅 프로그램을 운영한 3년 이상의 경력과 보여 줄 수 있는 채널 성과.",
+        "education_requirements": "학력 요건 없음"
+      },
+      "facets": {
+        "domains": [
+          "community-marketing",
+          "brand-marketing",
+          "performance-marketing"
+        ],
+        "scopes": [
+          "youtube-channel-management",
+          "video-content-production",
+          "youtube-creator-pilot",
+          "youtube-ads"
+        ],
+        "solutions": [
+          "digital-marketing-consulting",
+          "b2b-digital-marketing",
+          "outsource-digital-marketing"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas"
+        ],
+        "countries": [
+          "germany",
+          "austria",
+          "switzerland",
+          "france",
+          "belgium",
+          "italy",
+          "netherlands",
+          "poland",
+          "portugal",
+          "israel",
+          "japan",
+          "south-korea"
+        ],
+        "languages": [
+          "english",
+          "italian",
+          "dutch",
+          "polish",
+          "hebrew",
+          "arabic",
+          "japanese",
+          "korean"
+        ]
+      },
+      "services": [
+        "video"
+      ],
+      "scopes": [
+        "video-marketing-audit",
+        "youtube-channel-management",
+        "video-content-production",
+        "youtube-creator-collaborations",
+        "youtube-creator-pilot",
+        "youtube-ads"
+      ],
+      "countries": [
+        "germany",
+        "austria",
+        "switzerland",
+        "france",
+        "belgium",
+        "italy",
+        "netherlands",
+        "poland",
+        "portugal",
+        "brazil",
+        "israel",
+        "uae",
+        "japan",
+        "south-korea",
+        "ukraine"
+      ],
+      "languages": [
+        "english",
+        "german",
+        "french",
+        "italian",
+        "dutch",
+        "polish",
+        "portuguese",
+        "hebrew",
+        "arabic",
+        "japanese",
+        "korean",
+        "ukrainian"
       ]
     }
   ],
   "labels": {
     "domains": {
+      "growth-marketing": "그로스 마케팅",
+      "performance-marketing": "퍼포먼스 마케팅",
       "app-marketing": "앱 마케팅",
       "search-marketing": "검색엔진 마케팅",
-      "growth-marketing": "그로스 마케팅",
       "brand-marketing": "브랜드 마케팅",
-      "performance-marketing": "퍼포먼스 마케팅",
       "web-marketing": "웹 마케팅",
-      "community-marketing": "커뮤니티 마케팅"
+      "product-marketing": "프로덕트 마케팅",
+      "community-marketing": "커뮤니티 마케팅",
+      "marketing-operations": "마케팅 오퍼레이션"
+    },
+    "industries": {
+      "ecommerce": "이커머스",
+      "crypto": "코인·크립토",
+      "saas": "SaaS",
+      "fintech": "핀테크",
+      "manufacturing": "제조업",
+      "automotive": "자동차"
+    },
+    "countries": {
+      "germany": "독일",
+      "austria": "오스트리아",
+      "switzerland": "스위스",
+      "france": "프랑스",
+      "belgium": "벨기에",
+      "spain": "스페인",
+      "italy": "이탈리아",
+      "netherlands": "네덜란드",
+      "poland": "폴란드",
+      "portugal": "포르투갈",
+      "israel": "이스라엘",
+      "japan": "일본",
+      "south-korea": "대한민국",
+      "usa": "미국",
+      "uk": "영국",
+      "sweden": "스웨덴",
+      "indonesia": "인도네시아",
+      "malaysia": "말레이시아",
+      "singapore": "싱가포르",
+      "thailand": "태국",
+      "bulgaria": "불가리아",
+      "canada": "캐나다",
+      "china": "중국",
+      "czechia": "체코",
+      "denmark": "덴마크",
+      "estonia": "에스토니아",
+      "eu": "유럽연합",
+      "finland": "핀란드",
+      "greece": "그리스",
+      "ireland": "아일랜드",
+      "luxembourg": "룩셈부르크",
+      "malta": "몰타",
+      "new-zealand": "뉴질랜드",
+      "romania": "루마니아",
+      "slovakia": "슬로바키아",
+      "slovenia": "슬로베니아",
+      "taiwan": "대만"
+    },
+    "languages": {
+      "english": "영어",
+      "spanish": "스페인어",
+      "italian": "이탈리아어",
+      "dutch": "네덜란드어",
+      "polish": "폴란드어",
+      "hebrew": "히브리어",
+      "arabic": "아랍어",
+      "japanese": "일본어",
+      "korean": "한국어",
+      "swedish": "스웨덴어",
+      "indonesian": "인도네시아어",
+      "croatian": "크로아티아어",
+      "greek": "그리스어",
+      "slovak": "슬로바키아어",
+      "thai": "태국어"
     },
     "scopes": {
       "aso-optimization": "ASO 최적화",
@@ -806,9 +1741,11 @@
       "app-retention": "앱 리텐션",
       "google-app-campaigns": "구글 앱 캠페인",
       "paid-social-for-apps": "앱을 위한 유료 소셜",
+      "content-writing": "블로그 대행",
+      "copywriting": "카피라이팅",
+      "content-strategy": "콘텐츠 기획",
       "seo-research": "SEO 키워드 분석",
       "local-seo": "로컬 SEO",
-      "content-strategy": "콘텐츠 기획",
       "telegram-ads": "텔레그램 광고",
       "ppc-audit": "광고 성과 분석",
       "google-ads-search": "구글 검색광고",
@@ -820,15 +1757,15 @@
       "telegram-channel-placements": "텔레그램 채널 홍보",
       "youtube-creator-pilot": "유튜브 크리에이터 파일럿",
       "youtube-channel-management": "유튜브 채널 관리",
-      "copywriting": "카피라이팅",
-      "social-media-audit-strategy": "SNS 진단·전략"
+      "social-media-audit-strategy": "SNS 진단·전략",
+      "video-content-production": "영상 콘텐츠 제작"
     },
     "solutions": {
       "digital-marketing-consulting": "디지털 마케팅 컨설팅",
       "outsource-digital-marketing": "디지털 마케팅 외주",
       "b2b-digital-marketing": "B2B 디지털 마케팅",
-      "global-seo": "글로벌 SEO",
       "multilingual-seo": "다국어 SEO",
+      "global-seo": "글로벌 SEO",
       "seo-ecommerce": "쇼핑몰 SEO"
     },
     "services": {
@@ -838,71 +1775,9 @@
       "seo": "SEO 대행",
       "ppc": "검색광고",
       "content": "콘텐츠 마케팅",
+      "email": "이메일 마케팅",
+      "orm": "평판 관리",
       "social-media": "SNS 마케팅"
-    },
-    "industries": {
-      "saas": "SaaS",
-      "fintech": "핀테크",
-      "ecommerce": "이커머스",
-      "manufacturing": "제조업",
-      "automotive": "자동차",
-      "crypto": "코인·크립토"
-    },
-    "countries": {
-      "germany": "독일",
-      "usa": "미국",
-      "uk": "영국",
-      "france": "프랑스",
-      "austria": "오스트리아",
-      "poland": "폴란드",
-      "portugal": "포르투갈",
-      "spain": "스페인",
-      "italy": "이탈리아",
-      "netherlands": "네덜란드",
-      "sweden": "스웨덴",
-      "japan": "일본",
-      "indonesia": "인도네시아",
-      "malaysia": "말레이시아",
-      "singapore": "싱가포르",
-      "thailand": "태국",
-      "belgium": "벨기에",
-      "bulgaria": "불가리아",
-      "canada": "캐나다",
-      "china": "중국",
-      "czechia": "체코",
-      "denmark": "덴마크",
-      "estonia": "에스토니아",
-      "eu": "유럽연합",
-      "finland": "핀란드",
-      "greece": "그리스",
-      "ireland": "아일랜드",
-      "israel": "이스라엘",
-      "luxembourg": "룩셈부르크",
-      "malta": "몰타",
-      "new-zealand": "뉴질랜드",
-      "romania": "루마니아",
-      "slovakia": "슬로바키아",
-      "slovenia": "슬로베니아",
-      "south-korea": "대한민국",
-      "switzerland": "스위스",
-      "taiwan": "대만"
-    },
-    "languages": {
-      "english": "영어",
-      "spanish": "스페인어",
-      "polish": "폴란드어",
-      "italian": "이탈리아어",
-      "dutch": "네덜란드어",
-      "arabic": "아랍어",
-      "swedish": "스웨덴어",
-      "japanese": "일본어",
-      "indonesian": "인도네시아어",
-      "croatian": "크로아티아어",
-      "greek": "그리스어",
-      "hebrew": "히브리어",
-      "korean": "한국어",
-      "slovak": "슬로바키아어",
-      "thai": "태국어"
     },
     "experts": {
       "alaaddin-saracyakupoglu": "알라딘 사라차쿠포글루"

@@ -494,6 +494,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant",
           "social-media-manager"
         ]
@@ -558,6 +559,9 @@
           "ai-in-content-marketing",
           "promote-business-with-articles",
           "where-to-find-a-copywriter"
+        ],
+        "positions": [
+          "content-writer"
         ]
       },
       "case_count": 2,
@@ -627,6 +631,8 @@
           "writing-strategies"
         ],
         "positions": [
+          "content-writer",
+          "email-marketing-specialist",
           "social-media-manager"
         ]
       },
@@ -1634,6 +1640,9 @@
         ],
         "languages": [
           "english"
+        ],
+        "positions": [
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1689,7 +1698,8 @@
           "indonesian"
         ],
         "positions": [
-          "ppc-specialist"
+          "ppc-specialist",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1733,7 +1743,8 @@
           "english"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1781,7 +1792,8 @@
           "english"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1889,8 +1901,11 @@
       "aso-specialist": "ASO 전문가",
       "marketing-consultant": "마케팅 컨설턴트",
       "seo-expert": "SEO 채용",
+      "content-writer": "콘텐츠 라이터 채용",
       "social-media-manager": "SNS 마케터",
-      "ppc-specialist": "퍼포먼스 마케터"
+      "email-marketing-specialist": "CRM 마케터 채용",
+      "ppc-specialist": "퍼포먼스 마케터",
+      "video-marketing-specialist": "유튜브 마케팅 채용"
     },
     "blog-posts": {
       "ai-in-content-marketing": "AI 콘텐츠 마케팅",

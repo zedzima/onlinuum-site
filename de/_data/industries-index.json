@@ -117,7 +117,9 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist"
         ]
       }
@@ -202,6 +204,8 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
+          "digital-pr-specialist",
           "social-media-manager"
         ]
       }
@@ -347,11 +351,16 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -484,7 +493,10 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
           "social-media-manager"
         ]
@@ -605,6 +617,8 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
           "ppc-specialist"
         ]
       }
@@ -751,9 +765,14 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     }
@@ -891,11 +910,17 @@
     },
     "positions": {
       "seo-expert": "SEO Manager",
+      "content-writer": "Copywriter",
       "marketing-consultant": "Marketingberater",
+      "orm-specialist": "Reputation Manager",
       "ppc-specialist": "SEA Manager",
+      "affiliate-marketing-manager": "Affiliate Manager",
+      "digital-pr-specialist": "PR Manager",
       "social-media-manager": "Social-Media-Manager",
       "aso-specialist": "ASO Manager",
-      "business-development-manager": "Business-Development-Manager"
+      "business-development-manager": "Business-Development-Manager",
+      "email-marketing-specialist": "Email Marketing Manager",
+      "video-marketing-specialist": "YouTube Manager"
     }
   }
 }

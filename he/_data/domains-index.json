@@ -196,7 +196,11 @@
         ],
         "positions": [
           "business-development-manager",
-          "social-media-manager"
+          "content-writer",
+          "digital-pr-specialist",
+          "orm-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -296,7 +300,9 @@
           "swedish"
         ],
         "positions": [
-          "social-media-manager"
+          "email-marketing-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -397,7 +403,9 @@
           "thai"
         ],
         "positions": [
+          "affiliate-marketing-manager",
           "business-development-manager",
+          "email-marketing-specialist",
           "marketing-consultant"
         ]
       }
@@ -481,6 +489,9 @@
           "slovak",
           "swedish",
           "thai"
+        ],
+        "positions": [
+          "email-marketing-specialist"
         ]
       }
     },
@@ -587,9 +598,11 @@
           "thai"
         ],
         "positions": [
+          "affiliate-marketing-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -689,6 +702,10 @@
           "slovak",
           "swedish",
           "thai"
+        ],
+        "positions": [
+          "content-writer",
+          "digital-pr-specialist"
         ]
       }
     },
@@ -810,6 +827,8 @@
         "positions": [
           "seo-expert",
           "aso-specialist",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant",
           "ppc-specialist"
         ]
@@ -926,6 +945,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant"
         ]
       }
@@ -1049,7 +1069,13 @@
     "positions": {
       "aso-specialist": "מומחה ASO",
       "business-development-manager": "מנהל פיתוח עסקי",
+      "content-writer": "כותב תוכן",
+      "digital-pr-specialist": "מומחה יחסי ציבור דיגיטלי",
+      "orm-specialist": "מנהל מוניטין אונליין",
       "social-media-manager": "מנהל סושיאל",
+      "video-marketing-specialist": "מומחה שיווק בוידאו",
+      "email-marketing-specialist": "מומחה אימייל מרקטינג",
+      "affiliate-marketing-manager": "מנהל שיווק שותפים",
       "marketing-consultant": "יועץ שיווק",
       "ppc-specialist": "מנהל קמפיינים PPC",
       "seo-expert": "מומחה קידום אתרים"

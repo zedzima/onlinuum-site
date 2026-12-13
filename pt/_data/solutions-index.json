@@ -136,7 +136,8 @@
           "how-ai-chooses-sources"
         ],
         "positions": [
-          "seo-expert"
+          "seo-expert",
+          "content-writer"
         ]
       }
     },
@@ -318,9 +319,13 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -506,7 +511,8 @@
           "business-development-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -703,7 +709,8 @@
           "business-development-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -858,6 +865,8 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant"
         ]
       }
@@ -1069,9 +1078,11 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -1381,6 +1392,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant"
         ]
       }
@@ -1586,9 +1598,13 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -1948,10 +1964,14 @@
     },
     "positions": {
       "seo-expert": "Especialista de SEO",
+      "content-writer": "Redator e copywriter",
       "business-development-manager": "Business Developer",
+      "digital-pr-specialist": "Especialista de PR digital",
+      "email-marketing-specialist": "Especialista de email marketing",
       "marketing-consultant": "Consultor de Marketing",
       "ppc-specialist": "Gestor de tráfego",
       "social-media-manager": "Social media manager",
+      "video-marketing-specialist": "Especialista de vídeo marketing",
       "aso-specialist": "ASO specialist"
     },
     "cases": {

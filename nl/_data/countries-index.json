@@ -79,7 +79,13 @@
         ],
         "positions": [
           "seo-expert",
-          "aso-specialist"
+          "affiliate-marketing-manager",
+          "aso-specialist",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "orm-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -163,7 +169,13 @@
           "dutch"
         ],
         "positions": [
-          "seo-expert"
+          "seo-expert",
+          "affiliate-marketing-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "orm-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -933,10 +945,15 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
           "business-development-manager",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
-          "ppc-specialist"
+          "orm-specialist",
+          "ppc-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -1047,11 +1064,17 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -1388,7 +1411,13 @@
         ],
         "positions": [
           "seo-expert",
-          "social-media-manager"
+          "affiliate-marketing-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "orm-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -1473,8 +1502,14 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "business-development-manager",
-          "marketing-consultant"
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "marketing-consultant",
+          "orm-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -1558,7 +1593,13 @@
         ],
         "positions": [
           "seo-expert",
-          "marketing-consultant"
+          "affiliate-marketing-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "marketing-consultant",
+          "orm-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -1876,8 +1917,14 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "business-development-manager",
-          "marketing-consultant"
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "marketing-consultant",
+          "orm-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -2055,10 +2102,16 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -2144,7 +2197,13 @@
         ],
         "positions": [
           "seo-expert",
-          "aso-specialist"
+          "affiliate-marketing-manager",
+          "aso-specialist",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "orm-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -2534,7 +2593,13 @@
           "korean"
         ],
         "positions": [
-          "seo-expert"
+          "seo-expert",
+          "affiliate-marketing-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "orm-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -2628,9 +2693,14 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
           "social-media-manager"
         ]
@@ -2802,7 +2872,13 @@
           "italian"
         ],
         "positions": [
-          "seo-expert"
+          "seo-expert",
+          "affiliate-marketing-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "orm-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -3295,7 +3371,13 @@
     },
     "positions": {
       "seo-expert": "SEO-specialist",
+      "affiliate-marketing-manager": "Affiliate marketing manager",
       "aso-specialist": "ASO-specialist",
+      "content-writer": "Tekstschrijver",
+      "digital-pr-specialist": "Digital PR-specialist",
+      "email-marketing-specialist": "Email marketeer",
+      "orm-specialist": "Online reputation manager",
+      "video-marketing-specialist": "Video marketing specialist",
       "business-development-manager": "Business development manager",
       "marketing-consultant": "Marketing consultant",
       "ppc-specialist": "SEA-specialist",

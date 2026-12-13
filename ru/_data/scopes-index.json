@@ -811,6 +811,7 @@
           "multilingual-content-marketing-strategy"
         ],
         "positions": [
+          "content-writer",
           "marketing-consultant"
         ]
       },
@@ -888,6 +889,9 @@
           "polish",
           "portuguese",
           "slovenian"
+        ],
+        "positions": [
+          "content-writer"
         ]
       },
       "case_count": 0,
@@ -980,6 +984,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant",
           "social-media-manager"
         ]
@@ -1063,6 +1068,9 @@
           "ai-in-content-marketing",
           "promote-business-with-articles",
           "where-to-find-a-copywriter"
+        ],
+        "positions": [
+          "content-writer"
         ]
       },
       "case_count": 2,
@@ -1151,6 +1159,8 @@
           "writing-strategies"
         ],
         "positions": [
+          "content-writer",
+          "email-marketing-specialist",
           "social-media-manager"
         ]
       },
@@ -1924,7 +1934,8 @@
           "seo-packages-comparison"
         ],
         "positions": [
-          "seo-expert"
+          "seo-expert",
+          "digital-pr-specialist"
         ]
       },
       "case_count": 0,
@@ -3845,6 +3856,7 @@
           "slovenian"
         ],
         "positions": [
+          "content-writer",
           "marketing-consultant",
           "social-media-manager"
         ]
@@ -3902,6 +3914,9 @@
         "languages": [
           "english",
           "german"
+        ],
+        "positions": [
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -3954,6 +3969,9 @@
         "languages": [
           "english",
           "german"
+        ],
+        "positions": [
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -4021,7 +4039,8 @@
           "indonesian"
         ],
         "positions": [
-          "ppc-specialist"
+          "ppc-specialist",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -4076,7 +4095,8 @@
           "german"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -4134,7 +4154,8 @@
           "russian"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -4189,7 +4210,8 @@
           "russian"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -4400,8 +4422,12 @@
       "seo-expert": "SEO-специалист",
       "aso-specialist": "ASO-специалист",
       "marketing-consultant": "Консультант по маркетингу",
+      "content-writer": "Копирайтер",
       "social-media-manager": "SMM-менеджер",
-      "ppc-specialist": "PPC-специалист"
+      "email-marketing-specialist": "Email-маркетолог",
+      "ppc-specialist": "PPC-специалист",
+      "digital-pr-specialist": "Digital PR-специалист",
+      "video-marketing-specialist": "YouTube-менеджер"
     },
     "cases": {
       "alvadi": "ALVADI",

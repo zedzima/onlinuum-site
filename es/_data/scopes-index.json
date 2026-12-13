@@ -494,6 +494,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant",
           "social-media-manager"
         ]
@@ -558,6 +559,9 @@
           "ai-in-content-marketing",
           "promote-business-with-articles",
           "where-to-find-a-copywriter"
+        ],
+        "positions": [
+          "content-writer"
         ]
       },
       "case_count": 2,
@@ -627,6 +631,8 @@
           "writing-strategies"
         ],
         "positions": [
+          "content-writer",
+          "email-marketing-specialist",
           "social-media-manager"
         ]
       },
@@ -1634,6 +1640,9 @@
         ],
         "languages": [
           "english"
+        ],
+        "positions": [
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1689,7 +1698,8 @@
           "indonesian"
         ],
         "positions": [
-          "ppc-specialist"
+          "ppc-specialist",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1733,7 +1743,8 @@
           "english"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1781,7 +1792,8 @@
           "english"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1889,8 +1901,11 @@
       "aso-specialist": "ASO manager",
       "marketing-consultant": "Consultor de marketing",
       "seo-expert": "Especialista SEO",
+      "content-writer": "Redactor de contenidos",
       "social-media-manager": "Social media manager",
-      "ppc-specialist": "Especialista SEM"
+      "email-marketing-specialist": "Especialista en email marketing",
+      "ppc-specialist": "Especialista SEM",
+      "video-marketing-specialist": "Especialista en marketing de vídeo"
     },
     "blog-posts": {
       "ai-in-content-marketing": "IA en el marketing de contenidos",

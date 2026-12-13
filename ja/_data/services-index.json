@@ -396,6 +396,7 @@
         ],
         "positions": [
           "business-development-manager",
+          "content-writer",
           "marketing-consultant",
           "social-media-manager"
         ]
@@ -564,6 +565,9 @@
           "slovak",
           "swedish",
           "thai"
+        ],
+        "positions": [
+          "email-marketing-specialist"
         ]
       }
     },
@@ -718,6 +722,9 @@
           "italian",
           "slovak",
           "swedish"
+        ],
+        "positions": [
+          "orm-specialist"
         ]
       }
     },
@@ -1166,7 +1173,10 @@
       "aso-specialist": "ASO担当",
       "business-development-manager": "事業開発マネージャー",
       "marketing-consultant": "マーケティングコンサルタント",
+      "content-writer": "Webライター",
       "social-media-manager": "SNS運用担当",
+      "email-marketing-specialist": "メールマーケティング担当",
+      "orm-specialist": "風評被害対策担当",
       "ppc-specialist": "広告運用担当",
       "seo-expert": "SEO担当"
     },

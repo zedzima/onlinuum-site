@@ -122,9 +122,13 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -259,7 +263,8 @@
           "business-development-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -365,6 +370,8 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant"
         ]
       }
@@ -471,6 +478,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant"
         ]
       }
@@ -598,9 +606,13 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -832,9 +844,13 @@
     "positions": {
       "seo-expert": "SEO担当",
       "business-development-manager": "事業開発マネージャー",
+      "content-writer": "Webライター",
+      "digital-pr-specialist": "デジタルPR担当",
+      "email-marketing-specialist": "メールマーケティング担当",
       "marketing-consultant": "マーケティングコンサルタント",
       "ppc-specialist": "広告運用担当",
       "social-media-manager": "SNS運用担当",
+      "video-marketing-specialist": "動画マーケティング担当",
       "aso-specialist": "ASO担当"
     },
     "blog-posts": {

@@ -68,8 +68,16 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "business-development-manager",
-          "marketing-consultant"
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "marketing-consultant",
+          "orm-specialist",
+          "ppc-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -226,8 +234,16 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "business-development-manager",
-          "marketing-consultant"
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "marketing-consultant",
+          "orm-specialist",
+          "ppc-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -372,11 +388,17 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -487,7 +509,15 @@
           "israel"
         ],
         "positions": [
-          "seo-expert"
+          "seo-expert",
+          "affiliate-marketing-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "orm-specialist",
+          "ppc-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -649,8 +679,17 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
+          "aso-specialist",
           "business-development-manager",
-          "marketing-consultant"
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "marketing-consultant",
+          "orm-specialist",
+          "ppc-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -682,7 +721,15 @@
         ],
         "positions": [
           "seo-expert",
-          "marketing-consultant"
+          "affiliate-marketing-manager",
+          "aso-specialist",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "marketing-consultant",
+          "orm-specialist",
+          "ppc-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -713,7 +760,15 @@
           "south-korea"
         ],
         "positions": [
-          "seo-expert"
+          "seo-expert",
+          "affiliate-marketing-manager",
+          "aso-specialist",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "orm-specialist",
+          "ppc-specialist",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -798,9 +853,15 @@
         ],
         "positions": [
           "seo-expert",
-          "aso-specialist",
+          "affiliate-marketing-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
-          "social-media-manager"
+          "orm-specialist",
+          "ppc-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -983,9 +1044,14 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
           "social-media-manager"
         ]
@@ -1219,8 +1285,7 @@
         ],
         "positions": [
           "seo-expert",
-          "marketing-consultant",
-          "social-media-manager"
+          "marketing-consultant"
         ]
       }
     }
@@ -1333,11 +1398,17 @@
     },
     "positions": {
       "seo-expert": "SEO Uzmanı",
+      "affiliate-marketing-manager": "Affiliate Marketing Yöneticisi",
       "business-development-manager": "İş Geliştirme Yöneticisi",
+      "content-writer": "İçerik Yazarı",
+      "digital-pr-specialist": "Dijital PR Uzmanı",
+      "email-marketing-specialist": "E-posta Pazarlama Uzmanı",
       "marketing-consultant": "Pazarlama Danışmanı",
-      "aso-specialist": "ASO Uzmanı",
+      "orm-specialist": "Online İtibar Yöneticisi",
       "ppc-specialist": "Google Ads Uzmanı",
-      "social-media-manager": "Sosyal Medya Uzmanı"
+      "social-media-manager": "Sosyal Medya Uzmanı",
+      "video-marketing-specialist": "Video Pazarlama Uzmanı",
+      "aso-specialist": "ASO Uzmanı"
     },
     "experts": {
       "vitali-bakun": "Vitali Bakun",

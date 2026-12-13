@@ -61,7 +61,8 @@
           "french"
         ],
         "positions": [
-          "seo-expert"
+          "seo-expert",
+          "content-writer"
         ]
       }
     },
@@ -354,6 +355,9 @@
           "seo-content-marketing",
           "writing-strategies",
           "seo-packages-comparison"
+        ],
+        "positions": [
+          "content-writer"
         ]
       }
     },
@@ -1780,6 +1784,9 @@
           "english",
           "russian",
           "latvian"
+        ],
+        "positions": [
+          "content-writer"
         ]
       }
     },
@@ -1832,6 +1839,10 @@
         "languages": [
           "english",
           "spanish"
+        ],
+        "positions": [
+          "content-writer",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -2382,9 +2393,11 @@
     },
     "positions": {
       "seo-expert": "Especialista de SEO",
+      "content-writer": "Redator e copywriter",
       "ppc-specialist": "Gestor de tráfego",
       "aso-specialist": "ASO specialist",
-      "marketing-consultant": "Consultor de Marketing"
+      "marketing-consultant": "Consultor de Marketing",
+      "video-marketing-specialist": "Especialista de vídeo marketing"
     },
     "solutions": {
       "b2b-digital-marketing": "Marketing digital B2B",

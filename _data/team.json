@@ -61,7 +61,8 @@
           "french"
         ],
         "positions": [
-          "seo-expert"
+          "seo-expert",
+          "content-writer"
         ]
       }
     },
@@ -417,6 +418,9 @@
           "seo-content-marketing",
           "writing-strategies",
           "seo-packages-comparison"
+        ],
+        "positions": [
+          "content-writer"
         ]
       }
     },
@@ -1508,7 +1512,8 @@
           "english"
         ],
         "positions": [
-          "ppc-specialist"
+          "ppc-specialist",
+          "email-marketing-specialist"
         ]
       }
     },
@@ -2404,6 +2409,9 @@
           "english",
           "russian",
           "latvian"
+        ],
+        "positions": [
+          "content-writer"
         ]
       }
     },
@@ -2456,6 +2464,10 @@
         "languages": [
           "english",
           "spanish"
+        ],
+        "positions": [
+          "content-writer",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -3090,10 +3102,13 @@
     },
     "positions": {
       "seo-expert": "SEO Expert",
+      "content-writer": "Content Writer",
       "ppc-specialist": "PPC Specialist",
       "aso-specialist": "ASO Specialist",
+      "email-marketing-specialist": "Email Marketing Specialist",
       "social-media-manager": "Social Media Manager",
-      "marketing-consultant": "Marketing Consultant"
+      "marketing-consultant": "Marketing Consultant",
+      "video-marketing-specialist": "Video Marketing Specialist"
     },
     "solutions": {
       "b2b-digital-marketing": "B2B Digital Marketing",

@@ -398,6 +398,7 @@
         ],
         "positions": [
           "business-development-manager",
+          "content-writer",
           "marketing-consultant",
           "social-media-manager"
         ]
@@ -570,6 +571,9 @@
           "swedish",
           "thai",
           "turkish"
+        ],
+        "positions": [
+          "email-marketing-specialist"
         ]
       }
     },
@@ -728,6 +732,9 @@
           "slovak",
           "swedish",
           "turkish"
+        ],
+        "positions": [
+          "orm-specialist"
         ]
       }
     },
@@ -1182,7 +1189,10 @@
       "aso-specialist": "ASO Uzmanı",
       "business-development-manager": "İş Geliştirme Yöneticisi",
       "marketing-consultant": "Pazarlama Danışmanı",
+      "content-writer": "İçerik Yazarı",
       "social-media-manager": "Sosyal Medya Uzmanı",
+      "email-marketing-specialist": "E-posta Pazarlama Uzmanı",
+      "orm-specialist": "Online İtibar Yöneticisi",
       "ppc-specialist": "Google Ads Uzmanı",
       "seo-expert": "SEO Uzmanı"
     },

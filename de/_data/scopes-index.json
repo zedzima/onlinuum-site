@@ -500,6 +500,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant",
           "social-media-manager"
         ]
@@ -565,6 +566,9 @@
           "ai-in-content-marketing",
           "promote-business-with-articles",
           "where-to-find-a-copywriter"
+        ],
+        "positions": [
+          "content-writer"
         ]
       },
       "case_count": 2,
@@ -635,6 +639,8 @@
           "writing-strategies"
         ],
         "positions": [
+          "content-writer",
+          "email-marketing-specialist",
           "social-media-manager"
         ]
       },
@@ -1655,6 +1661,9 @@
         "languages": [
           "english",
           "german"
+        ],
+        "positions": [
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1711,7 +1720,8 @@
           "indonesian"
         ],
         "positions": [
-          "ppc-specialist"
+          "ppc-specialist",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1756,7 +1766,8 @@
           "german"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1805,7 +1816,8 @@
           "german"
         ],
         "positions": [
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       },
       "case_count": 0,
@@ -1914,8 +1926,11 @@
       "aso-specialist": "ASO Manager",
       "marketing-consultant": "Marketingberater",
       "seo-expert": "SEO Manager",
+      "content-writer": "Copywriter",
       "social-media-manager": "Social-Media-Manager",
-      "ppc-specialist": "SEA Manager"
+      "email-marketing-specialist": "Email Marketing Manager",
+      "ppc-specialist": "SEA Manager",
+      "video-marketing-specialist": "YouTube Manager"
     },
     "blog-posts": {
       "ai-in-content-marketing": "KI im Content-Marketing",

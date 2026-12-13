@@ -117,7 +117,9 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist"
         ]
       }
@@ -202,6 +204,8 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
+          "digital-pr-specialist",
           "social-media-manager"
         ]
       }
@@ -347,11 +351,16 @@
         ],
         "positions": [
           "seo-expert",
+          "affiliate-marketing-manager",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -484,7 +493,10 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
           "social-media-manager"
         ]
@@ -604,6 +616,8 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
           "ppc-specialist"
         ]
       }
@@ -750,9 +764,14 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
+          "orm-specialist",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     }
@@ -890,11 +909,17 @@
     },
     "positions": {
       "seo-expert": "خبير SEO",
+      "content-writer": "كاتب محتوى",
       "marketing-consultant": "مستشار تسويق",
+      "orm-specialist": "مدير السمعة الإلكترونية",
       "ppc-specialist": "متخصص PPC",
+      "affiliate-marketing-manager": "مدير التسويق بالعمولة",
+      "digital-pr-specialist": "متخصص Digital PR",
       "social-media-manager": "أخصائي سوشيال ميديا",
       "aso-specialist": "متخصص ASO",
-      "business-development-manager": "مدير تطوير الأعمال"
+      "business-development-manager": "مدير تطوير الأعمال",
+      "email-marketing-specialist": "متخصص التسويق عبر البريد الإلكتروني",
+      "video-marketing-specialist": "متخصص التسويق بالفيديو"
     }
   }
 }

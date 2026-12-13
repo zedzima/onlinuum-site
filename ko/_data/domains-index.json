@@ -196,7 +196,11 @@
         ],
         "positions": [
           "business-development-manager",
-          "social-media-manager"
+          "content-writer",
+          "digital-pr-specialist",
+          "orm-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -296,7 +300,9 @@
           "swedish"
         ],
         "positions": [
-          "social-media-manager"
+          "email-marketing-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -397,7 +403,9 @@
           "thai"
         ],
         "positions": [
+          "affiliate-marketing-manager",
           "business-development-manager",
+          "email-marketing-specialist",
           "marketing-consultant"
         ]
       }
@@ -481,6 +489,9 @@
           "slovak",
           "swedish",
           "thai"
+        ],
+        "positions": [
+          "email-marketing-specialist"
         ]
       }
     },
@@ -587,9 +598,11 @@
           "thai"
         ],
         "positions": [
+          "affiliate-marketing-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -689,6 +702,10 @@
           "slovak",
           "swedish",
           "thai"
+        ],
+        "positions": [
+          "content-writer",
+          "digital-pr-specialist"
         ]
       }
     },
@@ -810,6 +827,8 @@
         "positions": [
           "seo-expert",
           "aso-specialist",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant",
           "ppc-specialist"
         ]
@@ -926,6 +945,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant"
         ]
       }
@@ -1049,7 +1069,13 @@
     "positions": {
       "aso-specialist": "ASO 전문가",
       "business-development-manager": "사업개발 매니저",
+      "content-writer": "콘텐츠 라이터 채용",
+      "digital-pr-specialist": "PR 채용",
+      "orm-specialist": "온라인 평판 관리 채용",
       "social-media-manager": "SNS 마케터",
+      "video-marketing-specialist": "유튜브 마케팅 채용",
+      "email-marketing-specialist": "CRM 마케터 채용",
+      "affiliate-marketing-manager": "제휴 마케팅 채용",
       "marketing-consultant": "마케팅 컨설턴트",
       "ppc-specialist": "퍼포먼스 마케터",
       "seo-expert": "SEO 채용"

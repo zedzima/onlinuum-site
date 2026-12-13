@@ -122,9 +122,13 @@
         "positions": [
           "seo-expert",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -259,7 +263,8 @@
           "business-development-manager",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -365,6 +370,8 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
+          "digital-pr-specialist",
           "marketing-consultant"
         ]
       }
@@ -471,6 +478,7 @@
         ],
         "positions": [
           "seo-expert",
+          "content-writer",
           "marketing-consultant"
         ]
       }
@@ -598,9 +606,13 @@
           "seo-expert",
           "aso-specialist",
           "business-development-manager",
+          "content-writer",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
           "marketing-consultant",
           "ppc-specialist",
-          "social-media-manager"
+          "social-media-manager",
+          "video-marketing-specialist"
         ]
       }
     },
@@ -832,9 +844,13 @@
     "positions": {
       "seo-expert": "Specjalista SEO",
       "business-development-manager": "Business development manager",
+      "content-writer": "Content writer",
+      "digital-pr-specialist": "Specjalista digital PR",
+      "email-marketing-specialist": "Specjalista email marketingu",
       "marketing-consultant": "Doradca marketingowy",
       "ppc-specialist": "Specjalista Google Ads",
       "social-media-manager": "Social media manager",
+      "video-marketing-specialist": "Specjalista video marketingu",
       "aso-specialist": "Specjalista ASO"
     },
     "blog-posts": {
