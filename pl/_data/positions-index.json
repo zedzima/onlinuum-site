@@ -137,7 +137,7 @@
       "description": "Praca ASO w Onlinuum: optymalizacja w App Store i Google Play, 40% udziału w przychodzie, wiele języków. Zdalnie, projektowo. Zgłoś się dziś.",
       "menu": "Specjalista ASO",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -186,6 +186,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -369,7 +372,7 @@
       "description": "Copywriter praca zdalna w 11 językach: artykuły, teksty WWW, transkreacja. 40% udziału w przychodzie. Zgłoś się dziś.",
       "menu": "Content writer",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -427,6 +430,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1083,7 +1090,7 @@
       "description": "Praca zdalna dla specjalisty Google Ads w Onlinuum: reklama w wyszukiwarce, Shopping i YouTube Ads na 6 rynkach. Zgłoś się dziś.",
       "menu": "Specjalista Google Ads",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1131,6 +1138,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1214,7 +1224,7 @@
       "description": "Praca zdalna SEO w Onlinuum: audyty techniczne i optymalizacja on-page, 40% udziału w przychodzie. Zgłoś się dziś.",
       "menu": "Specjalista SEO",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1263,6 +1273,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1521,7 +1532,7 @@
       "description": "Praca YouTube zdalnie w Onlinuum: prowadzenie kanałów, produkcja wideo i współprace z twórcami dla marek z zagranicy. 40% przychodu. Zgłoś się.",
       "menu": "Specjalista video marketingu",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1578,6 +1589,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1760,6 +1774,14 @@
       "social-media-audit-strategy": "Audyt i strategia social media",
       "video-content-production": "Produkcja treści wideo"
     },
+    "experts": {
+      "shani-mor": "Shani Mor",
+      "anastasiya-antoniuk": "Anastasiya Antoniuk",
+      "robmar-macallums": "Robmar Macallums",
+      "halil-ibrahim-canbay": "Halil İbrahim Canbay",
+      "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
+      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
+    },
     "solutions": {
       "digital-marketing-consulting": "Doradztwo marketingowe",
       "outsource-digital-marketing": "Outsourcing marketingu",
@@ -1778,9 +1800,6 @@
       "email": "Email marketing",
       "orm": "Ochrona wizerunku",
       "social-media": "Social media"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
     },
     "blog-posts": {
       "seo-packages-comparison": "Porównanie pakietów SEO",

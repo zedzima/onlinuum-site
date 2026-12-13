@@ -137,7 +137,7 @@
       "description": "משרת ASO specialist מרחוק ב-Onlinuum: בעלות על אופטימיזציה בחנויות האפליקציות, 40% מההכנסות ועבודה בכמה שפות. הגישו מועמדות היום.",
       "menu": "מומחה ASO",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -186,6 +186,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -369,7 +372,7 @@
       "description": "דרושים קופירייטר וכותב תוכן מרחוק ב-Onlinuum: כתיבה בשפת האם ב-11 שפות, מאמרים, קופי וטרנסקריאציה. 40% מההכנסות. הגישו מועמדות היום.",
       "menu": "כותב תוכן",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -427,6 +430,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1083,7 +1090,7 @@
       "description": "משרות PPC מרחוק ב-Onlinuum: בעלות על חיפוש ממומן, Shopping ו-YouTube Ads בשישה שווקי עדיפות. הגישו מועמדות היום.",
       "menu": "מנהל קמפיינים PPC",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1131,6 +1138,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1214,7 +1224,7 @@
       "description": "דרושים SEO ב-Onlinuum: בעלות על אודיטים טכניים ועל אופטימיזציה בעמוד, 40% מההכנסות ועבודה מרחוק. הגישו מועמדות היום.",
       "menu": "מומחה קידום אתרים",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1263,6 +1273,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1521,7 +1532,7 @@
       "description": "דרושים YouTube Manager ב-Onlinuum: ניהול ערוצים, הפקה וקמפיינים עם יוצרים ללקוחות בינלאומיים. 40% מההכנסות. הגישו מועמדות היום.",
       "menu": "מומחה שיווק בוידאו",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1578,6 +1589,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1760,6 +1774,14 @@
       "social-media-audit-strategy": "אודיט ואסטרטגיית סושיאל",
       "video-content-production": "הפקת תוכן וידאו"
     },
+    "experts": {
+      "shani-mor": "שני מור",
+      "anastasiya-antoniuk": "אנסטסיה אנטוניוק",
+      "robmar-macallums": "רובמר מקאלומס",
+      "halil-ibrahim-canbay": "חליל איברהים ג'נבאי",
+      "dmitriy-razakhatsky": "דמיטרי רסחצקי",
+      "alaaddin-saracyakupoglu": "אלאאדין סרצ'יאקופולו"
+    },
     "solutions": {
       "digital-marketing-consulting": "ייעוץ שיווק דיגיטלי",
       "outsource-digital-marketing": "שיווק במיקור חוץ",
@@ -1778,9 +1800,6 @@
       "email": "שיווק במייל",
       "orm": "ניהול מוניטין",
       "social-media": "רשתות חברתיות"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "אלאאדין סרצ'יאקופולו"
     },
     "blog-posts": {
       "seo-packages-comparison": "השוואת חבילות SEO",

@@ -8,7 +8,7 @@
       "menu": "تحويل التطبيقات والاحتفاظ",
       "featured": true,
       "scope_count": 2,
-      "expert_count": 1,
+      "expert_count": 2,
       "starting_price": 600.0,
       "from_price": 600.0,
       "industry_count": 5,
@@ -28,7 +28,8 @@
           "app-retention"
         ],
         "experts": [
-          "dima-gerko"
+          "dima-gerko",
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -99,7 +100,7 @@
       "menu": "اكتساب مستخدمي التطبيقات",
       "featured": true,
       "scope_count": 3,
-      "expert_count": 1,
+      "expert_count": 2,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 5,
@@ -120,7 +121,8 @@
           "paid-social-for-apps"
         ],
         "experts": [
-          "dima-gerko"
+          "dima-gerko",
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -192,7 +194,7 @@
       "menu": "تحسين متجر التطبيقات ASO",
       "featured": true,
       "scope_count": 2,
-      "expert_count": 1,
+      "expert_count": 3,
       "starting_price": 500.0,
       "from_price": 500.0,
       "industry_count": 5,
@@ -212,7 +214,9 @@
           "aso-localization"
         ],
         "experts": [
-          "dima-gerko"
+          "dima-gerko",
+          "anastasiya-antoniuk",
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -286,7 +290,7 @@
       "menu": "التسويق بالمحتوى",
       "featured": false,
       "scope_count": 4,
-      "expert_count": 3,
+      "expert_count": 6,
       "starting_price": 600.0,
       "from_price": 600.0,
       "industry_count": 7,
@@ -315,8 +319,11 @@
         ],
         "experts": [
           "elena-grakovich",
+          "anastasiya-antoniuk",
           "dima-gerko",
-          "alaaddin-saracyakupoglu"
+          "dmitriy-razakhatsky",
+          "alaaddin-saracyakupoglu",
+          "robmar-macallums"
         ],
         "cases": [
           "cryomed-content-seo",
@@ -415,7 +422,7 @@
       "menu": "تحسين معدل التحويل",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 1,
+      "expert_count": 3,
       "starting_price": 500.0,
       "from_price": 500.0,
       "industry_count": 2,
@@ -438,7 +445,9 @@
           "copywriting"
         ],
         "experts": [
-          "elena-grakovich"
+          "elena-grakovich",
+          "halil-ibrahim-canbay",
+          "shani-mor"
         ],
         "solutions": [
           "seo-ecommerce"
@@ -751,7 +760,7 @@
       "menu": "PPC",
       "featured": true,
       "scope_count": 6,
-      "expert_count": 3,
+      "expert_count": 4,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 6,
@@ -777,7 +786,8 @@
         "experts": [
           "elena-grakovich",
           "dima-gerko",
-          "vitali-bakun"
+          "vitali-bakun",
+          "halil-ibrahim-canbay"
         ],
         "cases": [
           "alvadi",
@@ -868,7 +878,7 @@
       "menu": "سيو SEO",
       "featured": true,
       "scope_count": 7,
-      "expert_count": 3,
+      "expert_count": 5,
       "starting_price": 1990.0,
       "from_price": 1990.0,
       "industry_count": 7,
@@ -893,7 +903,9 @@
           "copywriting"
         ],
         "experts": [
+          "anastasiya-antoniuk",
           "dima-gerko",
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu",
           "elena-grakovich"
         ],
@@ -998,7 +1010,7 @@
       "menu": "وسائل التواصل الاجتماعي",
       "featured": false,
       "scope_count": 5,
-      "expert_count": 0,
+      "expert_count": 1,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 7,
@@ -1019,6 +1031,9 @@
           "telegram-ads",
           "youtube-creator-pilot",
           "content-strategy"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "industries": [
           "ecommerce",
@@ -1117,8 +1132,13 @@
     },
     "experts": {
       "dima-gerko": "ديما غيركو",
+      "shani-mor": "شاني مور",
+      "anastasiya-antoniuk": "أناستاسيا أنطونيوك",
       "elena-grakovich": "إيلينا غراكوفيتش",
+      "dmitriy-razakhatsky": "دميتري راساخاتسكي",
       "alaaddin-saracyakupoglu": "علاء الدين ساراتشياكوبوغلو",
+      "robmar-macallums": "روبمار ماكالومز",
+      "halil-ibrahim-canbay": "خليل إبراهيم جانباي",
       "vitali-bakun": "فيتالي باكون"
     },
     "solutions": {

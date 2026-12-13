@@ -138,7 +138,7 @@
       "description": "وظائف ASO Specialist عن بعد في Onlinuum: تملكوا تحسين متاجر التطبيقات، واحتفظوا بـ40% من الإيرادات، واعملوا بعدة لغات. تقدموا اليوم.",
       "menu": "متخصص ASO",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -187,6 +187,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -371,7 +374,7 @@
       "description": "وظائف remote content writer jobs و copywriter jobs لكتّاب بـ11 لغة: مقالات ونصوص ويب وإعادة صياغة إبداعية. 40% من الإيرادات. تقدموا اليوم.",
       "menu": "كاتب محتوى",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -429,6 +432,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1090,7 +1097,7 @@
       "description": "وظائف PPC Specialist عن بعد في Onlinuum: تملكوا البحث المدفوع و Shopping و YouTube Ads في 6 أسواق ذات أولوية. تقدموا اليوم.",
       "menu": "متخصص PPC",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1138,6 +1145,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1222,7 +1232,7 @@
       "description": "وظائف SEO عن بعد في Onlinuum: تملكوا التدقيق التقني وتحسين الصفحات لسوقكم، واحتفظوا بـ40% من الإيرادات. تقدموا اليوم.",
       "menu": "خبير SEO",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1271,6 +1281,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1531,7 +1542,7 @@
       "description": "وظائف youtube manager jobs وvideo marketing jobs عن بعد في Onlinuum: إدارة القنوات والإنتاج وحملات صناع المحتوى. 40% من الإيرادات. تقدموا اليوم.",
       "menu": "متخصص التسويق بالفيديو",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1588,6 +1599,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1772,6 +1786,14 @@
       "social-media-audit-strategy": "تدقيق السوشيال ميديا واستراتيجيتها",
       "video-content-production": "إنتاج محتوى الفيديو"
     },
+    "experts": {
+      "shani-mor": "شاني مور",
+      "anastasiya-antoniuk": "أناستاسيا أنطونيوك",
+      "robmar-macallums": "روبمار ماكالومز",
+      "halil-ibrahim-canbay": "خليل إبراهيم جانباي",
+      "dmitriy-razakhatsky": "دميتري راساخاتسكي",
+      "alaaddin-saracyakupoglu": "علاء الدين ساراتشياكوبوغلو"
+    },
     "solutions": {
       "digital-marketing-consulting": "استشارات التسويق الرقمي",
       "outsource-digital-marketing": "التسويق الرقمي بمصادر خارجية",
@@ -1790,9 +1812,6 @@
       "email": "التسويق عبر البريد الإلكتروني",
       "orm": "ORM",
       "social-media": "وسائل التواصل الاجتماعي"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "علاء الدين ساراتشياكوبوغلو"
     },
     "blog-posts": {
       "seo-packages-comparison": "مقارنة باقات السيو",

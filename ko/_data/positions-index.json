@@ -137,7 +137,7 @@
       "description": "Onlinuum의 원격 ASO 전문가 채용. 앱스토어 최적화를 직접 책임지고 수익 40%를 배분받으며 여러 언어를 오가며 일합니다. 지금 지원하십시오.",
       "menu": "ASO 전문가",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -186,6 +186,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -369,7 +372,7 @@
       "description": "Onlinuum의 원격 콘텐츠 에디터 채용. 11개 언어 원어민 카피라이터와 콘텐츠 작가가 아티클과 웹 카피를 쓰고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "콘텐츠 라이터 채용",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -427,6 +430,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1083,7 +1090,7 @@
       "description": "Onlinuum의 원격 퍼포먼스 마케터 채용. 6개 우선 시장의 검색광고, 쇼핑, YouTube 광고를 직접 책임집니다. 지금 지원하십시오.",
       "menu": "퍼포먼스 마케터",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1131,6 +1138,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1214,7 +1224,7 @@
       "description": "Onlinuum의 원격 SEO 채용. 기술 점검과 온페이지 실행을 직접 책임지고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "SEO 채용",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1263,6 +1273,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1521,7 +1532,7 @@
       "description": "Onlinuum의 원격 유튜브 매니저·영상 마케팅 채용. 채널 운영과 영상 제작, 크리에이터 캠페인을 맡고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "유튜브 마케팅 채용",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1578,6 +1589,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1760,6 +1774,14 @@
       "social-media-audit-strategy": "SNS 진단·전략",
       "video-content-production": "영상 콘텐츠 제작"
     },
+    "experts": {
+      "shani-mor": "샤니 모르",
+      "anastasiya-antoniuk": "아나스타시야 안토니우크",
+      "robmar-macallums": "롭마르 마칼럼스",
+      "halil-ibrahim-canbay": "할릴 이브라힘 잔바이",
+      "dmitriy-razakhatsky": "드미트리 라사하츠키",
+      "alaaddin-saracyakupoglu": "알라딘 사라차쿠포글루"
+    },
     "solutions": {
       "digital-marketing-consulting": "디지털 마케팅 컨설팅",
       "outsource-digital-marketing": "디지털 마케팅 외주",
@@ -1778,9 +1800,6 @@
       "email": "이메일 마케팅",
       "orm": "평판 관리",
       "social-media": "SNS 마케팅"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "알라딘 사라차쿠포글루"
     },
     "blog-posts": {
       "seo-packages-comparison": "SEO 패키지 비교",

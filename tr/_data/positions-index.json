@@ -137,7 +137,7 @@
       "description": "Onlinuum'da uzaktan ASO uzmanı pozisyonları: App Store optimizasyonunun sahibi olun, %40 gelir payı alın, birçok dilde çalışın. Bugün başvurun.",
       "menu": "ASO Uzmanı",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -186,6 +186,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -369,7 +372,7 @@
       "description": "Uzaktan içerik yazarı iş ilanları: 11 dilde ana dil yazarları için makale, web metni, transcreation. %40 gelir payı. Bugün başvurun.",
       "menu": "İçerik Yazarı",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -427,6 +430,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1085,7 +1092,7 @@
       "description": "Onlinuum'da uzaktan google ads iş ilanları: 6 öncelikli pazarda arama ağı, Alışveriş ve YouTube reklamlarının sahibi olun. Bugün başvurun.",
       "menu": "Google Ads Uzmanı",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1133,6 +1140,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1216,7 +1226,7 @@
       "description": "Onlinuum'da uzaktan seo uzmanı iş ilanları: teknik analizin ve sayfa içi uygulamanın sahibi olun, %40 gelir payı alın. Bugün başvurun.",
       "menu": "SEO Uzmanı",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1265,6 +1275,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1526,7 +1537,7 @@
       "description": "Onlinuum'da uzaktan YouTube yöneticisi ve video pazarlama iş ilanları: kanal yönetimi, prodüksiyon, içerik üretici kampanyaları. %40 gelir payı. Başvurun.",
       "menu": "Video Pazarlama Uzmanı",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1583,6 +1594,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1767,6 +1781,14 @@
       "social-media-audit-strategy": "Sosyal Medya Analizi ve Strateji",
       "video-content-production": "Video İçerik Prodüksiyonu"
     },
+    "experts": {
+      "shani-mor": "Shani Mor",
+      "anastasiya-antoniuk": "Anastasiya Antoniuk",
+      "robmar-macallums": "Robmar Macallums",
+      "halil-ibrahim-canbay": "Halil İbrahim Canbay",
+      "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
+      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
+    },
     "solutions": {
       "digital-marketing-consulting": "Dijital Pazarlama Danışmanlığı",
       "outsource-digital-marketing": "Dijital Pazarlamada Dış Kaynak",
@@ -1785,9 +1807,6 @@
       "email": "E-posta Pazarlama",
       "orm": "İtibar Yönetimi",
       "social-media": "Sosyal Medya"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
     },
     "blog-posts": {
       "seo-packages-comparison": "SEO paketleri karşılaştırması",

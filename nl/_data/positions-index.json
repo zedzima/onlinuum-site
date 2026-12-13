@@ -137,7 +137,7 @@
       "description": "Remote vacature voor ASO-specialist bij Onlinuum: draag app store optimalisatie, houd 40% van de omzet en werk in meerdere talen. Reageer vandaag.",
       "menu": "ASO-specialist",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -186,6 +186,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -369,7 +372,7 @@
       "description": "Remote copywriter vacature voor moedertaalschrijvers in 11 talen: artikelen, webteksten en transcreatie. 40% omzetdeling. Solliciteer vandaag nog.",
       "menu": "Tekstschrijver",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -427,6 +430,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1083,7 +1090,7 @@
       "description": "Remote SEA specialist vacature bij Onlinuum: draag betaald zoeken, Shopping en YouTube Ads in 6 prioriteitsmarkten. Reageer vandaag nog.",
       "menu": "SEA-specialist",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1131,6 +1138,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1214,7 +1224,7 @@
       "description": "Remote SEO specialist vacature bij Onlinuum: draag technische audits en on-page-uitvoering en houd 40% van de omzet. Reageer vandaag nog.",
       "menu": "SEO-specialist",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1263,6 +1273,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1521,7 +1532,7 @@
       "description": "Remote YouTube manager en video marketing vacatures bij Onlinuum: kanaalbeheer, productie en creatorcampagnes. 40% omzetdeling. Solliciteer vandaag nog.",
       "menu": "Video marketing specialist",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1578,6 +1589,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1760,6 +1774,14 @@
       "social-media-audit-strategy": "Social media audit en strategie",
       "video-content-production": "Videoproductie"
     },
+    "experts": {
+      "shani-mor": "Shani Mor",
+      "anastasiya-antoniuk": "Anastasiya Antoniuk",
+      "robmar-macallums": "Robmar Macallums",
+      "halil-ibrahim-canbay": "Halil İbrahim Canbay",
+      "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
+      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
+    },
     "solutions": {
       "digital-marketing-consulting": "Online marketing advies",
       "outsource-digital-marketing": "Online marketing uitbesteden",
@@ -1778,9 +1800,6 @@
       "email": "E-mailmarketing",
       "orm": "ORM",
       "social-media": "Social media"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
     },
     "blog-posts": {
       "seo-packages-comparison": "SEO-pakketten vergeleken",

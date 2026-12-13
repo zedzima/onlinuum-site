@@ -10,7 +10,7 @@
       "icon": "automotive",
       "scope_count": 16,
       "service_count": 5,
-      "expert_count": 3,
+      "expert_count": 5,
       "case_count": 1,
       "solution_count": 6,
       "facets": {
@@ -43,6 +43,8 @@
           "youtube-creator-pilot"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
+          "anastasiya-antoniuk",
           "elena-grakovich",
           "vitali-bakun",
           "dima-gerko"
@@ -135,7 +137,7 @@
       "icon": "crypto",
       "scope_count": 14,
       "service_count": 9,
-      "expert_count": 1,
+      "expert_count": 2,
       "case_count": 1,
       "solution_count": 5,
       "facets": {
@@ -167,7 +169,8 @@
           "app-retention"
         ],
         "experts": [
-          "elena-grakovich"
+          "elena-grakovich",
+          "dmitriy-razakhatsky"
         ],
         "cases": [
           "crypto-content-marketing"
@@ -224,7 +227,7 @@
       "icon": "ecommerce",
       "scope_count": 24,
       "service_count": 11,
-      "expert_count": 4,
+      "expert_count": 8,
       "case_count": 1,
       "solution_count": 6,
       "facets": {
@@ -266,10 +269,14 @@
           "youtube-creator-pilot"
         ],
         "experts": [
+          "anastasiya-antoniuk",
           "elena-grakovich",
           "dima-gerko",
           "vitali-bakun",
-          "alaaddin-saracyakupoglu"
+          "dmitriy-razakhatsky",
+          "alaaddin-saracyakupoglu",
+          "halil-ibrahim-canbay",
+          "shani-mor"
         ],
         "cases": [
           "alvadi"
@@ -379,7 +386,7 @@
       "icon": "fintech",
       "scope_count": 20,
       "service_count": 7,
-      "expert_count": 3,
+      "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
       "facets": {
@@ -417,9 +424,11 @@
           "youtube-ads"
         ],
         "experts": [
+          "anastasiya-antoniuk",
           "elena-grakovich",
           "vitali-bakun",
-          "dima-gerko"
+          "dima-gerko",
+          "dmitriy-razakhatsky"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -518,7 +527,7 @@
       "icon": "manufacturing",
       "scope_count": 11,
       "service_count": 3,
-      "expert_count": 3,
+      "expert_count": 6,
       "case_count": 0,
       "solution_count": 6,
       "facets": {
@@ -546,9 +555,12 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
+          "anastasiya-antoniuk",
           "elena-grakovich",
           "vitali-bakun",
-          "dima-gerko"
+          "dima-gerko",
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -640,7 +652,7 @@
       "icon": "monitor",
       "scope_count": 23,
       "service_count": 10,
-      "expert_count": 4,
+      "expert_count": 6,
       "case_count": 2,
       "solution_count": 6,
       "facets": {
@@ -682,8 +694,10 @@
         ],
         "experts": [
           "elena-grakovich",
+          "anastasiya-antoniuk",
           "dima-gerko",
           "vitali-bakun",
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "cases": [
@@ -825,10 +839,14 @@
       "social-media-audit-strategy": "Social-Media-Audit und -Strategie"
     },
     "experts": {
+      "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
+      "anastasiya-antoniuk": "Anastasiya Antoniuk",
       "elena-grakovich": "Elena Grakovich",
       "vitali-bakun": "Vitali Bakun",
       "dima-gerko": "Dima Gerko",
-      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
+      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu",
+      "halil-ibrahim-canbay": "Halil İbrahim Canbay",
+      "shani-mor": "Shani Mor"
     },
     "cases": {
       "alvadi": "ALVADI",

@@ -137,7 +137,7 @@
       "description": "OnlinuumのASO担当募集。アプリストア最適化を担当し、レベニューシェア40%、複数言語の案件に関われるフルリモートのポジションです。",
       "menu": "ASO担当",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -186,6 +186,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -369,7 +372,7 @@
       "description": "OnlinuumのWebライター・コピーライター募集。11言語のネイティブが記事とコピーを担当し、売上の40%を受け取るフルリモートの業務委託です。",
       "menu": "Webライター",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -427,6 +430,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1083,7 +1090,7 @@
       "description": "Onlinuumの広告運用担当募集。6つの優先市場でリスティング広告、ショッピング広告、YouTube広告を担当するフルリモートの業務委託です。",
       "menu": "広告運用担当",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1131,6 +1138,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1214,7 +1224,7 @@
       "description": "OnlinuumのSEO担当募集。テクニカル診断と内部対策を任され、レベニューシェア40%を受け取るフルリモートの業務委託です。",
       "menu": "SEO担当",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1263,6 +1273,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1521,7 +1532,7 @@
       "description": "OnlinuumのYouTube運用・動画マーケティング募集。チャンネル運用、制作、クリエイター施策を担い、売上の40%を受け取るフルリモートの業務委託です。",
       "menu": "動画マーケティング担当",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1578,6 +1589,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1760,6 +1774,14 @@
       "social-media-audit-strategy": "SNS診断・戦略",
       "video-content-production": "動画制作"
     },
+    "experts": {
+      "shani-mor": "シャニ・モル",
+      "anastasiya-antoniuk": "アナスタシヤ・アントニュク",
+      "robmar-macallums": "ロブマー・マカラムス",
+      "halil-ibrahim-canbay": "ハリル・イブラヒム・ジャンバイ",
+      "dmitriy-razakhatsky": "ドミトリー・ラサハツキー",
+      "alaaddin-saracyakupoglu": "アラアッディン・サラジュヤクプオール"
+    },
     "solutions": {
       "digital-marketing-consulting": "マーケティングコンサルティング",
       "outsource-digital-marketing": "マーケティングの外注",
@@ -1778,9 +1800,6 @@
       "email": "メールマーケティング",
       "orm": "風評被害対策",
       "social-media": "SNS運用代行"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "アラアッディン・サラジュヤクプオール"
     },
     "blog-posts": {
       "seo-packages-comparison": "SEO対策の費用比較",

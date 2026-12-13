@@ -137,7 +137,7 @@
       "description": "Empleo de ASO manager en remoto en Onlinuum: asume la optimización en tiendas de apps, quédate el 40 % de los ingresos y trabaja en varios idiomas.",
       "menu": "ASO manager",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -186,6 +186,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -369,7 +372,7 @@
       "description": "Empleo copywriter y de redactor en remoto para nativos de 11 idiomas: artículos, textos web y transcreación. 40 % de los ingresos. Inscríbete hoy.",
       "menu": "Redactor de contenidos",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -427,6 +430,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1083,7 +1090,7 @@
       "description": "Trabajo SEM en remoto en Onlinuum: asume búsqueda de pago, Shopping y YouTube Ads en 6 mercados prioritarios. Envía hoy tu candidatura.",
       "menu": "Especialista SEM",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1131,6 +1138,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1214,7 +1224,7 @@
       "description": "Trabajo SEO en remoto en Onlinuum: asume auditorías técnicas y ejecución on-page y quédate el 40 % de los ingresos. Envía hoy tu candidatura.",
       "menu": "Especialista SEO",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1263,6 +1273,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1521,7 +1532,7 @@
       "description": "Empleo de YouTube manager y marketing de vídeo en remoto: gestión de canales, producción y campañas con creadores. 40 % de los ingresos. Inscríbete hoy.",
       "menu": "Especialista en marketing de vídeo",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1578,6 +1589,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1760,6 +1774,14 @@
       "social-media-audit-strategy": "Auditoría y estrategia de redes sociales",
       "video-content-production": "Producción de vídeo"
     },
+    "experts": {
+      "shani-mor": "Shani Mor",
+      "anastasiya-antoniuk": "Anastasiya Antoniuk",
+      "robmar-macallums": "Robmar Macallums",
+      "halil-ibrahim-canbay": "Halil İbrahim Canbay",
+      "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
+      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
+    },
     "solutions": {
       "digital-marketing-consulting": "Consultoría de marketing digital",
       "outsource-digital-marketing": "Outsourcing de marketing",
@@ -1778,9 +1800,6 @@
       "email": "Email marketing",
       "orm": "Reputación online",
       "social-media": "Redes sociales"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
     },
     "blog-posts": {
       "seo-packages-comparison": "Comparativa de paquetes SEO",

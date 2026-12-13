@@ -137,7 +137,7 @@
       "description": "Lavoro ASO da remoto in Onlinuum: gestisci l'ottimizzazione delle schede negli app store, tieni il 40% dei ricavi, lavori su più lingue. Candidati oggi.",
       "menu": "Specialista ASO",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -186,6 +186,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -369,7 +372,7 @@
       "description": "Lavoro copywriter e content writer da remoto, per madrelingua in 11 lingue: articoli, testi web, transcreation. 40% dei ricavi. Candidati oggi.",
       "menu": "Content writer",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -427,6 +430,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1083,7 +1090,7 @@
       "description": "Lavoro PPC da remoto in Onlinuum: gestisci search a pagamento, Shopping e YouTube Ads su 6 mercati prioritari. Candidati oggi.",
       "menu": "Google Ads specialist",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1131,6 +1138,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1214,7 +1224,7 @@
       "description": "Lavoro SEO da remoto in Onlinuum: gestisci audit tecnici ed esecuzione on-page e tieni il 40% dei ricavi che generi. Candidati oggi.",
       "menu": "Esperto SEO",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1263,6 +1273,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1521,7 +1532,7 @@
       "description": "Lavoro YouTube da remoto in Onlinuum: gestione di canali, produzione video e collaborazioni con creator. 40% dei ricavi. Candidati oggi.",
       "menu": "Specialista video marketing",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1578,6 +1589,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1760,6 +1774,14 @@
       "social-media-audit-strategy": "Audit e strategia social media",
       "video-content-production": "Produzione di contenuti video"
     },
+    "experts": {
+      "shani-mor": "Shani Mor",
+      "anastasiya-antoniuk": "Anastasiya Antoniuk",
+      "robmar-macallums": "Robmar Macallums",
+      "halil-ibrahim-canbay": "Halil İbrahim Canbay",
+      "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
+      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
+    },
     "solutions": {
       "digital-marketing-consulting": "Consulenza marketing",
       "outsource-digital-marketing": "Outsourcing del marketing",
@@ -1778,9 +1800,6 @@
       "email": "Email marketing",
       "orm": "Web reputation",
       "social-media": "Social media"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
     },
     "blog-posts": {
       "seo-packages-comparison": "Prezzi SEO a confronto",

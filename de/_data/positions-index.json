@@ -138,7 +138,7 @@
       "description": "Remote ASO Manager Jobs bei Onlinuum: App-Store-Optimierung verantworten, 40 % Umsatzbeteiligung behalten, in mehreren Sprachen arbeiten.",
       "menu": "ASO Manager",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -187,6 +187,9 @@
           "app-retention",
           "google-app-campaigns",
           "paid-social-for-apps"
+        ],
+        "experts": [
+          "shani-mor"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -372,7 +375,7 @@
       "description": "Remote Copywriter und Content Writer Jobs für Muttersprachler in 11 Sprachen: Artikel, Webtexte, Transcreation. 40 % Umsatzbeteiligung. Jetzt bewerben.",
       "menu": "Copywriter",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -430,6 +433,10 @@
           "content-writing",
           "copywriting",
           "content-strategy"
+        ],
+        "experts": [
+          "anastasiya-antoniuk",
+          "robmar-macallums"
         ],
         "solutions": [
           "multilingual-seo",
@@ -1091,7 +1098,7 @@
       "description": "Remote SEA Manager Jobs bei Onlinuum: bezahlte Suche, Shopping und YouTube Ads in 6 Prioritätsmärkten verantworten. Jetzt bewerben.",
       "menu": "SEA Manager",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1139,6 +1146,9 @@
           "youtube-ads",
           "local-services-ads",
           "telegram-ads"
+        ],
+        "experts": [
+          "halil-ibrahim-canbay"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -1223,7 +1233,7 @@
       "description": "Remote SEO Jobs bei Onlinuum: technische Audits und On-Page-Umsetzung verantworten, 40 % Umsatzbeteiligung behalten. Jetzt bewerben.",
       "menu": "SEO Manager",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 2,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1272,6 +1282,7 @@
           "seo-audit"
         ],
         "experts": [
+          "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu"
         ],
         "solutions": [
@@ -1532,7 +1543,7 @@
       "description": "Remote YouTube Manager und Video Marketing Jobs bei Onlinuum: Kanalbetreuung, Produktion und Creator-Kampagnen. 40 % Umsatzbeteiligung. Jetzt bewerben.",
       "menu": "YouTube Manager",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1589,6 +1600,9 @@
           "video-content-production",
           "youtube-creator-pilot",
           "youtube-ads"
+        ],
+        "experts": [
+          "robmar-macallums"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1773,6 +1787,14 @@
       "social-media-audit-strategy": "Social-Media-Audit und -Strategie",
       "video-content-production": "Videoproduktion"
     },
+    "experts": {
+      "shani-mor": "Shani Mor",
+      "anastasiya-antoniuk": "Anastasiya Antoniuk",
+      "robmar-macallums": "Robmar Macallums",
+      "halil-ibrahim-canbay": "Halil İbrahim Canbay",
+      "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
+      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
+    },
     "solutions": {
       "digital-marketing-consulting": "Online-Marketing-Beratung",
       "outsource-digital-marketing": "Marketing-Outsourcing",
@@ -1791,9 +1813,6 @@
       "email": "E-Mail-Marketing",
       "orm": "Reputationsmanagement",
       "social-media": "Social Media Betreuung"
-    },
-    "experts": {
-      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
     },
     "blog-posts": {
       "seo-packages-comparison": "SEO-Pakete im Vergleich",
