@@ -53,6 +53,12 @@
         return '$' + Math.round(value || 0).toLocaleString('en-US');
     }
 
+    // Root-absolute in-language URL for a site path ('services/' -> '/ru/services/').
+    // Resolved against <base href> once here, so the markup carries no relative links.
+    function siteUrl(path) {
+        return new URL(path, document.baseURI).pathname;
+    }
+
     function escapeHtml(value) {
         return String(value == null ? '' : value)
             .replace(/&/g, '&amp;')
@@ -1105,7 +1111,7 @@
             cartPage.innerHTML = '<div class="cart-page-empty">' +
                 '<p>' + cmsT('cart_page_empty', 'Your cart is empty') + '</p>' +
                 '<div class="cart-actions" style="justify-content:center;">' +
-                    '<a href="services/" class="btn btn-primary">' + cmsT('cart_browse_services', 'Browse Services') + '</a>' +
+                    '<a href="' + siteUrl('services/') + '" class="btn btn-primary">' + cmsT('cart_browse_services', 'Browse Services') + '</a>' +
                     (cart._backup ? '<button class="btn btn-secondary" id="cartRestore">' + cmsT('cart_restore_cart', 'Restore Cart') + '</button>' : '') +
                 '</div>' +
             '</div>';
@@ -1251,7 +1257,7 @@
                 '</div>' +
                 '<label class="widget-checkbox legal-checkbox cart-legal-checkbox">' +
                     '<input type="checkbox" id="cartLegalAck" aria-describedby="cartLegalAckError" data-error="' + cmsT('cart_legal_error', 'Please confirm the Terms and Privacy Policy before sending your request.') + '" />' +
-                    '<span class="legal-consent-copy">' + cmsT('cart_legal_agree', 'I have read and agree to the') + ' <a href="terms/" class="legal-consent-link">' + cmsT('cart_terms_of_service', 'Terms of Service') + '</a> ' + cmsT('cart_and', 'and') + ' <a href="privacy/" class="legal-consent-link">' + cmsT('cart_privacy_policy', 'Privacy Policy') + '</a>.</span>' +
+                    '<span class="legal-consent-copy">' + cmsT('cart_legal_agree', 'I have read and agree to the') + ' <a href="' + siteUrl('terms/') + '" class="legal-consent-link">' + cmsT('cart_terms_of_service', 'Terms of Service') + '</a> ' + cmsT('cart_and', 'and') + ' <a href="' + siteUrl('privacy/') + '" class="legal-consent-link">' + cmsT('cart_privacy_policy', 'Privacy Policy') + '</a>.</span>' +
                 '</label>' +
                 '<p class="cart-field-error" id="cartLegalAckError" aria-live="polite"></p>' +
                 '<div class="cart-actions">' +
@@ -1298,7 +1304,7 @@
                 '<h3>' + cmsT('cart_request_sent', 'Request Sent!') + '</h3>' +
                 '<p>' + cmsT('cart_success_message', 'We\'ll review your order and get back to you within 24 hours.') + '</p>' +
                 '<div class="cart-actions">' +
-                    '<a href="services/" class="btn btn-primary">' + cmsT('cart_continue_shopping', 'Continue Shopping') + '</a>' +
+                    '<a href="' + siteUrl('services/') + '" class="btn btn-primary">' + cmsT('cart_continue_shopping', 'Continue Shopping') + '</a>' +
                 '</div>' +
             '</div>';
         }
