@@ -69,8 +69,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -154,8 +156,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -238,8 +242,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -324,9 +330,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -413,8 +421,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -490,6 +500,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "croatian"
@@ -564,6 +575,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "croatian"
         ],
@@ -634,10 +646,12 @@
           "poland",
           "portugal",
           "spain",
+          "cyprus",
           "romania"
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "croatian"
@@ -709,6 +723,7 @@
           "france",
           "poland",
           "spain",
+          "cyprus",
           "indonesia",
           "malaysia",
           "romania",
@@ -720,6 +735,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "arabic",
           "indonesian",
@@ -804,8 +820,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -870,6 +888,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "indonesian"
         ],
@@ -927,6 +946,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -956,9 +976,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "dutch",
           "greek",
           "indonesian",
@@ -1020,7 +1042,8 @@
           "france"
         ],
         "languages": [
-          "english"
+          "english",
+          "french"
         ],
         "positions": [
           "ppc-specialist"
@@ -1055,7 +1078,8 @@
           "outsource-digital-marketing"
         ],
         "services": [
-          "app-user-acquisition"
+          "app-user-acquisition",
+          "paid-social"
         ],
         "industries": [
           "saas",
@@ -1097,9 +1121,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "japanese",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -1159,6 +1185,7 @@
           "france",
           "poland",
           "spain",
+          "cyprus",
           "indonesia",
           "malaysia",
           "romania",
@@ -1170,6 +1197,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "arabic",
           "indonesian",
@@ -1242,6 +1270,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
@@ -1326,6 +1355,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -1355,9 +1385,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -1420,10 +1452,12 @@
           "usa",
           "uk",
           "germany",
-          "france"
+          "france",
+          "cyprus"
         ],
         "languages": [
-          "english"
+          "english",
+          "french"
         ],
         "positions": [
           "social-media-manager"
@@ -1489,6 +1523,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -1518,9 +1553,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -1567,6 +1604,7 @@
           "outsource-digital-marketing"
         ],
         "services": [
+          "paid-social",
           "social-media"
         ],
         "industries": [
@@ -1741,6 +1779,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "indonesian"
         ],
@@ -1889,7 +1928,8 @@
       "social-media": "Sosyal Medya",
       "cro": "CRO",
       "email": "E-posta Pazarlama",
-      "ppc": "Performans Pazarlama"
+      "ppc": "Performans Pazarlama",
+      "paid-social": "Sosyal Medya Reklamları"
     },
     "industries": {
       "saas": "SaaS",
@@ -1934,6 +1974,7 @@
       "indonesia": "Endonezya",
       "slovakia": "Slovakya",
       "slovenia": "Slovenya",
+      "cyprus": "Kıbrıs",
       "romania": "Romanya",
       "malaysia": "Malezya",
       "thailand": "Tayland",
@@ -1941,8 +1982,10 @@
     },
     "languages": {
       "english": "İngilizce",
+      "french": "Fransızca",
       "spanish": "İspanyolca",
       "polish": "Lehçe",
+      "bulgarian": "Bulgarca",
       "dutch": "Felemenkçe",
       "greek": "Yunanca",
       "italian": "İtalyanca",

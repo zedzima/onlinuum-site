@@ -55,7 +55,8 @@
           "usa"
         ],
         "languages": [
-          "english"
+          "english",
+          "turkish"
         ],
         "positions": [
           "seo-expert"
@@ -163,6 +164,7 @@
         "languages": [
           "english",
           "dutch",
+          "french",
           "german",
           "greek",
           "italian",
@@ -416,6 +418,7 @@
           "german",
           "spanish",
           "dutch",
+          "french",
           "greek",
           "italian",
           "polish",
@@ -503,7 +506,8 @@
           "seo",
           "ppc",
           "cro",
-          "email"
+          "email",
+          "paid-social"
         ],
         "industries": [
           "ecommerce",
@@ -542,6 +546,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "polish",
           "dutch",
           "german",
@@ -589,6 +594,7 @@
         ],
         "services": [
           "cro",
+          "paid-social",
           "ppc"
         ],
         "industries": [
@@ -601,7 +607,8 @@
           "romania"
         ],
         "languages": [
-          "english"
+          "english",
+          "turkish"
         ],
         "positions": [
           "ppc-specialist"
@@ -715,6 +722,7 @@
         "languages": [
           "arabic",
           "english",
+          "french",
           "german",
           "hebrew",
           "italian",
@@ -786,6 +794,7 @@
         ],
         "services": [
           "marketplace-management",
+          "paid-social",
           "ppc"
         ],
         "industries": [
@@ -825,6 +834,7 @@
         "languages": [
           "english",
           "dutch",
+          "french",
           "german",
           "greek",
           "italian",
@@ -886,6 +896,7 @@
       "app-user-acquisition": "User Acquisition für Apps",
       "cro": "Conversion-Optimierung",
       "email": "E-Mail-Marketing",
+      "paid-social": "Social-Media-Werbung",
       "social-media": "Social Media Betreuung",
       "marketplace-management": "Marketplace-Management"
     },
@@ -931,7 +942,9 @@
     },
     "languages": {
       "english": "Englisch",
+      "turkish": "Türkisch",
       "dutch": "Niederländisch",
+      "french": "Französisch",
       "german": "Deutsch",
       "greek": "Griechisch",
       "italian": "Italienisch",

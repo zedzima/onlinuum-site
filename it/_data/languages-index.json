@@ -15,7 +15,7 @@
       "market_country_count": 16,
       "official_countries_count": 16,
       "scope_count": 7,
-      "service_count": 8,
+      "service_count": 9,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 6,
@@ -55,6 +55,7 @@
           "email",
           "marketplace-management",
           "orm",
+          "paid-social",
           "ppc",
           "seo",
           "social-media"
@@ -85,6 +86,86 @@
       }
     },
     {
+      "slug": "bulgarian",
+      "url": "/languages/bulgarian",
+      "title": "Traduzioni in bulgaro, SEO e testi in bulgaro",
+      "description": "Traduzioni in bulgaro, localizzazione, SEO e testi pubblicitari scritti in cirillico da specialisti madrelingua. Scopri i pacchetti a prezzo fisso.",
+      "menu": "Bulgaro",
+      "featured": false,
+      "flag": "",
+      "code": "BG",
+      "native_speakers_l1": "6.78M",
+      "market_speakers_display": "6.78M",
+      "market_speakers_est": 6782660,
+      "market_country_count": 1,
+      "official_countries_count": 1,
+      "scope_count": 10,
+      "service_count": 12,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "community-marketing",
+          "brand-marketing",
+          "app-marketing"
+        ],
+        "scopes": [
+          "technical-seo",
+          "local-seo",
+          "seo-research",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "app-store-cro",
+          "app-retention"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "social-media",
+          "aso",
+          "orm",
+          "paid-social",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "fintech",
+          "manufacturing",
+          "saas"
+        ],
+        "countries": [
+          "bulgaria",
+          "eu"
+        ],
+        "positions": [
+          "seo-expert"
+        ]
+      }
+    },
+    {
       "slug": "croatian",
       "url": "/languages/croatian",
       "title": "Testi in Croato: Traduzione di Marketing e Localizzazione",
@@ -99,7 +180,7 @@
       "market_country_count": 3,
       "official_countries_count": 3,
       "scope_count": 5,
-      "service_count": 8,
+      "service_count": 9,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -136,6 +217,7 @@
           "marketplace-management",
           "social-media",
           "orm",
+          "paid-social",
           "seo",
           "ppc"
         ],
@@ -170,7 +252,7 @@
       "market_country_count": 3,
       "official_countries_count": 3,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 4,
       "case_count": 0,
       "solution_count": 6,
@@ -220,6 +302,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -268,7 +351,7 @@
       "market_country_count": 69,
       "official_countries_count": 69,
       "scope_count": 25,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 9,
       "case_count": 4,
       "solution_count": 6,
@@ -344,6 +427,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -386,6 +470,7 @@
           "bulgaria",
           "slovakia",
           "slovenia",
+          "cyprus",
           "estonia",
           "malta",
           "luxembourg",
@@ -414,6 +499,133 @@
       }
     },
     {
+      "slug": "french",
+      "url": "/languages/french",
+      "title": "Testi in francese e marketing con madrelingua",
+      "description": "Testi in francese e marketing per chi entra in Francia e nei paesi francofoni: esperti madrelingua francesi, servizi a catalogo. Scopri i servizi.",
+      "menu": "Francese",
+      "featured": false,
+      "flag": "",
+      "code": "FR",
+      "native_speakers_l1": "267M",
+      "market_speakers_display": "267M",
+      "market_speakers_est": 267016456,
+      "market_country_count": 25,
+      "official_countries_count": 25,
+      "scope_count": 20,
+      "service_count": 9,
+      "expert_count": 5,
+      "case_count": 1,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "community-marketing",
+          "product-marketing",
+          "brand-marketing",
+          "performance-marketing",
+          "app-marketing"
+        ],
+        "scopes": [
+          "technical-seo",
+          "local-seo",
+          "seo-research",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "app-store-cro",
+          "app-retention",
+          "content-strategy",
+          "content-writing",
+          "copywriting",
+          "google-ads-search",
+          "google-shopping",
+          "local-services-ads",
+          "ppc-audit",
+          "seo-audit",
+          "social-media-audit-strategy",
+          "youtube-ads"
+        ],
+        "experts": [
+          "elena-grakovich",
+          "anastasiya-antoniuk",
+          "vitali-bakun",
+          "dmitriy-razakhatsky",
+          "shani-mor"
+        ],
+        "cases": [
+          "crypto-content-marketing"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "marketplace-management",
+          "orm",
+          "paid-social",
+          "aso",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "automotive",
+          "manufacturing",
+          "fintech",
+          "crypto"
+        ],
+        "countries": [
+          "france",
+          "germany",
+          "italy",
+          "uk",
+          "canada",
+          "belgium",
+          "switzerland",
+          "netherlands",
+          "romania",
+          "portugal",
+          "austria",
+          "greece",
+          "ireland",
+          "luxembourg",
+          "cyprus",
+          "malta",
+          "eu"
+        ],
+        "blog-posts": [
+          "how-ai-chooses-sources",
+          "seo-packages-comparison",
+          "why-seo-matters-in-2026"
+        ],
+        "positions": [
+          "seo-expert",
+          "affiliate-marketing-manager",
+          "aso-specialist",
+          "business-development-manager",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "marketing-consultant",
+          "orm-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
+        ]
+      }
+    },
+    {
       "slug": "greek",
       "url": "/languages/greek",
       "title": "Testi in greco e marketing con madrelingua",
@@ -428,7 +640,7 @@
       "market_country_count": 2,
       "official_countries_count": 2,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 4,
       "case_count": 0,
       "solution_count": 6,
@@ -478,6 +690,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -492,6 +705,7 @@
         ],
         "countries": [
           "greece",
+          "cyprus",
           "eu"
         ],
         "positions": [
@@ -553,7 +767,7 @@
       "market_country_count": 2,
       "official_countries_count": 2,
       "scope_count": 7,
-      "service_count": 8,
+      "service_count": 9,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -590,6 +804,7 @@
           "email",
           "marketplace-management",
           "orm",
+          "paid-social",
           "social-media",
           "seo",
           "ppc"
@@ -625,7 +840,7 @@
       "market_country_count": 9,
       "official_countries_count": 9,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -676,6 +891,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -909,7 +1125,7 @@
       "market_country_count": 2,
       "official_countries_count": 2,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -953,6 +1169,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -990,7 +1207,7 @@
       "market_country_count": 24,
       "official_countries_count": 24,
       "scope_count": 18,
-      "service_count": 6,
+      "service_count": 7,
       "expert_count": 6,
       "case_count": 1,
       "solution_count": 6,
@@ -1047,6 +1264,7 @@
         "services": [
           "content",
           "aso",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1106,7 +1324,7 @@
       "market_country_count": 3,
       "official_countries_count": 3,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -1157,6 +1375,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1196,7 +1415,7 @@
       "market_country_count": 1,
       "official_countries_count": 1,
       "scope_count": 5,
-      "service_count": 7,
+      "service_count": 8,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -1230,6 +1449,7 @@
           "cro",
           "email",
           "marketplace-management",
+          "paid-social",
           "social-media",
           "seo",
           "ppc"
@@ -1244,6 +1464,88 @@
         ],
         "positions": [
           "seo-expert"
+        ]
+      }
+    },
+    {
+      "slug": "turkish",
+      "url": "/languages/turkish",
+      "title": "Testi in turco e marketing con madrelingua",
+      "description": "Testi in turco e marketing per chi entra in Turchia e nella diaspora turca: esperti madrelingua turchi, servizi a catalogo. Scopri i servizi.",
+      "menu": "Turco",
+      "featured": false,
+      "flag": "",
+      "code": "TR",
+      "native_speakers_l1": "81.7M",
+      "market_speakers_display": "81.7M",
+      "market_speakers_est": 81722730,
+      "market_country_count": 6,
+      "official_countries_count": 6,
+      "scope_count": 5,
+      "service_count": 8,
+      "expert_count": 2,
+      "case_count": 1,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "brand-marketing"
+        ],
+        "scopes": [
+          "technical-seo",
+          "local-seo",
+          "seo-research",
+          "google-ads-search",
+          "ppc-audit"
+        ],
+        "experts": [
+          "alaaddin-saracyakupoglu",
+          "halil-ibrahim-canbay"
+        ],
+        "cases": [
+          "crypto-content-marketing"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "orm",
+          "paid-social",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing",
+          "crypto"
+        ],
+        "countries": [
+          "germany",
+          "bulgaria",
+          "cyprus",
+          "netherlands",
+          "greece"
+        ],
+        "positions": [
+          "seo-expert",
+          "marketing-consultant"
         ]
       }
     }
@@ -1268,15 +1570,15 @@
       "seo-audit": "Audit SEO",
       "seo-research": "Ricerca SEO",
       "technical-seo": "SEO tecnica",
-      "content-writing": "Creazione contenuti",
-      "copywriting": "Copywriting di conversione",
-      "content-strategy": "Content strategy",
       "aso-optimization": "Ottimizzazione ASO",
       "apple-search-ads": "Apple Search Ads",
       "google-app-campaigns": "Gestione Google App Campaigns",
       "paid-social-for-apps": "Social a pagamento per le app",
       "app-store-cro": "CRO per App Store",
       "app-retention": "App retention",
+      "content-writing": "Creazione contenuti",
+      "copywriting": "Copywriting di conversione",
+      "content-strategy": "Content strategy",
       "google-shopping": "Google Shopping",
       "local-services-ads": "Annunci di servizi locali",
       "social-media-audit-strategy": "Audit e strategia social media",
@@ -1312,6 +1614,7 @@
       "email": "Email marketing",
       "marketplace-management": "Gestione marketplace",
       "orm": "Web reputation",
+      "paid-social": "Social ads",
       "ppc": "PPC",
       "seo": "SEO",
       "social-media": "Social media",
@@ -1330,9 +1633,10 @@
     "countries": {
       "israel": "Israele",
       "canada": "Canada",
+      "bulgaria": "Bulgaria",
+      "eu": "Unione Europea",
       "slovenia": "Slovenia",
       "austria": "Austria",
-      "eu": "Unione Europea",
       "netherlands": "Paesi Bassi",
       "germany": "Germania",
       "belgium": "Belgio",
@@ -1355,8 +1659,8 @@
       "finland": "Finlandia",
       "czechia": "Cechia",
       "portugal": "Portogallo",
-      "bulgaria": "Bulgaria",
       "slovakia": "Slovacchia",
+      "cyprus": "Cipro",
       "estonia": "Estonia",
       "malta": "Malta",
       "luxembourg": "Lussemburgo",

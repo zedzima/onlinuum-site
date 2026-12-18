@@ -103,6 +103,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
@@ -111,7 +112,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -136,7 +138,7 @@
       "featured": false,
       "icon": "crypto",
       "scope_count": 14,
-      "service_count": 9,
+      "service_count": 10,
       "expert_count": 2,
       "case_count": 1,
       "solution_count": 5,
@@ -187,6 +189,7 @@
           "content",
           "orm",
           "social-media",
+          "paid-social",
           "ppc",
           "email",
           "aso",
@@ -206,8 +209,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
-          "polish"
+          "polish",
+          "turkish"
         ],
         "positions": [
           "seo-expert",
@@ -226,7 +231,7 @@
       "featured": false,
       "icon": "ecommerce",
       "scope_count": 24,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 8,
       "case_count": 1,
       "solution_count": 6,
@@ -291,6 +296,7 @@
         ],
         "services": [
           "content",
+          "paid-social",
           "orm",
           "aso",
           "app-user-acquisition",
@@ -315,6 +321,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -344,9 +351,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -354,7 +363,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -385,7 +395,7 @@
       "featured": false,
       "icon": "fintech",
       "scope_count": 20,
-      "service_count": 7,
+      "service_count": 8,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -441,6 +451,7 @@
         "services": [
           "content",
           "orm",
+          "paid-social",
           "aso",
           "app-user-acquisition",
           "app-conversion-retention",
@@ -460,6 +471,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -488,16 +500,19 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
           "indonesian",
           "italian",
           "slovak",
-          "swedish"
+          "swedish",
+          "turkish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -616,15 +631,18 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
           "indonesian",
           "italian",
           "slovak",
-          "swedish"
+          "swedish",
+          "turkish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -650,7 +668,7 @@
       "featured": false,
       "icon": "monitor",
       "scope_count": 23,
-      "service_count": 10,
+      "service_count": 11,
       "expert_count": 6,
       "case_count": 2,
       "solution_count": 6,
@@ -713,6 +731,7 @@
         ],
         "services": [
           "content",
+          "paid-social",
           "orm",
           "aso",
           "app-user-acquisition",
@@ -736,6 +755,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -765,9 +785,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -775,7 +797,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -867,6 +890,7 @@
       "orm": "ORM",
       "seo": "سيو SEO",
       "ppc": "PPC",
+      "paid-social": "الإعلانات الاجتماعية الممولة",
       "email": "التسويق عبر البريد الإلكتروني",
       "aso": "تحسين متجر التطبيقات ASO",
       "app-user-acquisition": "اكتساب مستخدمي التطبيقات",
@@ -908,6 +932,7 @@
       "thailand": "تايلاند",
       "uae": "الإمارات",
       "luxembourg": "لوكسمبورغ",
+      "cyprus": "قبرص",
       "finland": "فنلندا",
       "indonesia": "إندونيسيا",
       "malaysia": "ماليزيا",
@@ -916,6 +941,7 @@
     },
     "languages": {
       "english": "الإنجليزية",
+      "french": "الفرنسية",
       "spanish": "الإسبانية",
       "polish": "البولندية",
       "arabic": "العربية",
@@ -925,6 +951,8 @@
       "slovak": "السلوفاكية",
       "swedish": "السويدية",
       "thai": "التايلاندية",
+      "turkish": "التركية",
+      "bulgarian": "البلغارية",
       "croatian": "الكرواتية",
       "indonesian": "الإندونيسية"
     },

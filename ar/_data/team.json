@@ -55,7 +55,8 @@
           "usa"
         ],
         "languages": [
-          "english"
+          "english",
+          "turkish"
         ],
         "positions": [
           "seo-expert"
@@ -163,6 +164,7 @@
         "languages": [
           "english",
           "dutch",
+          "french",
           "greek",
           "italian",
           "polish",
@@ -416,6 +418,7 @@
           "english",
           "spanish",
           "dutch",
+          "french",
           "greek",
           "italian",
           "polish",
@@ -503,7 +506,8 @@
           "seo",
           "ppc",
           "cro",
-          "email"
+          "email",
+          "paid-social"
         ],
         "industries": [
           "ecommerce",
@@ -542,6 +546,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "polish",
           "dutch",
           "greek",
@@ -588,6 +593,7 @@
         ],
         "services": [
           "cro",
+          "paid-social",
           "ppc"
         ],
         "industries": [
@@ -600,7 +606,8 @@
           "romania"
         ],
         "languages": [
-          "english"
+          "english",
+          "turkish"
         ],
         "positions": [
           "ppc-specialist"
@@ -714,6 +721,7 @@
         "languages": [
           "arabic",
           "english",
+          "french",
           "hebrew",
           "italian",
           "japanese",
@@ -784,6 +792,7 @@
         ],
         "services": [
           "marketplace-management",
+          "paid-social",
           "ppc"
         ],
         "industries": [
@@ -823,6 +832,7 @@
         "languages": [
           "english",
           "dutch",
+          "french",
           "greek",
           "italian",
           "spanish",
@@ -883,6 +893,7 @@
       "app-user-acquisition": "اكتساب مستخدمي التطبيقات",
       "cro": "تحسين معدل التحويل",
       "email": "التسويق عبر البريد الإلكتروني",
+      "paid-social": "الإعلانات الاجتماعية الممولة",
       "social-media": "وسائل التواصل الاجتماعي",
       "marketplace-management": "إدارة منصات البيع"
     },
@@ -929,7 +940,9 @@
     },
     "languages": {
       "english": "الإنجليزية",
+      "turkish": "التركية",
       "dutch": "الهولندية",
+      "french": "الفرنسية",
       "greek": "اليونانية",
       "italian": "الإيطالية",
       "polish": "البولندية",

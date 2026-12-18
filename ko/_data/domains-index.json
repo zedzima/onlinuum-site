@@ -81,8 +81,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -160,6 +162,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -188,9 +191,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -198,7 +203,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "positions": [
           "business-development-manager",
@@ -300,8 +306,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -375,6 +383,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -404,8 +413,10 @@
         "languages": [
           "english",
           "spanish",
+          "french",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -413,7 +424,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "positions": [
           "affiliate-marketing-manager",
@@ -466,6 +478,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -495,6 +508,7 @@
         "languages": [
           "english",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -502,7 +516,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "positions": [
           "email-marketing-specialist"
@@ -517,7 +532,7 @@
       "menu": "퍼포먼스 마케팅",
       "featured": true,
       "icon": "target",
-      "service_count": 4,
+      "service_count": 5,
       "scope_count": 8,
       "solution_count": 4,
       "case_count": 2,
@@ -552,6 +567,7 @@
         "services": [
           "marketplace-management",
           "cro",
+          "paid-social",
           "ppc",
           "app-user-acquisition"
         ],
@@ -574,6 +590,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -602,8 +619,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -611,7 +630,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "positions": [
           "affiliate-marketing-manager",
@@ -682,6 +702,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -710,9 +731,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -720,7 +743,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "positions": [
           "content-writer",
@@ -802,6 +826,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -830,9 +855,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -840,7 +867,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -924,6 +952,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -952,9 +981,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -962,7 +993,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -1034,6 +1066,7 @@
       "email": "이메일 마케팅",
       "cro": "CRO",
       "marketplace-management": "마켓플레이스 운영",
+      "paid-social": "SNS 광고",
       "ppc": "검색광고",
       "seo": "SEO 대행"
     },
@@ -1079,6 +1112,7 @@
       "sweden": "스웨덴",
       "switzerland": "스위스",
       "taiwan": "대만",
+      "cyprus": "키프로스",
       "malaysia": "말레이시아",
       "romania": "루마니아",
       "slovenia": "슬로베니아",
@@ -1086,8 +1120,10 @@
     },
     "languages": {
       "english": "영어",
+      "french": "프랑스어",
       "spanish": "스페인어",
       "polish": "폴란드어",
+      "bulgarian": "불가리아어",
       "dutch": "네덜란드어",
       "greek": "그리스어",
       "italian": "이탈리아어",
@@ -1096,7 +1132,8 @@
       "arabic": "아랍어",
       "croatian": "크로아티아어",
       "indonesian": "인도네시아어",
-      "thai": "태국어"
+      "thai": "태국어",
+      "turkish": "튀르키예어"
     },
     "positions": {
       "aso-specialist": "ASO 전문가",

@@ -75,6 +75,7 @@
         "languages": [
           "german",
           "english",
+          "french",
           "italian",
           "croatian"
         ],
@@ -108,7 +109,7 @@
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -159,6 +160,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -174,6 +176,7 @@
         "languages": [
           "english",
           "dutch",
+          "french",
           "german"
         ],
         "positions": [
@@ -202,7 +205,7 @@
       "dominant_language_name": "Bulgarisch",
       "dominant_language_code": "bg",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 6,
@@ -249,6 +252,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -262,7 +266,9 @@
           "automotive"
         ],
         "languages": [
+          "bulgarian",
           "english",
+          "turkish",
           "german"
         ],
         "positions": [
@@ -285,7 +291,7 @@
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
       "scope_count": 13,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -339,6 +345,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -353,6 +360,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "arabic",
           "italian",
@@ -378,7 +386,7 @@
       "dominant_language_name": "Chinesisch",
       "dominant_language_code": "zh",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -429,6 +437,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -447,6 +456,79 @@
       }
     },
     {
+      "slug": "cyprus",
+      "url": "/countries/cyprus",
+      "title": "Online-Marketing in Zypern für internationale Marken",
+      "description": "Online-Marketing in Zypern für Unternehmen auf dem Weg in einen EU-Markt mit 1,3 Mio. Menschen: Module zum Festpreis, Englisch oder Griechisch, kein Büro.",
+      "menu": "Zypern",
+      "featured": false,
+      "flag": "🇨🇾",
+      "population_total": "1.32M",
+      "population_total_raw": 1320530,
+      "official_languages_count": 4,
+      "significant_languages_count": 4,
+      "dominant_language_name": "Griechisch",
+      "dominant_language_code": "el",
+      "scope_count": 7,
+      "service_count": 8,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "brand-marketing"
+        ],
+        "scopes": [
+          "technical-seo",
+          "local-seo",
+          "seo-research",
+          "google-ads-search",
+          "ppc-audit",
+          "copywriting",
+          "social-media-audit-strategy"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "orm",
+          "paid-social",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech"
+        ],
+        "languages": [
+          "greek",
+          "english",
+          "turkish",
+          "french"
+        ],
+        "positions": [
+          "seo-expert",
+          "social-media-manager"
+        ]
+      }
+    },
+    {
       "slug": "czechia",
       "url": "/countries/czechia",
       "title": "Marketing Agentur Tschechien für internationale Marken",
@@ -461,7 +543,7 @@
       "dominant_language_name": "Tschechisch",
       "dominant_language_code": "cs",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -512,6 +594,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -549,7 +632,7 @@
       "dominant_language_name": "Dänisch",
       "dominant_language_code": "da",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -593,6 +676,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -630,7 +714,7 @@
       "dominant_language_name": "Estnisch",
       "dominant_language_code": "et",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 0,
       "case_count": 1,
       "solution_count": 6,
@@ -677,6 +761,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -712,7 +797,7 @@
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 6,
       "case_count": 2,
       "solution_count": 6,
@@ -768,6 +853,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -784,12 +870,14 @@
         "languages": [
           "english",
           "german",
+          "french",
           "italian",
           "spanish",
           "polish",
           "dutch",
           "swedish",
           "greek",
+          "bulgarian",
           "slovak",
           "croatian"
         ],
@@ -816,7 +904,7 @@
       "dominant_language_name": "Finnisch",
       "dominant_language_code": "fi",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -860,6 +948,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -896,7 +985,7 @@
       "dominant_language_name": "Französisch",
       "dominant_language_code": "fr",
       "scope_count": 20,
-      "service_count": 7,
+      "service_count": 8,
       "expert_count": 5,
       "case_count": 1,
       "solution_count": 6,
@@ -954,6 +1043,7 @@
         "services": [
           "content",
           "marketplace-management",
+          "paid-social",
           "aso",
           "app-user-acquisition",
           "app-conversion-retention",
@@ -968,6 +1058,7 @@
           "fintech"
         ],
         "languages": [
+          "french",
           "english",
           "spanish",
           "german",
@@ -1005,7 +1096,7 @@
       "dominant_language_name": "Deutsch",
       "dominant_language_code": "de",
       "scope_count": 25,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 6,
       "case_count": 1,
       "solution_count": 6,
@@ -1075,6 +1166,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1091,9 +1183,11 @@
         "languages": [
           "german",
           "english",
+          "french",
           "dutch",
           "italian",
-          "spanish"
+          "spanish",
+          "turkish"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -1131,7 +1225,7 @@
       "dominant_language_name": "Griechisch",
       "dominant_language_code": "el",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -1182,6 +1276,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1197,7 +1292,9 @@
         "languages": [
           "greek",
           "english",
-          "german"
+          "french",
+          "german",
+          "turkish"
         ],
         "positions": [
           "seo-expert"
@@ -1219,7 +1316,7 @@
       "dominant_language_name": "Indonesisch",
       "dominant_language_code": "id",
       "scope_count": 8,
-      "service_count": 10,
+      "service_count": 11,
       "expert_count": 2,
       "case_count": 0,
       "solution_count": 6,
@@ -1260,6 +1357,7 @@
         "services": [
           "seo",
           "ppc",
+          "paid-social",
           "content",
           "social-media",
           "marketplace-management",
@@ -1299,7 +1397,7 @@
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 6,
       "case_count": 1,
       "solution_count": 6,
@@ -1354,6 +1452,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1367,7 +1466,8 @@
           "manufacturing"
         ],
         "languages": [
-          "english"
+          "english",
+          "french"
         ],
         "positions": [
           "seo-expert"
@@ -1389,7 +1489,7 @@
       "dominant_language_name": "Hebräisch",
       "dominant_language_code": "he",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -1440,6 +1540,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1485,7 +1586,7 @@
       "dominant_language_name": "Italienisch",
       "dominant_language_code": "it",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -1536,6 +1637,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1551,6 +1653,7 @@
         "languages": [
           "italian",
           "english",
+          "french",
           "german"
         ],
         "positions": [
@@ -1581,7 +1684,7 @@
       "dominant_language_name": "Japanisch",
       "dominant_language_code": "ja",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -1632,6 +1735,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1674,7 +1778,7 @@
       "dominant_language_name": "Französisch",
       "dominant_language_code": "fr",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -1718,6 +1822,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1731,6 +1836,7 @@
           "manufacturing"
         ],
         "languages": [
+          "french",
           "german",
           "english"
         ],
@@ -1754,7 +1860,7 @@
       "dominant_language_name": "Malaiisch",
       "dominant_language_code": "ms",
       "scope_count": 7,
-      "service_count": 8,
+      "service_count": 9,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 6,
@@ -1794,6 +1900,7 @@
           "email",
           "marketplace-management",
           "orm",
+          "paid-social",
           "social-media",
           "seo",
           "ppc"
@@ -1828,7 +1935,7 @@
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -1872,6 +1979,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1885,7 +1993,8 @@
         ],
         "languages": [
           "english",
-          "italian"
+          "italian",
+          "french"
         ],
         "positions": [
           "seo-expert"
@@ -1907,7 +2016,7 @@
       "dominant_language_name": "Niederländisch",
       "dominant_language_code": "nl",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -1958,6 +2067,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1974,7 +2084,9 @@
           "dutch",
           "english",
           "german",
-          "indonesian"
+          "french",
+          "indonesian",
+          "turkish"
         ],
         "positions": [
           "seo-expert",
@@ -2004,7 +2116,7 @@
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -2055,6 +2167,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -2259,6 +2372,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish"
         ],
         "blog-posts": [
@@ -2293,7 +2407,7 @@
       "dominant_language_name": "Rumänisch",
       "dominant_language_code": "ro",
       "scope_count": 7,
-      "service_count": 7,
+      "service_count": 8,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 6,
@@ -2333,6 +2447,7 @@
           "email",
           "marketplace-management",
           "orm",
+          "paid-social",
           "seo",
           "ppc"
         ],
@@ -2345,6 +2460,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish"
         ],
         "positions": [
@@ -2367,7 +2483,7 @@
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
       "scope_count": 14,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -2422,6 +2538,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -2457,7 +2574,7 @@
       "dominant_language_name": "Slowakisch",
       "dominant_language_code": "sk",
       "scope_count": 7,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -2498,6 +2615,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -2535,7 +2653,7 @@
       "dominant_language_name": "Slowenisch",
       "dominant_language_code": "sl",
       "scope_count": 8,
-      "service_count": 8,
+      "service_count": 9,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -2574,6 +2692,7 @@
           "marketplace-management",
           "social-media",
           "orm",
+          "paid-social",
           "seo",
           "ppc"
         ],
@@ -2608,7 +2727,7 @@
       "dominant_language_name": "Koreanisch",
       "dominant_language_code": "ko",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -2659,6 +2778,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -2807,7 +2927,7 @@
       "dominant_language_name": "Schwedisch",
       "dominant_language_code": "sv",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -2858,6 +2978,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -2895,7 +3016,7 @@
       "dominant_language_name": "Deutsch",
       "dominant_language_code": "de",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -2946,6 +3067,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -2962,6 +3084,7 @@
         "languages": [
           "german",
           "english",
+          "french",
           "italian"
         ],
         "positions": [
@@ -2990,7 +3113,7 @@
       "dominant_language_name": "Chinesisch",
       "dominant_language_code": "zh",
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -3041,6 +3164,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -3073,7 +3197,7 @@
       "dominant_language_name": "Thailändisch",
       "dominant_language_code": "th",
       "scope_count": 7,
-      "service_count": 8,
+      "service_count": 9,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 6,
@@ -3114,6 +3238,7 @@
           "email",
           "marketplace-management",
           "orm",
+          "paid-social",
           "social-media",
           "seo",
           "ppc"
@@ -3151,7 +3276,7 @@
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
       "scope_count": 25,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 6,
       "case_count": 1,
       "solution_count": 6,
@@ -3221,6 +3346,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -3236,6 +3362,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "german",
           "spanish",
           "polish"
@@ -3268,7 +3395,7 @@
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
       "scope_count": 25,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 6,
       "case_count": 3,
       "solution_count": 6,
@@ -3340,6 +3467,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -3403,12 +3531,12 @@
       "video-content-production": "Videoproduktion",
       "youtube-channel-management": "YouTube-Kanalmanagement",
       "youtube-creator-pilot": "YouTube-Creator-Pilot",
-      "content-writing": "Texterstellung",
       "google-ads-search": "Google Ads Suchkampagnen",
-      "google-shopping": "Google Shopping Ads",
-      "local-services-ads": "Local Services Ads Betreuung",
       "ppc-audit": "Google Ads Audit",
       "social-media-audit-strategy": "Social-Media-Audit und -Strategie",
+      "content-writing": "Texterstellung",
+      "google-shopping": "Google Shopping Ads",
+      "local-services-ads": "Local Services Ads Betreuung",
       "youtube-ads": "YouTube-Werbung",
       "telegram-ads": "Telegram-Werbung",
       "telegram-channel-placements": "Platzierungen in Telegram-Kanälen"
@@ -3443,6 +3571,7 @@
       "marketplace-management": "Marketplace-Management",
       "social-media": "Social Media Betreuung",
       "orm": "Reputationsmanagement",
+      "paid-social": "Social-Media-Werbung",
       "ppc": "Google Ads"
     },
     "industries": {
@@ -3456,15 +3585,18 @@
     "languages": {
       "german": "Deutsch",
       "english": "Englisch",
+      "french": "Französisch",
       "italian": "Italienisch",
       "croatian": "Kroatisch",
       "dutch": "Niederländisch",
+      "bulgarian": "Bulgarisch",
+      "turkish": "Türkisch",
       "spanish": "Spanisch",
       "arabic": "Arabisch",
+      "greek": "Griechisch",
       "slovak": "Slowakisch",
       "swedish": "Schwedisch",
       "polish": "Polnisch",
-      "greek": "Griechisch",
       "indonesian": "Indonesisch",
       "hebrew": "Hebräisch",
       "japanese": "Japanisch",
@@ -3488,10 +3620,10 @@
       "email-marketing-specialist": "Email Marketing Manager",
       "orm-specialist": "Reputation Manager",
       "video-marketing-specialist": "YouTube Manager",
+      "social-media-manager": "Social-Media-Manager",
       "business-development-manager": "Business-Development-Manager",
       "marketing-consultant": "Marketingberater",
-      "ppc-specialist": "SEA Manager",
-      "social-media-manager": "Social-Media-Manager"
+      "ppc-specialist": "SEA Manager"
     },
     "cases": {
       "alvadi": "ALVADI",

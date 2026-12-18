@@ -82,6 +82,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "italian",
           "dutch",
@@ -218,6 +219,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "italian",
           "japanese",
@@ -314,7 +316,8 @@
           "seo",
           "ppc",
           "aso",
-          "content"
+          "content",
+          "paid-social"
         ],
         "industries": [
           "saas",
@@ -333,6 +336,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "italian",
           "dutch",
@@ -615,6 +619,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "italian",
           "dutch",
@@ -759,6 +764,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "italian",
           "dutch",
@@ -881,7 +887,8 @@
           "seo",
           "ppc",
           "aso",
-          "content"
+          "content",
+          "paid-social"
         ],
         "industries": [
           "ecommerce",
@@ -901,6 +908,7 @@
           "japan"
         ],
         "languages": [
+          "french",
           "spanish",
           "italian",
           "dutch",
@@ -1044,6 +1052,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "italian",
           "dutch",
@@ -1320,6 +1329,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -1355,8 +1365,10 @@
           "hebrew",
           "japanese",
           "korean",
+          "bulgarian",
           "croatian",
           "dutch",
+          "french",
           "greek",
           "indonesian",
           "slovak",
@@ -1472,6 +1484,7 @@
         ],
         "services": [
           "social-media",
+          "paid-social",
           "content"
         ],
         "industries": [
@@ -1482,6 +1495,7 @@
         ],
         "countries": [
           "thailand",
+          "cyprus",
           "turkey",
           "israel",
           "germany",
@@ -1492,6 +1506,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "italian",
           "polish",
@@ -1635,6 +1650,7 @@
         ],
         "languages": [
           "english",
+          "french",
           "italian",
           "dutch",
           "polish",
@@ -1733,6 +1749,7 @@
       "bulgaria": "Bulgaristan",
       "canada": "Kanada",
       "china": "Çin",
+      "cyprus": "Kıbrıs",
       "czechia": "Çekya",
       "denmark": "Danimarka",
       "estonia": "Estonya",
@@ -1750,6 +1767,7 @@
     },
     "languages": {
       "english": "İngilizce",
+      "french": "Fransızca",
       "spanish": "İspanyolca",
       "italian": "İtalyanca",
       "dutch": "Felemenkçe",
@@ -1761,6 +1779,7 @@
       "swedish": "İsveççe",
       "turkish": "Türkçe",
       "indonesian": "Endonezce",
+      "bulgarian": "Bulgarca",
       "croatian": "Hırvatça",
       "greek": "Yunanca",
       "slovak": "Slovakça",
@@ -1816,6 +1835,7 @@
       "seo": "SEO Hizmeti",
       "ppc": "Performans Pazarlama",
       "content": "İçerik Pazarlama",
+      "paid-social": "Sosyal Medya Reklamları",
       "email": "E-posta Pazarlama",
       "orm": "İtibar Yönetimi",
       "social-media": "Sosyal Medya"

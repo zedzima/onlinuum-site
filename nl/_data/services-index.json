@@ -78,8 +78,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -171,8 +173,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -264,8 +268,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -354,6 +360,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -382,9 +389,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -392,7 +401,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "blog-posts": [
           "ai-in-content-marketing",
@@ -460,6 +470,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -489,6 +500,7 @@
         "languages": [
           "english",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -496,7 +508,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ]
       }
     },
@@ -544,6 +557,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -573,6 +587,7 @@
         "languages": [
           "english",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -580,7 +595,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "positions": [
           "email-marketing-specialist"
@@ -626,6 +642,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -654,7 +671,9 @@
         ],
         "languages": [
           "english",
+          "french",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -662,7 +681,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ]
       }
     },
@@ -702,6 +722,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -730,17 +751,115 @@
         ],
         "languages": [
           "english",
+          "french",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
           "indonesian",
           "italian",
           "slovak",
-          "swedish"
+          "swedish",
+          "turkish"
         ],
         "positions": [
           "orm-specialist"
+        ]
+      }
+    },
+    {
+      "slug": "paid-social",
+      "url": "/services/paid-social",
+      "title": "Social media advertising: Meta, TikTok en LinkedIn Ads",
+      "description": "Social media advertising voor Meta, TikTok, LinkedIn, Reddit en Telegram Ads: opzet, creatieve tests en attributie, in meerdere talen. Bekijk de pakketten.",
+      "menu": "Social media advertising",
+      "featured": true,
+      "scope_count": 1,
+      "expert_count": 3,
+      "starting_price": 300.0,
+      "from_price": 300.0,
+      "industry_count": 3,
+      "country_count": 4,
+      "language_count": 5,
+      "domains": [
+        "performance-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "performance-marketing"
+        ],
+        "scopes": [
+          "telegram-ads",
+          "paid-social-for-apps"
+        ],
+        "experts": [
+          "elena-grakovich",
+          "vitali-bakun",
+          "halil-ibrahim-canbay"
+        ],
+        "industries": [
+          "saas",
+          "ecommerce",
+          "fintech",
+          "crypto"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "germany",
+          "france",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "cyprus",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "indonesia",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "luxembourg",
+          "malaysia",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovakia",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan",
+          "thailand"
+        ],
+        "languages": [
+          "english",
+          "french",
+          "spanish",
+          "arabic",
+          "bulgarian",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "slovak",
+          "swedish",
+          "thai",
+          "turkish"
+        ],
+        "positions": [
+          "business-development-manager",
+          "marketing-consultant",
+          "social-media-manager"
         ]
       }
     },
@@ -812,6 +931,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -840,8 +960,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -849,7 +971,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "blog-posts": [
           "international-ppc"
@@ -932,6 +1055,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -960,9 +1084,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -970,7 +1096,8 @@
           "italian",
           "slovak",
           "swedish",
-          "thai"
+          "thai",
+          "turkish"
         ],
         "blog-posts": [
           "analysis-of-search-demand",
@@ -1067,6 +1194,7 @@
         "languages": [
           "english",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -1106,6 +1234,7 @@
       "content-strategy": "Contentstrategie",
       "content-writing": "Teksten schrijven",
       "copywriting": "Copywriting voor conversie",
+      "telegram-ads": "Telegram Ads-beheer",
       "ppc-audit": "SEA-audit",
       "google-ads-search": "Google Ads-zoekcampagnes",
       "google-shopping": "Google Shopping",
@@ -1116,7 +1245,6 @@
       "local-seo": "Lokale SEO",
       "social-media-audit-strategy": "Social media audit en strategie",
       "telegram-channel-placements": "Telegram-kanaalplaatsingen",
-      "telegram-ads": "Telegram Ads-beheer",
       "youtube-creator-pilot": "YouTube-creatorpilot"
     },
     "experts": {
@@ -1180,6 +1308,7 @@
       "switzerland": "Zwitserland",
       "taiwan": "Taiwan",
       "indonesia": "Indonesië",
+      "cyprus": "Cyprus",
       "malaysia": "Maleisië",
       "romania": "Roemenië",
       "slovenia": "Slovenië",
@@ -1187,8 +1316,10 @@
     },
     "languages": {
       "english": "Engels",
+      "french": "Frans",
       "spanish": "Spaans",
       "polish": "Pools",
+      "bulgarian": "Bulgaars",
       "dutch": "Nederlands",
       "greek": "Grieks",
       "italian": "Italiaans",
@@ -1197,7 +1328,8 @@
       "arabic": "Arabisch",
       "croatian": "Kroatisch",
       "indonesian": "Indonesisch",
-      "thai": "Thais"
+      "thai": "Thais",
+      "turkish": "Turks"
     },
     "positions": {
       "aso-specialist": "ASO-specialist",

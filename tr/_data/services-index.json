@@ -78,8 +78,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -171,8 +173,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -264,8 +268,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
+          "bulgarian",
           "dutch",
           "greek",
           "italian",
@@ -354,6 +360,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -383,9 +390,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -462,6 +471,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -492,6 +502,7 @@
         "languages": [
           "english",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -548,6 +559,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -578,6 +590,7 @@
         "languages": [
           "english",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -632,6 +645,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -661,7 +675,9 @@
         ],
         "languages": [
           "english",
+          "french",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -710,6 +726,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -739,7 +756,9 @@
         ],
         "languages": [
           "english",
+          "french",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -751,6 +770,102 @@
         ],
         "positions": [
           "orm-specialist"
+        ]
+      }
+    },
+    {
+      "slug": "paid-social",
+      "url": "/services/paid-social",
+      "title": "Sosyal Medya Reklam Ajansı: Meta, TikTok, LinkedIn",
+      "description": "Meta Ads, TikTok Ads, LinkedIn, Reddit ve Telegram için sosyal medya reklam ajansı: kurulum, kreatif testleri ve atribüsyon, birçok dilde.",
+      "menu": "Sosyal Medya Reklamları",
+      "featured": true,
+      "scope_count": 1,
+      "expert_count": 3,
+      "starting_price": 300.0,
+      "from_price": 300.0,
+      "industry_count": 3,
+      "country_count": 4,
+      "language_count": 5,
+      "domains": [
+        "performance-marketing"
+      ],
+      "facets": {
+        "domains": [
+          "performance-marketing"
+        ],
+        "scopes": [
+          "telegram-ads",
+          "paid-social-for-apps"
+        ],
+        "experts": [
+          "elena-grakovich",
+          "vitali-bakun",
+          "halil-ibrahim-canbay"
+        ],
+        "industries": [
+          "saas",
+          "ecommerce",
+          "fintech",
+          "crypto"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "germany",
+          "france",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "cyprus",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "indonesia",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "luxembourg",
+          "malaysia",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovakia",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan",
+          "thailand",
+          "turkey"
+        ],
+        "languages": [
+          "english",
+          "french",
+          "spanish",
+          "arabic",
+          "bulgarian",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "slovak",
+          "swedish",
+          "thai",
+          "turkish"
+        ],
+        "positions": [
+          "business-development-manager",
+          "marketing-consultant",
+          "social-media-manager"
         ]
       }
     },
@@ -822,6 +937,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -851,8 +967,10 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -944,6 +1062,7 @@
           "bulgaria",
           "canada",
           "china",
+          "cyprus",
           "czechia",
           "denmark",
           "estonia",
@@ -973,9 +1092,11 @@
         ],
         "languages": [
           "english",
+          "french",
           "spanish",
           "polish",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -1081,6 +1202,7 @@
         "languages": [
           "english",
           "arabic",
+          "bulgarian",
           "croatian",
           "dutch",
           "greek",
@@ -1120,6 +1242,7 @@
       "content-strategy": "İçerik Stratejisi",
       "content-writing": "İçerik Yazarlığı",
       "copywriting": "Copywriting Hizmeti",
+      "telegram-ads": "Telegram Reklamları",
       "ppc-audit": "Reklam Analizi",
       "google-ads-search": "Google Ads Arama Ağı",
       "google-shopping": "Google Shopping",
@@ -1130,7 +1253,6 @@
       "local-seo": "Yerel SEO",
       "social-media-audit-strategy": "Sosyal Medya Analizi ve Strateji",
       "telegram-channel-placements": "Telegram Kanal Yerleşimleri",
-      "telegram-ads": "Telegram Reklamları",
       "youtube-creator-pilot": "YouTube Influencer Pilot Projesi"
     },
     "experts": {
@@ -1194,6 +1316,7 @@
       "switzerland": "İsviçre",
       "taiwan": "Tayvan",
       "indonesia": "Endonezya",
+      "cyprus": "Kıbrıs",
       "malaysia": "Malezya",
       "romania": "Romanya",
       "slovenia": "Slovenya",
@@ -1202,8 +1325,10 @@
     },
     "languages": {
       "english": "İngilizce",
+      "french": "Fransızca",
       "spanish": "İspanyolca",
       "polish": "Lehçe",
+      "bulgarian": "Bulgarca",
       "dutch": "Felemenkçe",
       "greek": "Yunanca",
       "italian": "İtalyanca",

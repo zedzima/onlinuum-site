@@ -15,7 +15,7 @@
       "market_country_count": 16,
       "official_countries_count": 16,
       "scope_count": 7,
-      "service_count": 8,
+      "service_count": 9,
       "expert_count": 1,
       "case_count": 0,
       "solution_count": 6,
@@ -55,6 +55,7 @@
           "email",
           "marketplace-management",
           "orm",
+          "paid-social",
           "ppc",
           "seo",
           "social-media"
@@ -85,6 +86,86 @@
       }
     },
     {
+      "slug": "bulgarian",
+      "url": "/languages/bulgarian",
+      "title": "불가리아어 현지화 서비스: 번역, SEO, 콘텐츠, 광고 카피",
+      "description": "불가리아어 현지화와 번역, SEO, 광고 카피를 원어민 전문가가 키릴 문자로 직접 씁니다. 고정 가격 모듈을 살펴보십시오.",
+      "menu": "불가리아어",
+      "featured": false,
+      "flag": "",
+      "code": "BG",
+      "native_speakers_l1": "6.78M",
+      "market_speakers_display": "6.78M",
+      "market_speakers_est": 6782660,
+      "market_country_count": 1,
+      "official_countries_count": 1,
+      "scope_count": 10,
+      "service_count": 12,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "community-marketing",
+          "brand-marketing",
+          "app-marketing"
+        ],
+        "scopes": [
+          "technical-seo",
+          "local-seo",
+          "seo-research",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "app-store-cro",
+          "app-retention"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "social-media",
+          "aso",
+          "orm",
+          "paid-social",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "fintech",
+          "manufacturing",
+          "saas"
+        ],
+        "countries": [
+          "bulgaria",
+          "eu"
+        ],
+        "positions": [
+          "seo-expert"
+        ]
+      }
+    },
+    {
       "slug": "croatian",
       "url": "/languages/croatian",
       "title": "크로아티아어 마케팅: 원어민 카피, SEO, 현지화",
@@ -99,7 +180,7 @@
       "market_country_count": 3,
       "official_countries_count": 3,
       "scope_count": 5,
-      "service_count": 8,
+      "service_count": 9,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -136,6 +217,7 @@
           "marketplace-management",
           "social-media",
           "orm",
+          "paid-social",
           "seo",
           "ppc"
         ],
@@ -170,7 +252,7 @@
       "market_country_count": 3,
       "official_countries_count": 3,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 4,
       "case_count": 0,
       "solution_count": 6,
@@ -220,6 +302,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -268,7 +351,7 @@
       "market_country_count": 69,
       "official_countries_count": 69,
       "scope_count": 25,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 9,
       "case_count": 4,
       "solution_count": 6,
@@ -344,6 +427,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -386,6 +470,7 @@
           "bulgaria",
           "slovakia",
           "slovenia",
+          "cyprus",
           "estonia",
           "malta",
           "luxembourg",
@@ -414,6 +499,133 @@
       }
     },
     {
+      "slug": "french",
+      "url": "/languages/french",
+      "title": "프랑스어 마케팅 서비스: 원어민 전문가",
+      "description": "프랑스와 프랑스어권에 진출하는 브랜드를 위한 프랑스어 마케팅. 프랑스어 원어민 전문가가 상품화된 서비스로 실행합니다. 서비스 살펴보기.",
+      "menu": "프랑스어",
+      "featured": false,
+      "flag": "",
+      "code": "FR",
+      "native_speakers_l1": "267M",
+      "market_speakers_display": "267M",
+      "market_speakers_est": 267016456,
+      "market_country_count": 25,
+      "official_countries_count": 25,
+      "scope_count": 20,
+      "service_count": 9,
+      "expert_count": 5,
+      "case_count": 1,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "community-marketing",
+          "product-marketing",
+          "brand-marketing",
+          "performance-marketing",
+          "app-marketing"
+        ],
+        "scopes": [
+          "technical-seo",
+          "local-seo",
+          "seo-research",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "app-store-cro",
+          "app-retention",
+          "content-strategy",
+          "content-writing",
+          "copywriting",
+          "google-ads-search",
+          "google-shopping",
+          "local-services-ads",
+          "ppc-audit",
+          "seo-audit",
+          "social-media-audit-strategy",
+          "youtube-ads"
+        ],
+        "experts": [
+          "elena-grakovich",
+          "anastasiya-antoniuk",
+          "vitali-bakun",
+          "dmitriy-razakhatsky",
+          "shani-mor"
+        ],
+        "cases": [
+          "crypto-content-marketing"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "marketplace-management",
+          "orm",
+          "paid-social",
+          "aso",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "automotive",
+          "manufacturing",
+          "fintech",
+          "crypto"
+        ],
+        "countries": [
+          "france",
+          "germany",
+          "italy",
+          "uk",
+          "canada",
+          "belgium",
+          "switzerland",
+          "netherlands",
+          "romania",
+          "portugal",
+          "austria",
+          "greece",
+          "ireland",
+          "luxembourg",
+          "cyprus",
+          "malta",
+          "eu"
+        ],
+        "blog-posts": [
+          "how-ai-chooses-sources",
+          "seo-packages-comparison",
+          "why-seo-matters-in-2026"
+        ],
+        "positions": [
+          "seo-expert",
+          "affiliate-marketing-manager",
+          "aso-specialist",
+          "business-development-manager",
+          "digital-pr-specialist",
+          "email-marketing-specialist",
+          "marketing-consultant",
+          "orm-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
+        ]
+      }
+    },
+    {
       "slug": "greek",
       "url": "/languages/greek",
       "title": "그리스어 마케팅: 그리스어 원어민 전문가의 실행",
@@ -428,7 +640,7 @@
       "market_country_count": 2,
       "official_countries_count": 2,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 4,
       "case_count": 0,
       "solution_count": 6,
@@ -478,6 +690,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -492,6 +705,7 @@
         ],
         "countries": [
           "greece",
+          "cyprus",
           "eu"
         ],
         "positions": [
@@ -553,7 +767,7 @@
       "market_country_count": 2,
       "official_countries_count": 2,
       "scope_count": 7,
-      "service_count": 8,
+      "service_count": 9,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -590,6 +804,7 @@
           "email",
           "marketplace-management",
           "orm",
+          "paid-social",
           "social-media",
           "seo",
           "ppc"
@@ -625,7 +840,7 @@
       "market_country_count": 9,
       "official_countries_count": 9,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -676,6 +891,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -909,7 +1125,7 @@
       "market_country_count": 2,
       "official_countries_count": 2,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -953,6 +1169,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -990,7 +1207,7 @@
       "market_country_count": 24,
       "official_countries_count": 24,
       "scope_count": 18,
-      "service_count": 6,
+      "service_count": 7,
       "expert_count": 6,
       "case_count": 1,
       "solution_count": 6,
@@ -1047,6 +1264,7 @@
         "services": [
           "content",
           "aso",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1106,7 +1324,7 @@
       "market_country_count": 3,
       "official_countries_count": 3,
       "scope_count": 10,
-      "service_count": 11,
+      "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
       "solution_count": 6,
@@ -1157,6 +1375,7 @@
           "social-media",
           "aso",
           "orm",
+          "paid-social",
           "app-user-acquisition",
           "app-conversion-retention",
           "seo",
@@ -1196,7 +1415,7 @@
       "market_country_count": 1,
       "official_countries_count": 1,
       "scope_count": 5,
-      "service_count": 7,
+      "service_count": 8,
       "expert_count": 0,
       "case_count": 0,
       "solution_count": 6,
@@ -1230,6 +1449,7 @@
           "cro",
           "email",
           "marketplace-management",
+          "paid-social",
           "social-media",
           "seo",
           "ppc"
@@ -1244,6 +1464,88 @@
         ],
         "positions": [
           "seo-expert"
+        ]
+      }
+    },
+    {
+      "slug": "turkish",
+      "url": "/languages/turkish",
+      "title": "튀르키예어 마케팅 서비스: 원어민 전문가",
+      "description": "튀르키예와 튀르키예어권 디아스포라에 진출하는 브랜드를 위한 튀르키예어 마케팅. 원어민 전문가가 상품화된 서비스로 실행합니다. 서비스 살펴보기.",
+      "menu": "튀르키예어",
+      "featured": false,
+      "flag": "",
+      "code": "TR",
+      "native_speakers_l1": "81.7M",
+      "market_speakers_display": "81.7M",
+      "market_speakers_est": 81722730,
+      "market_country_count": 6,
+      "official_countries_count": 6,
+      "scope_count": 5,
+      "service_count": 8,
+      "expert_count": 2,
+      "case_count": 1,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "brand-marketing"
+        ],
+        "scopes": [
+          "technical-seo",
+          "local-seo",
+          "seo-research",
+          "google-ads-search",
+          "ppc-audit"
+        ],
+        "experts": [
+          "alaaddin-saracyakupoglu",
+          "halil-ibrahim-canbay"
+        ],
+        "cases": [
+          "crypto-content-marketing"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "orm",
+          "paid-social",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing",
+          "crypto"
+        ],
+        "countries": [
+          "germany",
+          "bulgaria",
+          "cyprus",
+          "netherlands",
+          "greece"
+        ],
+        "positions": [
+          "seo-expert",
+          "marketing-consultant"
         ]
       }
     }
@@ -1268,15 +1570,15 @@
       "seo-audit": "SEO 점검",
       "seo-research": "SEO 키워드 분석",
       "technical-seo": "테크니컬 SEO",
-      "content-writing": "블로그 대행",
-      "copywriting": "카피라이팅",
-      "content-strategy": "콘텐츠 기획",
       "aso-optimization": "ASO 최적화",
       "apple-search-ads": "Apple Search Ads",
       "google-app-campaigns": "구글 앱 캠페인",
       "paid-social-for-apps": "앱을 위한 유료 소셜",
       "app-store-cro": "앱스토어 CRO",
       "app-retention": "앱 리텐션",
+      "content-writing": "블로그 대행",
+      "copywriting": "카피라이팅",
+      "content-strategy": "콘텐츠 기획",
       "google-shopping": "구글 쇼핑",
       "local-services-ads": "Google 지역 서비스 광고",
       "social-media-audit-strategy": "SNS 진단·전략",
@@ -1312,6 +1614,7 @@
       "email": "이메일 마케팅",
       "marketplace-management": "마켓플레이스 운영",
       "orm": "평판 관리",
+      "paid-social": "SNS 광고",
       "ppc": "검색광고",
       "seo": "SEO 대행",
       "social-media": "SNS 마케팅",
@@ -1330,9 +1633,10 @@
     "countries": {
       "israel": "이스라엘",
       "canada": "캐나다",
+      "bulgaria": "불가리아",
+      "eu": "유럽연합",
       "slovenia": "슬로베니아",
       "austria": "오스트리아",
-      "eu": "유럽연합",
       "netherlands": "네덜란드",
       "germany": "독일",
       "belgium": "벨기에",
@@ -1355,8 +1659,8 @@
       "finland": "핀란드",
       "czechia": "체코",
       "portugal": "포르투갈",
-      "bulgaria": "불가리아",
       "slovakia": "슬로바키아",
+      "cyprus": "키프로스",
       "estonia": "에스토니아",
       "malta": "몰타",
       "luxembourg": "룩셈부르크",
