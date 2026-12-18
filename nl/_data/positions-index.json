@@ -678,7 +678,7 @@
       "description": "Remote email marketeer vacature bij Onlinuum: lifecycleflows, CRM-automatisering en deliverability voor internationale klanten. 40% omzetdeling.",
       "menu": "Email marketeer",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -735,6 +735,9 @@
         ],
         "scopes": [
           "copywriting"
+        ],
+        "experts": [
+          "levy-van-t-hoogt"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -824,7 +827,7 @@
       "description": "Marketing consultant vacature bij Onlinuum: remote, op projectbasis, een markt die je echt kent, en 40% omzetdeling. Reageer vandaag nog.",
       "menu": "Marketing consultant",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -875,6 +878,9 @@
           "content-strategy",
           "aso-localization",
           "telegram-ads"
+        ],
+        "experts": [
+          "moataz-yacoubian"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1108,7 +1114,7 @@
       "description": "Remote SEA specialist vacature bij Onlinuum: draag betaald zoeken, Shopping en YouTube Ads in 6 prioriteitsmarkten. Reageer vandaag nog.",
       "menu": "SEA-specialist",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1159,6 +1165,8 @@
           "telegram-ads"
         ],
         "experts": [
+          "aldillah-melisa-febryana",
+          "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
         ],
         "solutions": [
@@ -1243,7 +1251,7 @@
       "description": "Remote SEO specialist vacature bij Onlinuum: draag technische audits en on-page-uitvoering en houd 40% van de omzet. Reageer vandaag nog.",
       "menu": "SEO-specialist",
       "featured": false,
-      "expert_count": 2,
+      "expert_count": 5,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1294,7 +1302,10 @@
         ],
         "experts": [
           "dmitriy-razakhatsky",
-          "alaaddin-saracyakupoglu"
+          "gael-balouek",
+          "moataz-yacoubian",
+          "alaaddin-saracyakupoglu",
+          "syed-rafey"
         ],
         "solutions": [
           "global-seo",
@@ -1812,9 +1823,14 @@
       "shani-mor": "Shani Mor",
       "anastasiya-antoniuk": "Anastasiya Antoniuk",
       "robmar-macallums": "Robmar Macallums",
+      "levy-van-t-hoogt": "Levy van 't Hoogt",
+      "moataz-yacoubian": "Moataz Yacoubian",
+      "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
       "halil-ibrahim-canbay": "Halil İbrahim Canbay",
       "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
-      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu"
+      "gael-balouek": "Gael Balouek",
+      "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu",
+      "syed-rafey": "Syed Rafey"
     },
     "solutions": {
       "digital-marketing-consulting": "Online marketing advies",

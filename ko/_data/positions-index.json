@@ -678,7 +678,7 @@
       "description": "Onlinuum의 원격 CRM 마케터 채용. 해외 고객사의 라이프사이클 플로우와 CRM 자동화, 전달률을 맡고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "CRM 마케터 채용",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -735,6 +735,9 @@
         ],
         "scopes": [
           "copywriting"
+        ],
+        "experts": [
+          "levy-van-t-hoogt"
         ],
         "solutions": [
           "b2b-digital-marketing",
@@ -824,7 +827,7 @@
       "description": "Onlinuum의 원격 마케팅 프리랜서 포지션. 48개국 네트워크 안에서 시장 하나를 맡고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "마케팅 컨설턴트",
       "featured": false,
-      "expert_count": 0,
+      "expert_count": 1,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -875,6 +878,9 @@
           "content-strategy",
           "aso-localization",
           "telegram-ads"
+        ],
+        "experts": [
+          "moataz-yacoubian"
         ],
         "solutions": [
           "digital-marketing-consulting",
@@ -1108,7 +1114,7 @@
       "description": "Onlinuum의 원격 퍼포먼스 마케터 채용. 6개 우선 시장의 검색광고, 쇼핑, YouTube 광고를 직접 책임집니다. 지금 지원하십시오.",
       "menu": "퍼포먼스 마케터",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1159,6 +1165,8 @@
           "telegram-ads"
         ],
         "experts": [
+          "aldillah-melisa-febryana",
+          "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
         ],
         "solutions": [
@@ -1243,7 +1251,7 @@
       "description": "Onlinuum의 원격 SEO 채용. 기술 점검과 온페이지 실행을 직접 책임지고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "SEO 채용",
       "featured": false,
-      "expert_count": 2,
+      "expert_count": 5,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1294,7 +1302,10 @@
         ],
         "experts": [
           "dmitriy-razakhatsky",
-          "alaaddin-saracyakupoglu"
+          "gael-balouek",
+          "moataz-yacoubian",
+          "alaaddin-saracyakupoglu",
+          "syed-rafey"
         ],
         "solutions": [
           "global-seo",
@@ -1812,9 +1823,14 @@
       "shani-mor": "샤니 모르",
       "anastasiya-antoniuk": "아나스타시야 안토니우크",
       "robmar-macallums": "롭마르 마칼럼스",
+      "levy-van-t-hoogt": "레비 판 트 호흐트",
+      "moataz-yacoubian": "모아타즈 야쿠비안",
+      "aldillah-melisa-febryana": "알딜라 멜리사 페브리아나",
       "halil-ibrahim-canbay": "할릴 이브라힘 잔바이",
       "dmitriy-razakhatsky": "드미트리 라사하츠키",
-      "alaaddin-saracyakupoglu": "알라딘 사라차쿠포글루"
+      "gael-balouek": "가엘 발루에크",
+      "alaaddin-saracyakupoglu": "알라딘 사라차쿠포글루",
+      "syed-rafey": "사이드 라피"
     },
     "solutions": {
       "digital-marketing-consulting": "디지털 마케팅 컨설팅",

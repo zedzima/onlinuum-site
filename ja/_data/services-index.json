@@ -293,7 +293,7 @@
       "menu": "コンテンツマーケティング",
       "featured": false,
       "scope_count": 4,
-      "expert_count": 6,
+      "expert_count": 8,
       "starting_price": 600.0,
       "from_price": 600.0,
       "industry_count": 7,
@@ -326,7 +326,9 @@
           "dima-gerko",
           "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu",
-          "robmar-macallums"
+          "moataz-yacoubian",
+          "robmar-macallums",
+          "syed-rafey"
         ],
         "cases": [
           "cryomed-content-seo",
@@ -428,7 +430,7 @@
       "menu": "CRO（CVR改善）",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 3,
+      "expert_count": 5,
       "starting_price": 500.0,
       "from_price": 500.0,
       "industry_count": 2,
@@ -452,7 +454,9 @@
         ],
         "experts": [
           "elena-grakovich",
+          "gael-balouek",
           "halil-ibrahim-canbay",
+          "levy-van-t-hoogt",
           "shani-mor"
         ],
         "solutions": [
@@ -521,7 +525,7 @@
       "menu": "メールマーケティング",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 1,
+      "expert_count": 2,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 2,
@@ -542,7 +546,8 @@
           "copywriting"
         ],
         "experts": [
-          "elena-grakovich"
+          "elena-grakovich",
+          "levy-van-t-hoogt"
         ],
         "industries": [
           "ecommerce",
@@ -776,7 +781,7 @@
       "menu": "SNS広告",
       "featured": true,
       "scope_count": 1,
-      "expert_count": 3,
+      "expert_count": 5,
       "starting_price": 300.0,
       "from_price": 300.0,
       "industry_count": 3,
@@ -796,7 +801,9 @@
         "experts": [
           "elena-grakovich",
           "vitali-bakun",
-          "halil-ibrahim-canbay"
+          "aldillah-melisa-febryana",
+          "halil-ibrahim-canbay",
+          "levy-van-t-hoogt"
         ],
         "industries": [
           "saas",
@@ -871,7 +878,7 @@
       "menu": "リスティング広告",
       "featured": true,
       "scope_count": 6,
-      "expert_count": 4,
+      "expert_count": 7,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 6,
@@ -898,7 +905,10 @@
           "elena-grakovich",
           "dima-gerko",
           "vitali-bakun",
-          "halil-ibrahim-canbay"
+          "aldillah-melisa-febryana",
+          "halil-ibrahim-canbay",
+          "levy-van-t-hoogt",
+          "moataz-yacoubian"
         ],
         "cases": [
           "alvadi",
@@ -992,7 +1002,7 @@
       "menu": "SEO対策",
       "featured": true,
       "scope_count": 7,
-      "expert_count": 5,
+      "expert_count": 9,
       "starting_price": 1990.0,
       "from_price": 1990.0,
       "industry_count": 7,
@@ -1021,7 +1031,11 @@
           "dima-gerko",
           "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu",
-          "elena-grakovich"
+          "elena-grakovich",
+          "gael-balouek",
+          "levy-van-t-hoogt",
+          "moataz-yacoubian",
+          "syed-rafey"
         ],
         "cases": [
           "product-launch-consulting"
@@ -1127,7 +1141,7 @@
       "menu": "SNS運用代行",
       "featured": false,
       "scope_count": 5,
-      "expert_count": 1,
+      "expert_count": 3,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 7,
@@ -1150,6 +1164,8 @@
           "content-strategy"
         ],
         "experts": [
+          "levy-van-t-hoogt",
+          "moataz-yacoubian",
           "robmar-macallums"
         ],
         "industries": [
@@ -1254,9 +1270,14 @@
       "elena-grakovich": "エレナ・グラコヴィッチ",
       "dmitriy-razakhatsky": "ドミトリー・ラサハツキー",
       "alaaddin-saracyakupoglu": "アラアッディン・サラジュヤクプオール",
+      "moataz-yacoubian": "モアタズ・ヤクビアン",
       "robmar-macallums": "ロブマー・マカラムス",
+      "syed-rafey": "サイード・ラフィー",
+      "gael-balouek": "ガエル・バルーク",
       "halil-ibrahim-canbay": "ハリル・イブラヒム・ジャンバイ",
-      "vitali-bakun": "ヴィタリー・バクン"
+      "levy-van-t-hoogt": "レヴィ・ファン・ト・ホーフト",
+      "vitali-bakun": "ヴィタリー・バクン",
+      "aldillah-melisa-febryana": "アルディラ・メリサ・フェブリヤナ"
     },
     "solutions": {
       "digital-marketing-consulting": "マーケティングコンサルティング",

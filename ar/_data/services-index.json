@@ -296,7 +296,7 @@
       "menu": "التسويق بالمحتوى",
       "featured": false,
       "scope_count": 4,
-      "expert_count": 6,
+      "expert_count": 8,
       "starting_price": 600.0,
       "from_price": 600.0,
       "industry_count": 7,
@@ -329,7 +329,9 @@
           "dima-gerko",
           "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu",
-          "robmar-macallums"
+          "moataz-yacoubian",
+          "robmar-macallums",
+          "syed-rafey"
         ],
         "cases": [
           "cryomed-content-seo",
@@ -432,7 +434,7 @@
       "menu": "تحسين معدل التحويل",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 3,
+      "expert_count": 5,
       "starting_price": 500.0,
       "from_price": 500.0,
       "industry_count": 2,
@@ -456,7 +458,9 @@
         ],
         "experts": [
           "elena-grakovich",
+          "gael-balouek",
           "halil-ibrahim-canbay",
+          "levy-van-t-hoogt",
           "shani-mor"
         ],
         "solutions": [
@@ -526,7 +530,7 @@
       "menu": "التسويق عبر البريد الإلكتروني",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 1,
+      "expert_count": 2,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 2,
@@ -547,7 +551,8 @@
           "copywriting"
         ],
         "experts": [
-          "elena-grakovich"
+          "elena-grakovich",
+          "levy-van-t-hoogt"
         ],
         "industries": [
           "ecommerce",
@@ -784,7 +789,7 @@
       "menu": "الإعلانات الاجتماعية الممولة",
       "featured": true,
       "scope_count": 1,
-      "expert_count": 3,
+      "expert_count": 5,
       "starting_price": 300.0,
       "from_price": 300.0,
       "industry_count": 3,
@@ -804,7 +809,9 @@
         "experts": [
           "elena-grakovich",
           "vitali-bakun",
-          "halil-ibrahim-canbay"
+          "aldillah-melisa-febryana",
+          "halil-ibrahim-canbay",
+          "levy-van-t-hoogt"
         ],
         "industries": [
           "saas",
@@ -880,7 +887,7 @@
       "menu": "PPC",
       "featured": true,
       "scope_count": 6,
-      "expert_count": 4,
+      "expert_count": 7,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 6,
@@ -907,7 +914,10 @@
           "elena-grakovich",
           "dima-gerko",
           "vitali-bakun",
-          "halil-ibrahim-canbay"
+          "aldillah-melisa-febryana",
+          "halil-ibrahim-canbay",
+          "levy-van-t-hoogt",
+          "moataz-yacoubian"
         ],
         "cases": [
           "alvadi",
@@ -1002,7 +1012,7 @@
       "menu": "سيو SEO",
       "featured": true,
       "scope_count": 7,
-      "expert_count": 5,
+      "expert_count": 9,
       "starting_price": 1990.0,
       "from_price": 1990.0,
       "industry_count": 7,
@@ -1031,7 +1041,11 @@
           "dima-gerko",
           "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu",
-          "elena-grakovich"
+          "elena-grakovich",
+          "gael-balouek",
+          "levy-van-t-hoogt",
+          "moataz-yacoubian",
+          "syed-rafey"
         ],
         "cases": [
           "product-launch-consulting"
@@ -1138,7 +1152,7 @@
       "menu": "وسائل التواصل الاجتماعي",
       "featured": false,
       "scope_count": 5,
-      "expert_count": 1,
+      "expert_count": 3,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 7,
@@ -1161,6 +1175,8 @@
           "content-strategy"
         ],
         "experts": [
+          "levy-van-t-hoogt",
+          "moataz-yacoubian",
           "robmar-macallums"
         ],
         "industries": [
@@ -1266,9 +1282,14 @@
       "elena-grakovich": "إيلينا غراكوفيتش",
       "dmitriy-razakhatsky": "دميتري راساخاتسكي",
       "alaaddin-saracyakupoglu": "علاء الدين ساراتشياكوبوغلو",
+      "moataz-yacoubian": "معتز يعقوبيان",
       "robmar-macallums": "روبمار ماكالومز",
+      "syed-rafey": "سيد رافع",
+      "gael-balouek": "غاييل بالويك",
       "halil-ibrahim-canbay": "خليل إبراهيم جانباي",
-      "vitali-bakun": "فيتالي باكون"
+      "levy-van-t-hoogt": "ليفي فان هوخت",
+      "vitali-bakun": "فيتالي باكون",
+      "aldillah-melisa-febryana": "ألديلا ميليسا فبريانا"
     },
     "solutions": {
       "digital-marketing-consulting": "استشارات التسويق الرقمي",
