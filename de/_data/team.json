@@ -33,6 +33,8 @@
           "web-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-research",
           "technical-seo"
         ],
@@ -52,7 +54,8 @@
         "countries": [
           "eu",
           "uk",
-          "usa"
+          "usa",
+          "turkey"
         ],
         "languages": [
           "english",
@@ -108,6 +111,7 @@
           "ecommerce"
         ],
         "countries": [
+          "australia",
           "indonesia",
           "malaysia",
           "new-zealand",
@@ -164,7 +168,9 @@
         "scopes": [
           "aso-localization",
           "aso-optimization",
+          "on-page-seo",
           "seo-research",
+          "ai-optimisation",
           "content-strategy",
           "content-writing",
           "copywriting",
@@ -197,6 +203,7 @@
         "countries": [
           "uk",
           "usa",
+          "australia",
           "austria",
           "belgium",
           "canada",
@@ -229,6 +236,7 @@
           "greek",
           "italian",
           "polish",
+          "portuguese",
           "spanish",
           "swedish"
         ],
@@ -295,6 +303,8 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-research",
           "technical-seo",
           "local-seo",
@@ -344,6 +354,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "canada",
           "china",
@@ -363,10 +374,12 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
-          "english"
+          "english",
+          "portuguese"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -418,6 +431,8 @@
           "community-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-research",
           "technical-seo",
           "local-seo",
@@ -451,6 +466,7 @@
           "spain",
           "uk",
           "usa",
+          "australia",
           "austria",
           "belgium",
           "canada",
@@ -482,6 +498,7 @@
           "greek",
           "italian",
           "polish",
+          "portuguese",
           "swedish"
         ],
         "blog-posts": [
@@ -540,6 +557,7 @@
           "web-marketing"
         ],
         "scopes": [
+          "on-page-seo",
           "seo-research",
           "content-strategy",
           "content-writing",
@@ -583,6 +601,7 @@
           "poland",
           "uk",
           "usa",
+          "australia",
           "austria",
           "belgium",
           "canada",
@@ -612,6 +631,7 @@
           "german",
           "greek",
           "italian",
+          "portuguese",
           "spanish",
           "swedish"
         ]
@@ -653,6 +673,8 @@
           "web-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-audit",
           "seo-research",
           "technical-seo"
@@ -735,7 +757,8 @@
         "countries": [
           "bulgaria",
           "ireland",
-          "romania"
+          "romania",
+          "turkey"
         ],
         "languages": [
           "english",
@@ -782,6 +805,7 @@
         "scopes": [
           "google-ads-search",
           "google-shopping",
+          "on-page-seo",
           "seo-audit",
           "technical-seo"
         ],
@@ -848,9 +872,11 @@
           "web-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "content-writing",
           "google-ads-search",
           "local-seo",
+          "on-page-seo",
           "seo-audit",
           "seo-research"
         ],
@@ -1037,6 +1063,8 @@
           "search-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-audit",
           "seo-research",
           "technical-seo"
@@ -1053,6 +1081,7 @@
           "saas"
         ],
         "countries": [
+          "turkey",
           "uk",
           "usa"
         ],
@@ -1138,6 +1167,7 @@
           "usa",
           "portugal",
           "poland",
+          "australia",
           "belgium",
           "canada",
           "china",
@@ -1186,6 +1216,8 @@
       "marketing-operations": "Marketing-Operations"
     },
     "scopes": {
+      "ai-optimisation": "KI-Optimierung",
+      "on-page-seo": "Onpage-SEO",
       "seo-research": "SEO-Recherche",
       "technical-seo": "Technisches SEO",
       "google-ads-search": "Google Ads Suchkampagnen",
@@ -1241,6 +1273,8 @@
       "eu": "Europäische Union",
       "uk": "Vereinigtes Königreich",
       "usa": "USA",
+      "turkey": "Türkei",
+      "australia": "Australien",
       "indonesia": "Indonesien",
       "malaysia": "Malaysia",
       "new-zealand": "Neuseeland",
@@ -1279,6 +1313,7 @@
       "greek": "Griechisch",
       "italian": "Italienisch",
       "polish": "Polnisch",
+      "portuguese": "Portugiesisch",
       "spanish": "Spanisch",
       "swedish": "Schwedisch",
       "arabic": "Arabisch",

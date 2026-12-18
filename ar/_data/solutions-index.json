@@ -32,6 +32,7 @@
           "copywriting",
           "content-writing",
           "local-services-ads",
+          "on-page-seo",
           "ppc-audit",
           "seo-audit",
           "social-media-audit-strategy",
@@ -78,6 +79,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -108,6 +110,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -115,6 +118,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -224,6 +228,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -254,6 +259,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -261,6 +267,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -311,6 +318,8 @@
         "scopes": [
           "technical-seo",
           "seo-research",
+          "on-page-seo",
+          "ai-optimisation",
           "content-strategy",
           "seo-audit"
         ],
@@ -342,6 +351,7 @@
           "spain",
           "portugal",
           "poland",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -372,6 +382,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -379,6 +390,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -427,6 +439,8 @@
         "scopes": [
           "technical-seo",
           "seo-research",
+          "on-page-seo",
+          "ai-optimisation",
           "content-strategy",
           "copywriting",
           "seo-audit"
@@ -458,6 +472,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -488,6 +503,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -495,6 +511,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -546,6 +563,7 @@
         "scopes": [
           "seo-research",
           "technical-seo",
+          "ai-optimisation",
           "google-ads-search",
           "content-strategy",
           "copywriting",
@@ -558,6 +576,7 @@
           "content-writing",
           "google-shopping",
           "local-services-ads",
+          "on-page-seo",
           "paid-social-for-apps",
           "ppc-audit",
           "seo-audit",
@@ -600,6 +619,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -630,6 +650,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -637,6 +658,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -720,6 +742,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -750,6 +773,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -757,6 +781,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -799,6 +824,7 @@
       "copywriting": "الكتابة الإعلانية Copywriting",
       "content-writing": "كتابة المحتوى",
       "local-services-ads": "إعلانات الخدمات المحلية",
+      "on-page-seo": "السيو داخل الصفحة",
       "ppc-audit": "تدقيق PPC",
       "seo-audit": "تدقيق SEO",
       "social-media-audit-strategy": "تدقيق السوشيال ميديا واستراتيجيتها",
@@ -815,7 +841,8 @@
       "paid-social-for-apps": "إعلانات التواصل للتطبيقات",
       "app-store-cro": "App Store CRO",
       "app-retention": "الاحتفاظ بمستخدمي التطبيقات",
-      "google-shopping": "Google Shopping"
+      "google-shopping": "Google Shopping",
+      "ai-optimisation": "التحسين للذكاء الاصطناعي"
     },
     "experts": {
       "elena-grakovich": "إيلينا غراكوفيتش",
@@ -860,6 +887,7 @@
       "poland": "بولندا",
       "portugal": "البرتغال",
       "spain": "إسبانيا",
+      "australia": "أستراليا",
       "belgium": "بلجيكا",
       "bulgaria": "بلغاريا",
       "canada": "كندا",
@@ -890,6 +918,7 @@
       "switzerland": "سويسرا",
       "taiwan": "تايوان",
       "thailand": "تايلاند",
+      "turkey": "تركيا",
       "uae": "الإمارات"
     },
     "languages": {
@@ -897,6 +926,7 @@
       "french": "الفرنسية",
       "spanish": "الإسبانية",
       "polish": "البولندية",
+      "portuguese": "البرتغالية",
       "arabic": "العربية",
       "bulgarian": "البلغارية",
       "croatian": "الكرواتية",

@@ -51,6 +51,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -81,6 +82,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "bulgarian",
           "dutch",
           "greek",
@@ -145,6 +147,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -176,6 +179,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "bulgarian",
           "dutch",
           "greek",
@@ -240,6 +244,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -271,6 +276,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "bulgarian",
           "dutch",
           "greek",
@@ -292,7 +298,7 @@
       "description": "Agenzia di content marketing per chi pubblica in più lingue: copywriter madrelingua, un solo standard editoriale, sei pacchetti. Starter da 600 $/mese.",
       "menu": "Content marketing",
       "featured": false,
-      "scope_count": 4,
+      "scope_count": 5,
       "expert_count": 8,
       "starting_price": 600.0,
       "from_price": 600.0,
@@ -315,6 +321,7 @@
           "web-marketing"
         ],
         "scopes": [
+          "on-page-seo",
           "seo-research",
           "content-strategy",
           "content-writing",
@@ -358,6 +365,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -387,13 +395,15 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
           "english",
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -470,6 +480,7 @@
           "usa",
           "uk",
           "germany",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -499,7 +510,8 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
           "english",
@@ -558,6 +570,7 @@
           "usa",
           "uk",
           "germany",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -587,7 +600,8 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
           "english",
@@ -643,6 +657,7 @@
           "uk",
           "germany",
           "france",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -672,7 +687,8 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
           "english",
@@ -723,6 +739,7 @@
           "usa",
           "uk",
           "germany",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -752,7 +769,8 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
           "english",
@@ -816,6 +834,7 @@
           "uk",
           "germany",
           "france",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -845,7 +864,8 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
           "english",
@@ -937,6 +957,7 @@
           "france",
           "poland",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -966,7 +987,8 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
           "english",
@@ -1001,7 +1023,7 @@
       "description": "Servizi SEO a catalogo: tecnica, contenuti e crescita multilingue. Audit da 1.190 $, programmi a prezzo fisso da 1.990 $ per ciclo.",
       "menu": "SEO",
       "featured": true,
-      "scope_count": 7,
+      "scope_count": 8,
       "expert_count": 9,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -1021,6 +1043,7 @@
           "seo-audit",
           "technical-seo",
           "seo-research",
+          "on-page-seo",
           "local-seo",
           "content-strategy",
           "content-writing",
@@ -1065,6 +1088,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -1094,13 +1118,15 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
           "english",
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -1178,6 +1204,7 @@
           "usa",
           "uk",
           "germany",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -1246,6 +1273,7 @@
       "paid-social-for-apps": "Social a pagamento per le app",
       "aso-optimization": "Ottimizzazione ASO",
       "aso-localization": "Localizzazione ASO",
+      "on-page-seo": "SEO on page",
       "seo-research": "Ricerca SEO",
       "content-strategy": "Content strategy",
       "content-writing": "Creazione contenuti",
@@ -1304,6 +1332,7 @@
       "poland": "Polonia",
       "portugal": "Portogallo",
       "spain": "Spagna",
+      "australia": "Australia",
       "belgium": "Belgio",
       "bulgaria": "Bulgaria",
       "canada": "Canada",
@@ -1333,13 +1362,15 @@
       "malaysia": "Malesia",
       "romania": "Romania",
       "slovenia": "Slovenia",
-      "thailand": "Thailandia"
+      "thailand": "Thailandia",
+      "turkey": "Turchia"
     },
     "languages": {
       "english": "Inglese",
       "french": "Francese",
       "spanish": "Spagnolo",
       "polish": "Polacco",
+      "portuguese": "Portoghese",
       "bulgarian": "Bulgaro",
       "dutch": "Olandese",
       "greek": "Greco",

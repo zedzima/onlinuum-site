@@ -51,6 +51,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -82,6 +83,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "bulgarian",
           "dutch",
           "greek",
@@ -146,6 +148,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -178,6 +181,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "bulgarian",
           "dutch",
           "greek",
@@ -242,6 +246,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -274,6 +279,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "bulgarian",
           "dutch",
           "greek",
@@ -295,7 +301,7 @@
       "description": "وكالة التسويق بالمحتوى للفرق التي تنشر بعدة لغات: كتاب محليون، معيار تحريري واحد، ستة نطاقات بسعر ثابت. باقة Starter من $600 شهريًا.",
       "menu": "التسويق بالمحتوى",
       "featured": false,
-      "scope_count": 4,
+      "scope_count": 5,
       "expert_count": 8,
       "starting_price": 600.0,
       "from_price": 600.0,
@@ -318,6 +324,7 @@
           "web-marketing"
         ],
         "scopes": [
+          "on-page-seo",
           "seo-research",
           "content-strategy",
           "content-writing",
@@ -361,6 +368,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -391,6 +399,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -398,6 +407,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -474,6 +484,7 @@
           "usa",
           "uk",
           "germany",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -504,6 +515,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -563,6 +575,7 @@
           "usa",
           "uk",
           "germany",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -593,6 +606,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -649,6 +663,7 @@
           "uk",
           "germany",
           "france",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -679,6 +694,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -730,6 +746,7 @@
           "usa",
           "uk",
           "germany",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -760,6 +777,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -824,6 +842,7 @@
           "uk",
           "germany",
           "france",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -854,6 +873,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -946,6 +966,7 @@
           "france",
           "poland",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -976,6 +997,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -1011,7 +1033,7 @@
       "description": "خدمات تحسين محركات البحث بنطاق محدد: عمل تقني ومحتوى ونمو متعدد اللغات. تدقيق من $1,190، وبرامج تنفيذ بسعر ثابت من $1,990 لكل دورة.",
       "menu": "سيو SEO",
       "featured": true,
-      "scope_count": 7,
+      "scope_count": 8,
       "expert_count": 9,
       "starting_price": 1990.0,
       "from_price": 1990.0,
@@ -1031,6 +1053,7 @@
           "seo-audit",
           "technical-seo",
           "seo-research",
+          "on-page-seo",
           "local-seo",
           "content-strategy",
           "content-writing",
@@ -1075,6 +1098,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -1105,6 +1129,7 @@
           "switzerland",
           "taiwan",
           "thailand",
+          "turkey",
           "uae"
         ],
         "languages": [
@@ -1112,6 +1137,7 @@
           "french",
           "spanish",
           "polish",
+          "portuguese",
           "arabic",
           "bulgarian",
           "croatian",
@@ -1189,6 +1215,7 @@
           "usa",
           "uk",
           "germany",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -1258,6 +1285,7 @@
       "paid-social-for-apps": "إعلانات التواصل للتطبيقات",
       "aso-optimization": "تحسين ASO",
       "aso-localization": "توطين ASO",
+      "on-page-seo": "السيو داخل الصفحة",
       "seo-research": "أبحاث السيو",
       "content-strategy": "استراتيجية المحتوى",
       "content-writing": "كتابة المحتوى",
@@ -1316,6 +1344,7 @@
       "poland": "بولندا",
       "portugal": "البرتغال",
       "spain": "إسبانيا",
+      "australia": "أستراليا",
       "belgium": "بلجيكا",
       "bulgaria": "بلغاريا",
       "canada": "كندا",
@@ -1346,13 +1375,15 @@
       "malaysia": "ماليزيا",
       "romania": "رومانيا",
       "slovenia": "سلوفينيا",
-      "thailand": "تايلاند"
+      "thailand": "تايلاند",
+      "turkey": "تركيا"
     },
     "languages": {
       "english": "الإنجليزية",
       "french": "الفرنسية",
       "spanish": "الإسبانية",
       "polish": "البولندية",
+      "portuguese": "البرتغالية",
       "bulgarian": "البلغارية",
       "dutch": "الهولندية",
       "greek": "اليونانية",

@@ -167,7 +167,8 @@
       },
       "facets": {
         "scopes": [
-          "content-writing"
+          "content-writing",
+          "on-page-seo"
         ],
         "services": [
           "content"
@@ -321,6 +322,7 @@
         "countries": [
           "usa",
           "uk",
+          "australia",
           "ireland",
           "france",
           "germany"
@@ -457,6 +459,7 @@
     "scopes": {
       "google-ads-search": "Reklama w Google",
       "content-writing": "Copywriting SEO",
+      "on-page-seo": "SEO on page",
       "seo-research": "Analiza SEO"
     },
     "experts": {
@@ -482,6 +485,7 @@
       "spain": "Hiszpania",
       "usa": "USA",
       "uk": "Wielka Brytania",
+      "australia": "Australia",
       "ireland": "Irlandia",
       "france": "Francja",
       "germany": "Niemcy"

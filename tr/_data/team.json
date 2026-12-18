@@ -33,6 +33,8 @@
           "web-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-research",
           "technical-seo"
         ],
@@ -109,6 +111,7 @@
           "ecommerce"
         ],
         "countries": [
+          "australia",
           "indonesia",
           "malaysia",
           "new-zealand",
@@ -165,7 +168,9 @@
         "scopes": [
           "aso-localization",
           "aso-optimization",
+          "on-page-seo",
           "seo-research",
+          "ai-optimisation",
           "content-strategy",
           "content-writing",
           "copywriting",
@@ -198,6 +203,7 @@
         "countries": [
           "uk",
           "usa",
+          "australia",
           "austria",
           "belgium",
           "canada",
@@ -229,6 +235,7 @@
           "greek",
           "italian",
           "polish",
+          "portuguese",
           "spanish",
           "swedish"
         ],
@@ -295,6 +302,8 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-research",
           "technical-seo",
           "local-seo",
@@ -344,6 +353,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "canada",
           "china",
@@ -367,7 +377,8 @@
           "turkey"
         ],
         "languages": [
-          "english"
+          "english",
+          "portuguese"
         ],
         "blog-posts": [
           "how-ai-chooses-sources",
@@ -419,6 +430,8 @@
           "community-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-research",
           "technical-seo",
           "local-seo",
@@ -452,6 +465,7 @@
           "spain",
           "uk",
           "usa",
+          "australia",
           "austria",
           "belgium",
           "canada",
@@ -482,6 +496,7 @@
           "greek",
           "italian",
           "polish",
+          "portuguese",
           "swedish"
         ],
         "blog-posts": [
@@ -540,6 +555,7 @@
           "web-marketing"
         ],
         "scopes": [
+          "on-page-seo",
           "seo-research",
           "content-strategy",
           "content-writing",
@@ -583,6 +599,7 @@
           "poland",
           "uk",
           "usa",
+          "australia",
           "austria",
           "belgium",
           "canada",
@@ -611,6 +628,7 @@
           "dutch",
           "greek",
           "italian",
+          "portuguese",
           "spanish",
           "swedish"
         ]
@@ -652,6 +670,8 @@
           "web-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-audit",
           "seo-research",
           "technical-seo"
@@ -782,6 +802,7 @@
         "scopes": [
           "google-ads-search",
           "google-shopping",
+          "on-page-seo",
           "seo-audit",
           "technical-seo"
         ],
@@ -848,9 +869,11 @@
           "web-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "content-writing",
           "google-ads-search",
           "local-seo",
+          "on-page-seo",
           "seo-audit",
           "seo-research"
         ],
@@ -1036,6 +1059,8 @@
           "search-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
+          "on-page-seo",
           "seo-audit",
           "seo-research",
           "technical-seo"
@@ -1138,6 +1163,7 @@
           "usa",
           "portugal",
           "poland",
+          "australia",
           "belgium",
           "canada",
           "china",
@@ -1185,6 +1211,8 @@
       "marketing-operations": "Pazarlama Operasyonları"
     },
     "scopes": {
+      "ai-optimisation": "Yapay Zekâ Optimizasyonu",
+      "on-page-seo": "On Page SEO",
       "seo-research": "SEO Araştırması",
       "technical-seo": "Teknik SEO",
       "google-ads-search": "Google Ads Arama Ağı",
@@ -1241,6 +1269,7 @@
       "uk": "Birleşik Krallık",
       "usa": "ABD",
       "turkey": "Türkiye",
+      "australia": "Avustralya",
       "indonesia": "Endonezya",
       "malaysia": "Malezya",
       "new-zealand": "Yeni Zelanda",
@@ -1278,6 +1307,7 @@
       "greek": "Yunanca",
       "italian": "İtalyanca",
       "polish": "Lehçe",
+      "portuguese": "Portekizce",
       "spanish": "İspanyolca",
       "swedish": "İsveççe",
       "arabic": "Arapça",

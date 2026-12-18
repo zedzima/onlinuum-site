@@ -1,6 +1,100 @@
 {
   "countries": [
     {
+      "slug": "australia",
+      "url": "/countries/australia",
+      "title": "Online-Marketing-Agentur für Australien",
+      "description": "Online-Marketing in Australien für internationale Marken: Leistungen mit festem Umfang und australische Muttersprachler als Experten. Jetzt starten.",
+      "menu": "Australien",
+      "featured": false,
+      "flag": "🇦🇺",
+      "population_total": "26.8M",
+      "population_total_raw": 26768600,
+      "official_languages_count": 3,
+      "significant_languages_count": 3,
+      "dominant_language_name": "Englisch",
+      "dominant_language_code": "en",
+      "scope_count": 12,
+      "service_count": 12,
+      "expert_count": 6,
+      "case_count": 1,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "community-marketing",
+          "brand-marketing",
+          "app-marketing"
+        ],
+        "scopes": [
+          "ai-optimisation",
+          "technical-seo",
+          "local-seo",
+          "on-page-seo",
+          "seo-research",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "app-store-cro",
+          "app-retention"
+        ],
+        "experts": [
+          "elena-grakovich",
+          "anastasiya-antoniuk",
+          "dima-gerko",
+          "vitali-bakun",
+          "dmitriy-razakhatsky",
+          "aldillah-melisa-febryana"
+        ],
+        "cases": [
+          "product-launch-consulting"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "social-media",
+          "aso",
+          "orm",
+          "paid-social",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing"
+        ],
+        "languages": [
+          "english",
+          "italian"
+        ],
+        "positions": [
+          "seo-expert"
+        ]
+      }
+    },
+    {
       "slug": "austria",
       "url": "/countries/austria",
       "title": "Marketing Agentur Österreich: Online-Marketing für DACH",
@@ -14,7 +108,7 @@
       "significant_languages_count": 5,
       "dominant_language_name": "Deutsch",
       "dominant_language_code": "de",
-      "scope_count": 13,
+      "scope_count": 15,
       "service_count": 5,
       "expert_count": 4,
       "case_count": 0,
@@ -31,7 +125,9 @@
         ],
         "scopes": [
           "technical-seo",
+          "ai-optimisation",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -108,7 +204,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -126,8 +222,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -204,7 +302,7 @@
       "significant_languages_count": 5,
       "dominant_language_name": "Bulgarisch",
       "dominant_language_code": "bg",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 1,
       "case_count": 0,
@@ -222,8 +320,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -290,7 +390,7 @@
       "significant_languages_count": 11,
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
-      "scope_count": 13,
+      "scope_count": 15,
       "service_count": 12,
       "expert_count": 6,
       "case_count": 0,
@@ -308,8 +408,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -386,7 +488,7 @@
       "significant_languages_count": 1,
       "dominant_language_name": "Chinesisch",
       "dominant_language_code": "zh",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -404,8 +506,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -470,7 +574,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Griechisch",
       "dominant_language_code": "el",
-      "scope_count": 7,
+      "scope_count": 9,
       "service_count": 8,
       "expert_count": 0,
       "case_count": 0,
@@ -486,8 +590,10 @@
           "brand-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "google-ads-search",
           "ppc-audit",
@@ -543,7 +649,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Tschechisch",
       "dominant_language_code": "cs",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -561,8 +667,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -632,7 +740,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Dänisch",
       "dominant_language_code": "da",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
@@ -650,8 +758,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -714,7 +824,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Estnisch",
       "dominant_language_code": "et",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 0,
       "case_count": 1,
@@ -732,8 +842,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -797,7 +909,7 @@
       "significant_languages_count": 20,
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 6,
       "case_count": 2,
@@ -815,8 +927,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -878,6 +992,7 @@
           "dutch",
           "swedish",
           "greek",
+          "portuguese",
           "bulgarian",
           "slovak",
           "croatian"
@@ -904,7 +1019,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Finnisch",
       "dominant_language_code": "fi",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
@@ -922,8 +1037,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -985,7 +1102,7 @@
       "significant_languages_count": 6,
       "dominant_language_name": "Französisch",
       "dominant_language_code": "fr",
-      "scope_count": 20,
+      "scope_count": 22,
       "service_count": 8,
       "expert_count": 8,
       "case_count": 1,
@@ -1002,8 +1119,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -1066,7 +1185,8 @@
           "english",
           "spanish",
           "german",
-          "italian"
+          "italian",
+          "portuguese"
         ],
         "blog-posts": [
           "seo-packages-comparison"
@@ -1099,7 +1219,7 @@
       "significant_languages_count": 9,
       "dominant_language_name": "Deutsch",
       "dominant_language_code": "de",
-      "scope_count": 25,
+      "scope_count": 27,
       "service_count": 12,
       "expert_count": 8,
       "case_count": 1,
@@ -1117,8 +1237,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -1230,7 +1352,7 @@
       "significant_languages_count": 5,
       "dominant_language_name": "Griechisch",
       "dominant_language_code": "el",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -1248,8 +1370,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -1321,7 +1445,7 @@
       "significant_languages_count": 2,
       "dominant_language_name": "Indonesisch",
       "dominant_language_code": "id",
-      "scope_count": 8,
+      "scope_count": 10,
       "service_count": 11,
       "expert_count": 3,
       "case_count": 0,
@@ -1341,7 +1465,9 @@
         "scopes": [
           "seo-research",
           "technical-seo",
+          "on-page-seo",
           "local-seo",
+          "ai-optimisation",
           "google-ads-search",
           "google-shopping",
           "ppc-audit",
@@ -1403,7 +1529,7 @@
       "significant_languages_count": 2,
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 6,
       "case_count": 1,
@@ -1421,8 +1547,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -1495,7 +1623,7 @@
       "significant_languages_count": 7,
       "dominant_language_name": "Hebräisch",
       "dominant_language_code": "he",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -1513,8 +1641,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -1592,7 +1722,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Italienisch",
       "dominant_language_code": "it",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -1610,8 +1740,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -1690,7 +1822,7 @@
       "significant_languages_count": 1,
       "dominant_language_name": "Japanisch",
       "dominant_language_code": "ja",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -1708,8 +1840,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -1784,7 +1918,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Französisch",
       "dominant_language_code": "fr",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
@@ -1802,8 +1936,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -1845,7 +1981,8 @@
         "languages": [
           "french",
           "german",
-          "english"
+          "english",
+          "portuguese"
         ],
         "positions": [
           "seo-expert"
@@ -1866,7 +2003,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Malaiisch",
       "dominant_language_code": "ms",
-      "scope_count": 7,
+      "scope_count": 9,
       "service_count": 9,
       "expert_count": 2,
       "case_count": 0,
@@ -1882,8 +2019,10 @@
           "brand-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-audit",
           "seo-research",
           "google-ads-search",
@@ -1942,7 +2081,7 @@
       "significant_languages_count": 3,
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
@@ -1960,8 +2099,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -2023,7 +2164,7 @@
       "significant_languages_count": 6,
       "dominant_language_name": "Niederländisch",
       "dominant_language_code": "nl",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 6,
       "case_count": 0,
@@ -2041,8 +2182,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -2124,7 +2267,7 @@
       "significant_languages_count": 1,
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 6,
       "case_count": 0,
@@ -2142,8 +2285,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -2212,7 +2357,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Polnisch",
       "dominant_language_code": "pl",
-      "scope_count": 20,
+      "scope_count": 22,
       "service_count": 6,
       "expert_count": 5,
       "case_count": 0,
@@ -2229,8 +2374,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "seo-research",
+          "on-page-seo",
           "local-seo",
           "aso-optimization",
           "aso-localization",
@@ -2320,7 +2467,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Portugiesisch",
       "dominant_language_code": "pt",
-      "scope_count": 13,
+      "scope_count": 15,
       "service_count": 5,
       "expert_count": 5,
       "case_count": 0,
@@ -2336,8 +2483,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "seo-research",
+          "on-page-seo",
           "local-seo",
           "aso-optimization",
           "aso-localization",
@@ -2381,6 +2530,7 @@
           "crypto"
         ],
         "languages": [
+          "portuguese",
           "english",
           "french",
           "spanish"
@@ -2416,7 +2566,7 @@
       "significant_languages_count": 5,
       "dominant_language_name": "Rumänisch",
       "dominant_language_code": "ro",
-      "scope_count": 7,
+      "scope_count": 9,
       "service_count": 8,
       "expert_count": 1,
       "case_count": 0,
@@ -2432,8 +2582,10 @@
           "brand-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "google-ads-search",
           "google-shopping",
@@ -2492,7 +2644,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
-      "scope_count": 14,
+      "scope_count": 16,
       "service_count": 12,
       "expert_count": 6,
       "case_count": 0,
@@ -2510,8 +2662,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "seo-audit",
           "google-ads-search",
@@ -2584,7 +2738,7 @@
       "significant_languages_count": 6,
       "dominant_language_name": "Slowakisch",
       "dominant_language_code": "sk",
-      "scope_count": 7,
+      "scope_count": 9,
       "service_count": 12,
       "expert_count": 0,
       "case_count": 0,
@@ -2602,8 +2756,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "content-strategy",
           "content-writing",
@@ -2663,7 +2819,7 @@
       "significant_languages_count": 4,
       "dominant_language_name": "Slowenisch",
       "dominant_language_code": "sl",
-      "scope_count": 8,
+      "scope_count": 10,
       "service_count": 9,
       "expert_count": 0,
       "case_count": 0,
@@ -2679,8 +2835,10 @@
           "brand-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "seo-audit",
           "content-strategy",
@@ -2737,7 +2895,7 @@
       "significant_languages_count": 1,
       "dominant_language_name": "Koreanisch",
       "dominant_language_code": "ko",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -2755,8 +2913,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -2830,7 +2990,7 @@
       "significant_languages_count": 3,
       "dominant_language_name": "Spanisch",
       "dominant_language_code": "es",
-      "scope_count": 17,
+      "scope_count": 19,
       "service_count": 6,
       "expert_count": 7,
       "case_count": 1,
@@ -2847,8 +3007,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "seo-research",
+          "on-page-seo",
           "local-seo",
           "aso-optimization",
           "aso-localization",
@@ -2938,7 +3100,7 @@
       "significant_languages_count": 3,
       "dominant_language_name": "Schwedisch",
       "dominant_language_code": "sv",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -2956,8 +3118,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -3027,7 +3191,7 @@
       "significant_languages_count": 5,
       "dominant_language_name": "Deutsch",
       "dominant_language_code": "de",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -3045,8 +3209,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -3097,7 +3263,8 @@
           "german",
           "english",
           "french",
-          "italian"
+          "italian",
+          "portuguese"
         ],
         "positions": [
           "seo-expert",
@@ -3124,7 +3291,7 @@
       "significant_languages_count": 1,
       "dominant_language_name": "Chinesisch",
       "dominant_language_code": "zh",
-      "scope_count": 10,
+      "scope_count": 12,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -3142,8 +3309,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -3208,7 +3377,7 @@
       "significant_languages_count": 3,
       "dominant_language_name": "Thailändisch",
       "dominant_language_code": "th",
-      "scope_count": 7,
+      "scope_count": 9,
       "service_count": 9,
       "expert_count": 2,
       "case_count": 0,
@@ -3225,7 +3394,9 @@
           "brand-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "local-seo",
+          "on-page-seo",
           "seo-audit",
           "seo-research",
           "technical-seo",
@@ -3275,6 +3446,88 @@
       }
     },
     {
+      "slug": "turkey",
+      "url": "/countries/turkey",
+      "title": "Online-Marketing in der Türkei: SEO, SEA und Content",
+      "description": "Online-Marketing in der Türkei für internationale Unternehmen: türkische Muttersprachler, lokale Plattformen, Module zum Festpreis, feste Ansprechpartner.",
+      "menu": "Türkei",
+      "featured": false,
+      "flag": "🇹🇷",
+      "population_total": "84.1M",
+      "population_total_raw": 84119500,
+      "official_languages_count": 2,
+      "significant_languages_count": 2,
+      "dominant_language_name": "Türkisch",
+      "dominant_language_code": "tr",
+      "scope_count": 8,
+      "service_count": 8,
+      "expert_count": 4,
+      "case_count": 0,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "brand-marketing"
+        ],
+        "scopes": [
+          "ai-optimisation",
+          "technical-seo",
+          "local-seo",
+          "on-page-seo",
+          "seo-research",
+          "google-ads-search",
+          "ppc-audit",
+          "telegram-ads"
+        ],
+        "experts": [
+          "alaaddin-saracyakupoglu",
+          "dima-gerko",
+          "halil-ibrahim-canbay",
+          "syed-rafey"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "orm",
+          "paid-social",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "fintech",
+          "automotive",
+          "manufacturing",
+          "crypto"
+        ],
+        "languages": [
+          "turkish",
+          "english"
+        ],
+        "positions": [
+          "seo-expert",
+          "marketing-consultant",
+          "social-media-manager"
+        ]
+      }
+    },
+    {
       "slug": "uk",
       "url": "/countries/uk",
       "title": "Mehrsprachige SEO UK: Online-Marketing für Großbritannien",
@@ -3288,7 +3541,7 @@
       "significant_languages_count": 9,
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
-      "scope_count": 25,
+      "scope_count": 27,
       "service_count": 12,
       "expert_count": 9,
       "case_count": 1,
@@ -3306,8 +3559,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -3410,7 +3665,7 @@
       "significant_languages_count": 2,
       "dominant_language_name": "Englisch",
       "dominant_language_code": "en",
-      "scope_count": 25,
+      "scope_count": 27,
       "service_count": 12,
       "expert_count": 10,
       "case_count": 3,
@@ -3428,8 +3683,10 @@
           "app-marketing"
         ],
         "scopes": [
+          "ai-optimisation",
           "technical-seo",
           "local-seo",
+          "on-page-seo",
           "seo-research",
           "aso-optimization",
           "aso-localization",
@@ -3527,16 +3784,18 @@
       "search-marketing": "Suchmaschinenmarketing",
       "growth-marketing": "Growth-Marketing",
       "web-marketing": "Web-Marketing",
-      "community-marketing": "Community-Marketing",
-      "product-marketing": "Produktmarketing",
-      "brand-marketing": "Markenmarketing",
-      "app-marketing": "App-Marketing",
       "performance-marketing": "Performance-Marketing",
-      "marketing-operations": "Marketing-Operations"
+      "product-marketing": "Produktmarketing",
+      "marketing-operations": "Marketing-Operations",
+      "community-marketing": "Community-Marketing",
+      "brand-marketing": "Markenmarketing",
+      "app-marketing": "App-Marketing"
     },
     "scopes": {
+      "ai-optimisation": "KI-Optimierung",
       "technical-seo": "Technisches SEO",
       "local-seo": "Lokales SEO",
+      "on-page-seo": "Onpage-SEO",
       "seo-research": "SEO-Recherche",
       "aso-optimization": "ASO-Optimierung",
       "aso-localization": "App-Lokalisierung",
@@ -3562,56 +3821,64 @@
       "telegram-channel-placements": "Platzierungen in Telegram-Kanälen"
     },
     "experts": {
-      "anastasiya-antoniuk": "Anastasiya Antoniuk",
       "elena-grakovich": "Elena Grakovich",
+      "anastasiya-antoniuk": "Anastasiya Antoniuk",
       "dima-gerko": "Dima Gerko",
-      "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
       "vitali-bakun": "Vitali Bakun",
+      "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
+      "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
       "halil-ibrahim-canbay": "Halil İbrahim Canbay",
       "gael-balouek": "Gael Balouek",
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu",
       "levy-van-t-hoogt": "Levy van 't Hoogt",
       "moataz-yacoubian": "Moataz Yacoubian",
       "shani-mor": "Shani Mor",
-      "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
       "robmar-macallums": "Robmar Macallums",
       "syed-rafey": "Syed Rafey"
     },
+    "cases": {
+      "product-launch-consulting": "Case Study zur Markteinführung",
+      "alvadi": "ALVADI",
+      "bamboo-ppc-landing-pages": "Bamboo Group",
+      "crypto-content-marketing": "Content-Marketing für Krypto",
+      "kooraroo-ppc-campaign": "Case Study: Betreuung einer PPC-Kampagne",
+      "supreme-hot-bot-international-ppc": "Internationale PPC Case Study"
+    },
     "solutions": {
       "b2b-digital-marketing": "B2B-Marketing",
+      "digital-marketing-consulting": "Online-Marketing-Beratung",
       "global-seo": "Globales SEO",
       "multilingual-seo": "Mehrsprachige SEO",
       "outsource-digital-marketing": "Marketing-Outsourcing",
-      "digital-marketing-consulting": "Online-Marketing-Beratung",
       "seo-ecommerce": "SEO für Online-Shops"
     },
     "services": {
       "content": "Content-Marketing",
-      "aso": "App-Store-Optimierung",
-      "app-user-acquisition": "User Acquisition für Apps",
-      "app-conversion-retention": "App-Conversion und Retention",
-      "seo": "SEO-Leistungen",
       "cro": "Conversion-Optimierung",
       "email": "E-Mail-Marketing",
       "marketplace-management": "Marketplace-Management",
       "social-media": "Social Media Betreuung",
+      "aso": "App-Store-Optimierung",
       "orm": "Reputationsmanagement",
       "paid-social": "Social-Media-Werbung",
+      "app-user-acquisition": "User Acquisition für Apps",
+      "app-conversion-retention": "App-Conversion und Retention",
+      "seo": "SEO-Leistungen",
       "ppc": "Google Ads"
     },
     "industries": {
       "ecommerce": "E-Commerce",
       "saas": "SaaS",
+      "fintech": "Fintech und Banken",
       "automotive": "Automobilbranche",
       "manufacturing": "Fertigung",
-      "fintech": "Fintech und Banken",
       "crypto": "Krypto"
     },
     "languages": {
-      "german": "Deutsch",
       "english": "Englisch",
-      "french": "Französisch",
       "italian": "Italienisch",
+      "german": "Deutsch",
+      "french": "Französisch",
       "croatian": "Kroatisch",
       "dutch": "Niederländisch",
       "bulgarian": "Bulgarisch",
@@ -3622,19 +3889,12 @@
       "slovak": "Slowakisch",
       "swedish": "Schwedisch",
       "polish": "Polnisch",
+      "portuguese": "Portugiesisch",
       "indonesian": "Indonesisch",
       "hebrew": "Hebräisch",
       "japanese": "Japanisch",
       "korean": "Koreanisch",
       "thai": "Thailändisch"
-    },
-    "blog-posts": {
-      "seo-packages-comparison": "SEO-Pakete im Vergleich",
-      "gdpr-compliant": "DSGVO-konforme Website",
-      "how-ai-chooses-sources": "Wie KI Quellen wählt",
-      "why-seo-matters-in-2026": "Warum SEO 2026 wichtig ist",
-      "analysis-of-search-demand": "Suchanfragen-Analyse",
-      "semrush-competitor-analysis": "Konkurrenzanalyse mit Semrush"
     },
     "positions": {
       "seo-expert": "SEO Manager",
@@ -3650,13 +3910,13 @@
       "marketing-consultant": "Marketingberater",
       "ppc-specialist": "SEA Manager"
     },
-    "cases": {
-      "alvadi": "ALVADI",
-      "bamboo-ppc-landing-pages": "Bamboo Group",
-      "product-launch-consulting": "Case Study zur Markteinführung",
-      "crypto-content-marketing": "Content-Marketing für Krypto",
-      "kooraroo-ppc-campaign": "Case Study: Betreuung einer PPC-Kampagne",
-      "supreme-hot-bot-international-ppc": "Internationale PPC Case Study"
+    "blog-posts": {
+      "seo-packages-comparison": "SEO-Pakete im Vergleich",
+      "gdpr-compliant": "DSGVO-konforme Website",
+      "how-ai-chooses-sources": "Wie KI Quellen wählt",
+      "why-seo-matters-in-2026": "Warum SEO 2026 wichtig ist",
+      "analysis-of-search-demand": "Suchanfragen-Analyse",
+      "semrush-competitor-analysis": "Konkurrenzanalyse mit Semrush"
     }
   }
 }

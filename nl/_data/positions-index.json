@@ -87,6 +87,7 @@
           "italian",
           "dutch",
           "polish",
+          "portuguese",
           "hebrew",
           "arabic",
           "japanese",
@@ -222,6 +223,7 @@
           "french",
           "spanish",
           "italian",
+          "portuguese",
           "japanese",
           "korean"
         ]
@@ -479,6 +481,7 @@
           "italian",
           "dutch",
           "polish",
+          "portuguese",
           "arabic",
           "hebrew",
           "japanese",
@@ -624,6 +627,7 @@
           "italian",
           "dutch",
           "polish",
+          "portuguese",
           "hebrew",
           "arabic",
           "japanese",
@@ -772,6 +776,7 @@
           "italian",
           "dutch",
           "polish",
+          "portuguese",
           "hebrew",
           "arabic",
           "japanese",
@@ -910,6 +915,7 @@
           "netherlands",
           "poland",
           "sweden",
+          "turkey",
           "japan"
         ],
         "languages": [
@@ -920,6 +926,7 @@
           "polish",
           "swedish",
           "turkish",
+          "portuguese",
           "japanese",
           "arabic",
           "english"
@@ -1062,6 +1069,7 @@
           "italian",
           "dutch",
           "polish",
+          "portuguese",
           "hebrew",
           "arabic",
           "japanese",
@@ -1202,6 +1210,7 @@
           "italian",
           "dutch",
           "polish",
+          "portuguese",
           "hebrew",
           "arabic",
           "japanese",
@@ -1296,6 +1305,8 @@
         "scopes": [
           "technical-seo",
           "seo-research",
+          "on-page-seo",
+          "ai-optimisation",
           "local-seo",
           "content-strategy",
           "seo-audit"
@@ -1335,6 +1346,7 @@
           "poland",
           "portugal",
           "spain",
+          "australia",
           "belgium",
           "bulgaria",
           "canada",
@@ -1364,12 +1376,14 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "thailand"
+          "thailand",
+          "turkey"
         ],
         "languages": [
           "english",
           "italian",
           "polish",
+          "portuguese",
           "arabic",
           "hebrew",
           "japanese",
@@ -1505,6 +1519,7 @@
         "countries": [
           "thailand",
           "cyprus",
+          "turkey",
           "israel",
           "germany",
           "poland",
@@ -1519,6 +1534,7 @@
           "italian",
           "polish",
           "dutch",
+          "portuguese",
           "arabic",
           "hebrew"
         ]
@@ -1662,6 +1678,7 @@
           "italian",
           "dutch",
           "polish",
+          "portuguese",
           "hebrew",
           "arabic",
           "japanese",
@@ -1749,10 +1766,12 @@
       "usa": "Verenigde Staten",
       "uk": "Verenigd Koninkrijk",
       "sweden": "Zweden",
+      "turkey": "Turkije",
       "indonesia": "Indonesië",
       "malaysia": "Maleisië",
       "singapore": "Singapore",
       "thailand": "Thailand",
+      "australia": "Australië",
       "bulgaria": "Bulgarije",
       "canada": "Canada",
       "china": "China",
@@ -1779,6 +1798,7 @@
       "italian": "Italiaans",
       "dutch": "Nederlands",
       "polish": "Pools",
+      "portuguese": "Portugees",
       "hebrew": "Hebreeuws",
       "arabic": "Arabisch",
       "japanese": "Japans",
@@ -1812,6 +1832,8 @@
       "youtube-ads": "YouTube Ads-beheer",
       "local-services-ads": "Local Services Ads-beheer",
       "technical-seo": "Technische SEO",
+      "on-page-seo": "On-page SEO",
+      "ai-optimisation": "AI-optimalisatie",
       "seo-audit": "SEO-audit",
       "telegram-channel-placements": "Telegram-kanaalplaatsingen",
       "youtube-creator-pilot": "YouTube-creatorpilot",
