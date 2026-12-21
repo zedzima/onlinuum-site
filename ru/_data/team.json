@@ -1,6 +1,58 @@
 {
   "experts": [
     {
+      "slug": "ailin-pizarro",
+      "url": "/team/ailin-pizarro",
+      "title": "Айлин Писарро",
+      "description": "Контент-стратегия на испанском, продуктовые коммуникации SaaS, процессы подготовки соцконтента и карточки товаров для испаноязычного бизнеса.",
+      "role": "Специалист по контенту на испанском и маркетингу SaaS",
+      "avatar": "_media/images/team/Ailin-Pizarro.jpg",
+      "experience_value": "3+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "spanish"
+      ],
+      "countries": [],
+      "industries": [
+        "ecommerce",
+        "retail",
+        "saas"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "brand-marketing",
+          "community-marketing",
+          "product-marketing"
+        ],
+        "scopes": [
+          "content-writing",
+          "content-strategy",
+          "social-content-creation"
+        ],
+        "services": [
+          "content",
+          "social-media",
+          "marketplace-management",
+          "automation"
+        ],
+        "industries": [
+          "ecommerce",
+          "retail",
+          "saas"
+        ],
+        "languages": [
+          "spanish"
+        ],
+        "positions": [
+          "content-writer"
+        ]
+      }
+    },
+    {
       "slug": "aina-rakotondrabe",
       "url": "/team/aina-rakotondrabe",
       "title": "Аина Ракотондрабе",
@@ -1341,6 +1393,68 @@
           "portuguese",
           "spanish",
           "swedish"
+        ]
+      }
+    },
+    {
+      "slug": "felipe-tofani",
+      "url": "/team/felipe-tofani",
+      "title": "Фелипе Тофани",
+      "description": "Маркетинговая локализация и транскреация на английском, бразильском португальском и испанском: веб-страницы, реклама, технические каталоги и LQA.",
+      "role": "Переводчик и транскреатор: английский и португальский",
+      "avatar": "_media/images/team/Felipe-Tofani.jpg",
+      "experience_value": "13+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "english",
+        "portuguese",
+        "spanish"
+      ],
+      "countries": [
+        "usa",
+        "brazil"
+      ],
+      "industries": [
+        "automotive",
+        "healthcare",
+        "hospitality"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "brand-marketing",
+          "web-marketing",
+          "search-marketing"
+        ],
+        "scopes": [
+          "content-localization",
+          "transcreation",
+          "copywriting"
+        ],
+        "services": [
+          "content",
+          "seo",
+          "automation"
+        ],
+        "industries": [
+          "automotive",
+          "healthcare",
+          "hospitality"
+        ],
+        "countries": [
+          "usa",
+          "brazil"
+        ],
+        "languages": [
+          "english",
+          "portuguese",
+          "spanish"
+        ],
+        "positions": [
+          "content-writer"
         ]
       }
     },
@@ -3711,20 +3825,21 @@
   ],
   "labels": {
     "domains": {
+      "brand-marketing": "Бренд-маркетинг",
+      "community-marketing": "Комьюнити-маркетинг",
+      "product-marketing": "Продуктовый маркетинг",
       "search-marketing": "Поисковый маркетинг",
       "web-marketing": "Веб-маркетинг",
       "performance-marketing": "Performance-маркетинг",
       "app-marketing": "Маркетинг приложений",
       "growth-marketing": "Growth-маркетинг",
-      "product-marketing": "Продуктовый маркетинг",
-      "brand-marketing": "Бренд-маркетинг",
-      "community-marketing": "Комьюнити-маркетинг",
       "marketing-operations": "Маркетинговые операции"
     },
     "scopes": {
-      "ai-optimisation": "ИИ-оптимизация",
-      "content-strategy": "Контент-стратегия",
       "content-writing": "Написание статей",
+      "content-strategy": "Контент-стратегия",
+      "social-content-creation": "Контент для соцсетей",
+      "ai-optimisation": "ИИ-оптимизация",
       "on-page-seo": "Внутренняя оптимизация",
       "seo-research": "SEO-исследование",
       "cross-market-setup": "Настройка мультирегионального SEO",
@@ -3754,7 +3869,6 @@
       "google-app-campaigns": "Google UAC",
       "paid-social-for-apps": "Реклама в соцсетях",
       "local-services-ads": "Реклама Local Services Ads",
-      "social-content-creation": "Контент для соцсетей",
       "linkedin-ads": "Реклама в LinkedIn",
       "instagram-marketing": "Продвижение в Instagram",
       "social-media-management": "Ведение соцсетей",
@@ -3762,30 +3876,30 @@
       "linkedin-marketing": "Продвижение в LinkedIn"
     },
     "services": {
+      "content": "Контент-маркетинг",
+      "social-media": "Социальные сети",
+      "marketplace-management": "Продвижение на маркетплейсах",
+      "automation": "Автоматизация маркетинга",
       "aeo": "AEO",
       "analytics": "Аналитика и данные",
-      "content": "Контент-маркетинг",
       "seo": "SEO",
       "paid-social": "Таргетированная реклама",
       "ppc": "Контекстная реклама",
       "web-development": "Разработка сайтов",
       "aso": "ASO",
       "video": "Видеомаркетинг",
-      "marketplace-management": "Продвижение на маркетплейсах",
       "app-conversion-retention": "Конверсия и удержание",
       "cro": "CRO",
-      "automation": "Автоматизация маркетинга",
       "app-user-acquisition": "Привлечение пользователей",
       "email": "Email-маркетинг",
-      "social-media": "Социальные сети",
       "pr": "PR-продвижение"
     },
     "industries": {
       "ecommerce": "Интернет-магазины",
+      "retail": "Ритейл",
+      "saas": "SaaS",
       "healthcare": "Медицина",
       "hospitality": "Гостеприимство",
-      "saas": "SaaS",
-      "retail": "Ритейл",
       "fmcg": "FMCG",
       "automotive": "Автобизнес",
       "fintech": "Финтех",
@@ -3794,6 +3908,38 @@
       "pharma": "Фарма и life sciences",
       "game-studios": "Игровые студии",
       "crypto": "Криптовалюта"
+    },
+    "languages": {
+      "spanish": "Испанский",
+      "english": "Английский",
+      "french": "Французский",
+      "turkish": "Турецкий",
+      "indonesian": "Индонезийский",
+      "italian": "Итальянский",
+      "russian": "Русский",
+      "czech": "Чешский",
+      "dutch": "Нидерландский",
+      "german": "Немецкий",
+      "greek": "Греческий",
+      "polish": "Польский",
+      "portuguese": "Португальский",
+      "swedish": "Шведский",
+      "ukrainian": "Украинский",
+      "arabic": "Арабский",
+      "urdu": "Урду",
+      "hebrew": "Иврит",
+      "latvian": "Латышский",
+      "japanese": "Японский"
+    },
+    "positions": {
+      "content-writer": "Копирайтер",
+      "seo-expert": "SEO-специалист",
+      "ppc-specialist": "PPC-специалист",
+      "aso-specialist": "ASO-специалист",
+      "email-marketing-specialist": "Email-маркетолог",
+      "social-media-manager": "SMM-менеджер",
+      "marketing-consultant": "Консультант по маркетингу",
+      "video-marketing-specialist": "YouTube-менеджер"
     },
     "countries": {
       "canada": "Канада",
@@ -3836,38 +3982,6 @@
       "bulgaria": "Болгария",
       "romania": "Румыния",
       "cyprus": "Кипр"
-    },
-    "languages": {
-      "english": "Английский",
-      "french": "Французский",
-      "turkish": "Турецкий",
-      "indonesian": "Индонезийский",
-      "italian": "Итальянский",
-      "spanish": "Испанский",
-      "russian": "Русский",
-      "czech": "Чешский",
-      "dutch": "Нидерландский",
-      "german": "Немецкий",
-      "greek": "Греческий",
-      "polish": "Польский",
-      "portuguese": "Португальский",
-      "swedish": "Шведский",
-      "ukrainian": "Украинский",
-      "arabic": "Арабский",
-      "urdu": "Урду",
-      "hebrew": "Иврит",
-      "latvian": "Латышский",
-      "japanese": "Японский"
-    },
-    "positions": {
-      "seo-expert": "SEO-специалист",
-      "content-writer": "Копирайтер",
-      "ppc-specialist": "PPC-специалист",
-      "aso-specialist": "ASO-специалист",
-      "email-marketing-specialist": "Email-маркетолог",
-      "social-media-manager": "SMM-менеджер",
-      "marketing-consultant": "Консультант по маркетингу",
-      "video-marketing-specialist": "YouTube-менеджер"
     },
     "solutions": {
       "b2b-digital-marketing": "B2B-маркетинг",

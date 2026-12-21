@@ -1,6 +1,58 @@
 {
   "experts": [
     {
+      "slug": "ailin-pizarro",
+      "url": "/team/ailin-pizarro",
+      "title": "Ailin Pizarro",
+      "description": "Spanish content strategy, SaaS product communication, social content workflows and ecommerce product listings for Spanish-speaking businesses.",
+      "role": "Spanish Content & SaaS Marketing Specialist",
+      "avatar": "_media/images/team/Ailin-Pizarro.jpg",
+      "experience_value": "3+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "spanish"
+      ],
+      "countries": [],
+      "industries": [
+        "ecommerce",
+        "retail",
+        "saas"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "brand-marketing",
+          "community-marketing",
+          "product-marketing"
+        ],
+        "scopes": [
+          "content-writing",
+          "content-strategy",
+          "social-content-creation"
+        ],
+        "services": [
+          "content",
+          "social-media",
+          "marketplace-management",
+          "automation"
+        ],
+        "industries": [
+          "ecommerce",
+          "retail",
+          "saas"
+        ],
+        "languages": [
+          "spanish"
+        ],
+        "positions": [
+          "content-writer"
+        ]
+      }
+    },
+    {
       "slug": "aina-rakotondrabe",
       "url": "/team/aina-rakotondrabe",
       "title": "Aina Rakotondrabe",
@@ -1341,6 +1393,68 @@
           "portuguese",
           "spanish",
           "swedish"
+        ]
+      }
+    },
+    {
+      "slug": "felipe-tofani",
+      "url": "/team/felipe-tofani",
+      "title": "Felipe Tofani",
+      "description": "Marketing localisation and transcreation in English, Brazilian Portuguese and Spanish: web pages, ad copy, technical catalogues and linguistic QA.",
+      "role": "English & Portuguese Translator and Transcreator",
+      "avatar": "_media/images/team/Felipe-Tofani.jpg",
+      "experience_value": "13+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "english",
+        "portuguese",
+        "spanish"
+      ],
+      "countries": [
+        "usa",
+        "brazil"
+      ],
+      "industries": [
+        "automotive",
+        "healthcare",
+        "hospitality"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "brand-marketing",
+          "web-marketing",
+          "search-marketing"
+        ],
+        "scopes": [
+          "content-localization",
+          "transcreation",
+          "copywriting"
+        ],
+        "services": [
+          "content",
+          "seo",
+          "automation"
+        ],
+        "industries": [
+          "automotive",
+          "healthcare",
+          "hospitality"
+        ],
+        "countries": [
+          "usa",
+          "brazil"
+        ],
+        "languages": [
+          "english",
+          "portuguese",
+          "spanish"
+        ],
+        "positions": [
+          "content-writer"
         ]
       }
     },
@@ -3711,20 +3825,21 @@
   ],
   "labels": {
     "domains": {
+      "brand-marketing": "Brand Marketing",
+      "community-marketing": "Community Marketing",
+      "product-marketing": "Product Marketing",
       "search-marketing": "Search Marketing",
       "web-marketing": "Web Marketing",
       "performance-marketing": "Performance Marketing",
       "app-marketing": "App Marketing",
       "growth-marketing": "Growth Marketing",
-      "product-marketing": "Product Marketing",
-      "brand-marketing": "Brand Marketing",
-      "community-marketing": "Community Marketing",
       "marketing-operations": "Marketing Operations"
     },
     "scopes": {
-      "ai-optimisation": "AI Optimisation",
-      "content-strategy": "Content Strategy",
       "content-writing": "Content Writing",
+      "content-strategy": "Content Strategy",
+      "social-content-creation": "Social Content Creation",
+      "ai-optimisation": "AI Optimisation",
       "on-page-seo": "On-Page SEO",
       "seo-research": "SEO Research",
       "cross-market-setup": "International SEO Setup",
@@ -3754,7 +3869,6 @@
       "google-app-campaigns": "Google App Campaigns",
       "paid-social-for-apps": "Paid Social for Apps",
       "local-services-ads": "Local Services Ads",
-      "social-content-creation": "Social Content Creation",
       "linkedin-ads": "LinkedIn Ads",
       "instagram-marketing": "Instagram Marketing",
       "social-media-management": "Social Media Management",
@@ -3762,30 +3876,30 @@
       "linkedin-marketing": "LinkedIn Marketing"
     },
     "services": {
+      "content": "Content Marketing",
+      "social-media": "Social Media",
+      "marketplace-management": "Marketplace Management",
+      "automation": "Marketing Automation",
       "aeo": "AEO",
       "analytics": "Analytics & Data",
-      "content": "Content Marketing",
       "seo": "SEO",
       "paid-social": "Paid Social",
       "ppc": "PPC",
       "web-development": "Web Development",
       "aso": "ASO",
       "video": "Video Marketing",
-      "marketplace-management": "Marketplace Management",
       "app-conversion-retention": "App Conversion & Retention",
       "cro": "CRO",
-      "automation": "Marketing Automation",
       "app-user-acquisition": "App User Acquisition",
       "email": "Email Marketing",
-      "social-media": "Social Media",
       "pr": "Digital PR"
     },
     "industries": {
       "ecommerce": "E-commerce",
+      "retail": "Retail",
+      "saas": "SaaS",
       "healthcare": "Healthcare",
       "hospitality": "Hospitality",
-      "saas": "SaaS",
-      "retail": "Retail",
       "fmcg": "FMCG & CPG",
       "automotive": "Automotive",
       "fintech": "Fintech",
@@ -3794,6 +3908,38 @@
       "pharma": "Pharma & Life Sciences",
       "game-studios": "Game Studios",
       "crypto": "Crypto"
+    },
+    "languages": {
+      "spanish": "Spanish",
+      "english": "English",
+      "french": "French",
+      "turkish": "Turkish",
+      "indonesian": "Indonesian",
+      "italian": "Italian",
+      "russian": "Russian",
+      "czech": "Czech",
+      "dutch": "Dutch",
+      "german": "German",
+      "greek": "Greek",
+      "polish": "Polish",
+      "portuguese": "Portuguese",
+      "swedish": "Swedish",
+      "ukrainian": "Ukrainian",
+      "arabic": "Arabic",
+      "urdu": "Urdu",
+      "hebrew": "Hebrew",
+      "latvian": "Latvian",
+      "japanese": "Japanese"
+    },
+    "positions": {
+      "content-writer": "Content Writer",
+      "seo-expert": "SEO Expert",
+      "ppc-specialist": "PPC Specialist",
+      "aso-specialist": "ASO Specialist",
+      "email-marketing-specialist": "Email Marketing Specialist",
+      "social-media-manager": "Social Media Manager",
+      "marketing-consultant": "Marketing Consultant",
+      "video-marketing-specialist": "Video Marketing Specialist"
     },
     "countries": {
       "canada": "Canada",
@@ -3836,38 +3982,6 @@
       "bulgaria": "Bulgaria",
       "romania": "Romania",
       "cyprus": "Cyprus"
-    },
-    "languages": {
-      "english": "English",
-      "french": "French",
-      "turkish": "Turkish",
-      "indonesian": "Indonesian",
-      "italian": "Italian",
-      "spanish": "Spanish",
-      "russian": "Russian",
-      "czech": "Czech",
-      "dutch": "Dutch",
-      "german": "German",
-      "greek": "Greek",
-      "polish": "Polish",
-      "portuguese": "Portuguese",
-      "swedish": "Swedish",
-      "ukrainian": "Ukrainian",
-      "arabic": "Arabic",
-      "urdu": "Urdu",
-      "hebrew": "Hebrew",
-      "latvian": "Latvian",
-      "japanese": "Japanese"
-    },
-    "positions": {
-      "seo-expert": "SEO Expert",
-      "content-writer": "Content Writer",
-      "ppc-specialist": "PPC Specialist",
-      "aso-specialist": "ASO Specialist",
-      "email-marketing-specialist": "Email Marketing Specialist",
-      "social-media-manager": "Social Media Manager",
-      "marketing-consultant": "Marketing Consultant",
-      "video-marketing-specialist": "Video Marketing Specialist"
     },
     "solutions": {
       "b2b-digital-marketing": "B2B Digital Marketing",
