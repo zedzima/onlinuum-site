@@ -858,7 +858,7 @@
       "menu": "Контент-маркетинг",
       "featured": false,
       "scope_count": 8,
-      "expert_count": 28,
+      "expert_count": 30,
       "starting_price": 600.0,
       "from_price": 600.0,
       "industry_count": 7,
@@ -902,6 +902,7 @@
           "felipe-tofani",
           "gabriel-santos-da-silva",
           "goncalo-teles",
+          "jastra-kranjec",
           "jerome-reig",
           "kareem-daher",
           "karla-ruiz-de-matos",
@@ -917,7 +918,8 @@
           "sofia-santos",
           "syed-rafey",
           "tom-freitas",
-          "victor-ramon"
+          "victor-ramon",
+          "vitor-soares-rodrigues"
         ],
         "cases": [
           "cryomed-content-seo",
@@ -1055,7 +1057,7 @@
       "menu": "CRO",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 10,
+      "expert_count": 11,
       "starting_price": 500.0,
       "from_price": 500.0,
       "industry_count": 2,
@@ -1087,6 +1089,7 @@
           "md-solayman-rumon",
           "muhammad-hijazi-siddiqui",
           "shani-mor",
+          "vitor-soares-rodrigues",
           "vyacheslav-maletskiy"
         ],
         "solutions": [
@@ -1406,7 +1409,7 @@
       "menu": "Управление репутацией",
       "featured": true,
       "scope_count": 0,
-      "expert_count": 0,
+      "expert_count": 1,
       "starting_price": 500.0,
       "from_price": 500.0,
       "industry_count": 6,
@@ -1418,6 +1421,9 @@
       "facets": {
         "domains": [
           "brand-marketing"
+        ],
+        "experts": [
+          "jastra-kranjec"
         ],
         "industries": [
           "saas",
@@ -1514,7 +1520,7 @@
       "menu": "Таргетированная реклама",
       "featured": true,
       "scope_count": 6,
-      "expert_count": 13,
+      "expert_count": 14,
       "starting_price": 300.0,
       "from_price": 300.0,
       "industry_count": 3,
@@ -1549,7 +1555,8 @@
           "matheus-santos",
           "md-solayman-rumon",
           "muhammad-hijazi-siddiqui",
-          "netanel-kugler"
+          "netanel-kugler",
+          "vitor-soares-rodrigues"
         ],
         "industries": [
           "saas",
@@ -1653,7 +1660,7 @@
       "menu": "Контекстная реклама",
       "featured": true,
       "scope_count": 9,
-      "expert_count": 18,
+      "expert_count": 19,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 6,
@@ -1697,7 +1704,8 @@
           "md-solayman-rumon",
           "moataz-yacoubian",
           "ndeye-binta-diouf",
-          "netanel-kugler"
+          "netanel-kugler",
+          "vitor-soares-rodrigues"
         ],
         "cases": [
           "alvadi",
@@ -1826,7 +1834,7 @@
       "menu": "PR-продвижение",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 1,
+      "expert_count": 2,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 7,
@@ -1845,6 +1853,7 @@
           "link-building"
         ],
         "experts": [
+          "jastra-kranjec",
           "noof-husain-swar"
         ],
         "industries": [
@@ -1932,7 +1941,7 @@
       "menu": "SEO",
       "featured": true,
       "scope_count": 12,
-      "expert_count": 29,
+      "expert_count": 30,
       "starting_price": 1990.0,
       "from_price": 1990.0,
       "industry_count": 7,
@@ -1976,6 +1985,7 @@
           "gabriel-santos-da-silva",
           "gael-balouek",
           "goncalo-teles",
+          "jastra-kranjec",
           "lalit-kumar",
           "levy-van-t-hoogt",
           "lucresse-eunice-ganhouegnon",
@@ -2571,6 +2581,7 @@
       "carina-gollnik": "Карина Гольник",
       "gabriel-santos-da-silva": "Габриэл Сантос да Силва",
       "goncalo-teles": "Гонсалу Телеш",
+      "jastra-kranjec": "Ястра Краньец",
       "kareem-daher": "Карим Дахер",
       "karla-ruiz-de-matos": "Карла Руис де Матос",
       "lisa-chernova": "Лиза Чернова",
@@ -2579,6 +2590,7 @@
       "ramous-mahmoud": "Рамус Махмуд",
       "rita-pavide": "Рита Павиде",
       "robmar-macallums": "Робмар Макаллумс",
+      "vitor-soares-rodrigues": "Витор Соарес Родригес",
       "matheus-santos": "Матеус Сантос",
       "aldillah-melisa-febryana": "Алдиллах Мелиса Фебрияна",
       "bjoern-assmann": "Бьёрн Ассман",
