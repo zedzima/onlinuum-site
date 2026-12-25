@@ -8,7 +8,7 @@
       "menu": "السيارات",
       "featured": false,
       "icon": "automotive",
-      "scope_count": 18,
+      "scope_count": 19,
       "service_count": 5,
       "expert_count": 7,
       "case_count": 1,
@@ -42,6 +42,7 @@
           "video-content-production",
           "youtube-ads",
           "youtube-channel-management",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot"
         ],
         "experts": [
@@ -118,6 +119,7 @@
           "greek",
           "italian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -144,7 +146,7 @@
       "menu": "العملات المشفرة",
       "featured": false,
       "icon": "crypto",
-      "scope_count": 16,
+      "scope_count": 18,
       "service_count": 10,
       "expert_count": 2,
       "case_count": 1,
@@ -170,6 +172,7 @@
           "google-ads-search",
           "telegram-ads",
           "telegram-channel-placements",
+          "youtube-creator-collaborations",
           "youtube-channel-management",
           "content-strategy",
           "content-writing",
@@ -177,7 +180,8 @@
           "aso-localization",
           "apple-search-ads",
           "app-store-cro",
-          "app-retention"
+          "app-retention",
+          "linkedin-marketing"
         ],
         "experts": [
           "elena-grakovich",
@@ -241,7 +245,7 @@
       "menu": "التجارة الإلكترونية",
       "featured": false,
       "icon": "ecommerce",
-      "scope_count": 26,
+      "scope_count": 27,
       "service_count": 12,
       "expert_count": 12,
       "case_count": 1,
@@ -284,6 +288,7 @@
           "video-content-production",
           "youtube-ads",
           "youtube-channel-management",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot"
         ],
         "experts": [
@@ -381,7 +386,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -414,7 +421,7 @@
       "menu": "التكنولوجيا المالية",
       "featured": false,
       "icon": "fintech",
-      "scope_count": 22,
+      "scope_count": 23,
       "service_count": 8,
       "expert_count": 7,
       "case_count": 0,
@@ -448,6 +455,7 @@
           "content-writing",
           "copywriting",
           "google-ads-search",
+          "linkedin-marketing",
           "ppc-audit",
           "seo-audit",
           "social-media-audit-strategy",
@@ -537,6 +545,7 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
           "swedish",
           "turkish"
@@ -560,6 +569,98 @@
       }
     },
     {
+      "slug": "game-studios",
+      "url": "/industries/game-studios",
+      "title": "Mobile Game Marketing Agency لاستوديوهات الألعاب",
+      "description": "Mobile game marketing agency للاستوديوهات والفرق المستقلة: ASO واكتساب المستخدمين وتحويل المتجر والاحتفاظ لخفض CPI ورفع ROAS. اطلبوا موجزًا محددًا.",
+      "menu": "استوديوهات الألعاب",
+      "featured": false,
+      "icon": "gaming",
+      "scope_count": 13,
+      "service_count": 9,
+      "expert_count": 2,
+      "case_count": 0,
+      "solution_count": 4,
+      "facets": {
+        "domains": [
+          "app-marketing",
+          "performance-marketing",
+          "growth-marketing",
+          "product-marketing",
+          "community-marketing",
+          "brand-marketing",
+          "search-marketing",
+          "web-marketing",
+          "marketing-operations"
+        ],
+        "scopes": [
+          "aso-optimization",
+          "aso-localization",
+          "app-store-cro",
+          "app-retention",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "video-content-production",
+          "youtube-ads",
+          "youtube-creator-collaborations",
+          "seo-research",
+          "technical-seo",
+          "on-page-seo"
+        ],
+        "experts": [
+          "dima-gerko",
+          "syed-rafey"
+        ],
+        "solutions": [
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "aso",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "paid-social",
+          "ppc",
+          "social-media",
+          "content",
+          "orm",
+          "seo"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "germany",
+          "france",
+          "japan",
+          "poland",
+          "turkey",
+          "sweden",
+          "canada",
+          "australia",
+          "finland"
+        ],
+        "languages": [
+          "english",
+          "french",
+          "japanese",
+          "polish",
+          "turkish",
+          "spanish",
+          "portuguese",
+          "swedish"
+        ],
+        "positions": [
+          "aso-specialist",
+          "ppc-specialist",
+          "digital-pr-specialist",
+          "social-media-manager"
+        ]
+      }
+    },
+    {
       "slug": "manufacturing",
       "url": "/industries/manufacturing",
       "title": "التسويق الصناعي: تسويق رقمي للمصانع والشركات الصناعية",
@@ -567,7 +668,7 @@
       "menu": "الصناعة",
       "featured": false,
       "icon": "manufacturing",
-      "scope_count": 13,
+      "scope_count": 14,
       "service_count": 3,
       "expert_count": 8,
       "case_count": 0,
@@ -594,6 +695,7 @@
           "copywriting",
           "google-ads-search",
           "google-shopping",
+          "linkedin-marketing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit"
@@ -674,7 +776,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "turkish"
         ],
@@ -701,7 +805,7 @@
       "menu": "SaaS",
       "featured": false,
       "icon": "monitor",
-      "scope_count": 25,
+      "scope_count": 27,
       "service_count": 11,
       "expert_count": 8,
       "case_count": 2,
@@ -735,6 +839,7 @@
           "content-writing",
           "copywriting",
           "google-ads-search",
+          "linkedin-marketing",
           "ppc-audit",
           "seo-audit",
           "social-media-audit-strategy",
@@ -743,6 +848,7 @@
           "video-content-production",
           "youtube-ads",
           "youtube-channel-management",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot"
         ],
         "experts": [
@@ -836,7 +942,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -892,6 +1000,7 @@
       "video-content-production": "إنتاج محتوى الفيديو",
       "youtube-ads": "YouTube Ads",
       "youtube-channel-management": "إدارة قناة YouTube",
+      "youtube-creator-collaborations": "التعاون مع صناع المحتوى على YouTube",
       "youtube-creator-pilot": "تجربة صناع المحتوى على YouTube",
       "content-writing": "كتابة المحتوى",
       "aso-optimization": "تحسين ASO",
@@ -899,6 +1008,7 @@
       "apple-search-ads": "Apple Search Ads",
       "app-store-cro": "App Store CRO",
       "app-retention": "الاحتفاظ بمستخدمي التطبيقات",
+      "linkedin-marketing": "التسويق على LinkedIn",
       "google-app-campaigns": "حملات التطبيقات في Google",
       "paid-social-for-apps": "إعلانات التواصل للتطبيقات",
       "social-media-audit-strategy": "تدقيق السوشيال ميديا واستراتيجيتها"
@@ -1000,12 +1110,15 @@
       "greek": "اليونانية",
       "italian": "الإيطالية",
       "slovak": "السلوفاكية",
+      "slovenian": "السلوفينية",
       "swedish": "السويدية",
       "thai": "التايلاندية",
       "turkish": "التركية",
       "bulgarian": "البلغارية",
       "croatian": "الكرواتية",
-      "indonesian": "الإندونيسية"
+      "indonesian": "الإندونيسية",
+      "lithuanian": "الليتوانية",
+      "japanese": "اليابانية"
     },
     "blog-posts": {
       "how-ai-chooses-sources": "كيف يختار الذكاء الاصطناعي مصادره",

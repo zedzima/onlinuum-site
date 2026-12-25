@@ -97,7 +97,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -145,6 +147,7 @@
           "saas",
           "fintech",
           "ecommerce",
+          "game-studios",
           "crypto"
         ],
         "countries": [
@@ -234,6 +237,7 @@
           "saas",
           "fintech",
           "ecommerce",
+          "game-studios",
           "crypto"
         ],
         "countries": [
@@ -322,6 +326,7 @@
           "saas",
           "fintech",
           "ecommerce",
+          "game-studios",
           "crypto"
         ],
         "countries": [
@@ -412,6 +417,7 @@
           "saas",
           "fintech",
           "ecommerce",
+          "game-studios",
           "crypto"
         ],
         "countries": [
@@ -504,6 +510,7 @@
           "saas",
           "fintech",
           "ecommerce",
+          "game-studios",
           "crypto"
         ],
         "countries": [
@@ -627,7 +634,8 @@
           "spanish",
           "polish",
           "portuguese",
-          "croatian"
+          "croatian",
+          "slovenian"
         ],
         "blog-posts": [
           "ai-in-content-marketing",
@@ -702,7 +710,9 @@
           "english",
           "french",
           "spanish",
-          "croatian"
+          "croatian",
+          "lithuanian",
+          "slovenian"
         ],
         "blog-posts": [
           "ai-in-content-marketing",
@@ -780,7 +790,9 @@
           "spanish",
           "polish",
           "portuguese",
-          "croatian"
+          "croatian",
+          "lithuanian",
+          "slovenian"
         ],
         "blog-posts": [
           "where-to-find-a-copywriter",
@@ -868,6 +880,8 @@
           "spanish",
           "arabic",
           "indonesian",
+          "lithuanian",
+          "slovenian",
           "thai",
           "turkish"
         ],
@@ -912,7 +926,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -1033,6 +1048,57 @@
       "article_count": 0
     },
     {
+      "slug": "linkedin-marketing",
+      "url": "/scopes/linkedin-marketing",
+      "title": "LinkedIn marketing e ghostwriting da 1.300 $/mese",
+      "description": "Servizi di LinkedIn marketing per il B2B: pagina aziendale, ghostwriting per founder, interazione, employee advocacy e report. Da 1.300 $/mese.",
+      "menu": "LinkedIn marketing",
+      "featured": true,
+      "from_price": 1300,
+      "delivery": "monthly",
+      "expert_count": 1,
+      "industry_count": 6,
+      "country_count": 6,
+      "language_count": 4,
+      "task_count": 5,
+      "facets": {
+        "domains": [
+          "community-marketing",
+          "brand-marketing"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "social-media"
+        ],
+        "industries": [
+          "saas",
+          "fintech",
+          "manufacturing",
+          "crypto"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "germany",
+          "netherlands",
+          "cyprus"
+        ],
+        "languages": [
+          "english",
+          "french",
+          "dutch"
+        ],
+        "positions": [
+          "social-media-manager"
+        ]
+      },
+      "case_count": 0,
+      "article_count": 0
+    },
+    {
       "slug": "local-seo",
       "url": "/scopes/local-seo",
       "title": "Local SEO: Google Business Profile, Citazioni e Recensioni",
@@ -1121,7 +1187,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "turkish"
         ],
@@ -1240,7 +1308,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -1297,7 +1366,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -1346,7 +1417,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -1544,6 +1616,7 @@
           "polish",
           "portuguese",
           "arabic",
+          "slovenian",
           "thai"
         ],
         "blog-posts": [
@@ -1613,7 +1686,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -1670,7 +1744,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -1786,7 +1862,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -1843,7 +1920,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -1994,7 +2073,8 @@
         "industries": [
           "ecommerce",
           "saas",
-          "automotive"
+          "automotive",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -2047,7 +2127,8 @@
           "ecommerce",
           "saas",
           "fintech",
-          "automotive"
+          "automotive",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -2108,6 +2189,58 @@
           "uk",
           "canada",
           "germany"
+        ],
+        "languages": [
+          "english"
+        ],
+        "positions": [
+          "social-media-manager",
+          "video-marketing-specialist"
+        ]
+      },
+      "case_count": 0,
+      "article_count": 0
+    },
+    {
+      "slug": "youtube-creator-collaborations",
+      "url": "/scopes/youtube-creator-collaborations",
+      "title": "Collaborazioni YouTube: gestione dei creator",
+      "description": "Collaborazioni YouTube con gestione continuativa dei creator: ricerca, contatto, brief e coordinamento delle pubblicazioni. Da 3.500 $/mese. Vedi i prezzi.",
+      "menu": "Collaborazioni con creator YouTube",
+      "featured": true,
+      "from_price": 3500,
+      "delivery": "monthly",
+      "expert_count": 0,
+      "industry_count": 5,
+      "country_count": 5,
+      "language_count": 3,
+      "task_count": 5,
+      "facets": {
+        "domains": [
+          "brand-marketing",
+          "community-marketing"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "social-media"
+        ],
+        "industries": [
+          "ecommerce",
+          "saas",
+          "automotive",
+          "crypto",
+          "game-studios"
+        ],
+        "countries": [
+          "usa",
+          "canada",
+          "uk",
+          "germany",
+          "poland"
         ],
         "languages": [
           "english"
@@ -2211,7 +2344,8 @@
       "fintech": "Fintech e finanza",
       "automotive": "Settore automotive",
       "manufacturing": "Manifatturiero",
-      "crypto": "Settore crypto"
+      "crypto": "Settore crypto",
+      "game-studios": "Studi di videogiochi"
     },
     "countries": {
       "germany": "Germania",
@@ -2268,7 +2402,9 @@
       "greek": "Greco",
       "indonesian": "Indonesiano",
       "italian": "Italiano",
+      "lithuanian": "Lituano",
       "slovak": "Slovacco",
+      "slovenian": "Sloveno",
       "swedish": "Svedese",
       "thai": "Tailandese",
       "turkish": "Turco",

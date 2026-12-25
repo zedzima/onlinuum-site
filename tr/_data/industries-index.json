@@ -8,7 +8,7 @@
       "menu": "Otomotiv",
       "featured": false,
       "icon": "automotive",
-      "scope_count": 18,
+      "scope_count": 19,
       "service_count": 5,
       "expert_count": 7,
       "case_count": 1,
@@ -42,6 +42,7 @@
           "video-content-production",
           "youtube-ads",
           "youtube-channel-management",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot"
         ],
         "experts": [
@@ -117,6 +118,7 @@
           "greek",
           "italian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -143,7 +145,7 @@
       "menu": "Kripto ve Web3",
       "featured": false,
       "icon": "crypto",
-      "scope_count": 16,
+      "scope_count": 18,
       "service_count": 10,
       "expert_count": 2,
       "case_count": 1,
@@ -169,6 +171,7 @@
           "google-ads-search",
           "telegram-ads",
           "telegram-channel-placements",
+          "youtube-creator-collaborations",
           "youtube-channel-management",
           "content-strategy",
           "content-writing",
@@ -176,7 +179,8 @@
           "aso-localization",
           "apple-search-ads",
           "app-store-cro",
-          "app-retention"
+          "app-retention",
+          "linkedin-marketing"
         ],
         "experts": [
           "elena-grakovich",
@@ -239,7 +243,7 @@
       "menu": "E-ticaret",
       "featured": false,
       "icon": "ecommerce",
-      "scope_count": 26,
+      "scope_count": 27,
       "service_count": 12,
       "expert_count": 12,
       "case_count": 1,
@@ -282,6 +286,7 @@
           "video-content-production",
           "youtube-ads",
           "youtube-channel-management",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot"
         ],
         "experts": [
@@ -378,7 +383,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -411,7 +418,7 @@
       "menu": "Fintech ve Bankacılık",
       "featured": false,
       "icon": "fintech",
-      "scope_count": 22,
+      "scope_count": 23,
       "service_count": 8,
       "expert_count": 7,
       "case_count": 0,
@@ -445,6 +452,7 @@
           "content-writing",
           "copywriting",
           "google-ads-search",
+          "linkedin-marketing",
           "ppc-audit",
           "seo-audit",
           "social-media-audit-strategy",
@@ -533,6 +541,7 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
           "swedish",
           "turkish"
@@ -556,6 +565,98 @@
       }
     },
     {
+      "slug": "game-studios",
+      "url": "/industries/game-studios",
+      "title": "Mobil Oyun Pazarlama Ajansı: Oyun Stüdyoları İçin",
+      "description": "Oyun stüdyoları ve bağımsız ekipler için mobil oyun pazarlama: mağaza optimizasyonu, user acquisition ve elde tutma. Daha düşük CPI, daha yüksek ROAS.",
+      "menu": "Oyun Stüdyoları",
+      "featured": false,
+      "icon": "gaming",
+      "scope_count": 13,
+      "service_count": 9,
+      "expert_count": 2,
+      "case_count": 0,
+      "solution_count": 4,
+      "facets": {
+        "domains": [
+          "app-marketing",
+          "performance-marketing",
+          "growth-marketing",
+          "product-marketing",
+          "community-marketing",
+          "brand-marketing",
+          "search-marketing",
+          "web-marketing",
+          "marketing-operations"
+        ],
+        "scopes": [
+          "aso-optimization",
+          "aso-localization",
+          "app-store-cro",
+          "app-retention",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "video-content-production",
+          "youtube-ads",
+          "youtube-creator-collaborations",
+          "seo-research",
+          "technical-seo",
+          "on-page-seo"
+        ],
+        "experts": [
+          "dima-gerko",
+          "syed-rafey"
+        ],
+        "solutions": [
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "aso",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "paid-social",
+          "ppc",
+          "social-media",
+          "content",
+          "orm",
+          "seo"
+        ],
+        "countries": [
+          "usa",
+          "uk",
+          "germany",
+          "france",
+          "japan",
+          "poland",
+          "turkey",
+          "sweden",
+          "canada",
+          "australia",
+          "finland"
+        ],
+        "languages": [
+          "english",
+          "french",
+          "japanese",
+          "polish",
+          "turkish",
+          "spanish",
+          "portuguese",
+          "swedish"
+        ],
+        "positions": [
+          "aso-specialist",
+          "ppc-specialist",
+          "digital-pr-specialist",
+          "social-media-manager"
+        ]
+      }
+    },
+    {
       "slug": "manufacturing",
       "url": "/industries/manufacturing",
       "title": "Endüstriyel Pazarlama: Üreticiler İçin B2B Büyüme",
@@ -563,7 +664,7 @@
       "menu": "Sanayi",
       "featured": false,
       "icon": "manufacturing",
-      "scope_count": 13,
+      "scope_count": 14,
       "service_count": 3,
       "expert_count": 8,
       "case_count": 0,
@@ -590,6 +691,7 @@
           "copywriting",
           "google-ads-search",
           "google-shopping",
+          "linkedin-marketing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit"
@@ -670,7 +772,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "turkish"
         ],
@@ -697,7 +801,7 @@
       "menu": "SaaS",
       "featured": false,
       "icon": "monitor",
-      "scope_count": 25,
+      "scope_count": 27,
       "service_count": 11,
       "expert_count": 8,
       "case_count": 2,
@@ -731,6 +835,7 @@
           "content-writing",
           "copywriting",
           "google-ads-search",
+          "linkedin-marketing",
           "ppc-audit",
           "seo-audit",
           "social-media-audit-strategy",
@@ -739,6 +844,7 @@
           "video-content-production",
           "youtube-ads",
           "youtube-channel-management",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot"
         ],
         "experts": [
@@ -831,7 +937,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -887,6 +995,7 @@
       "video-content-production": "Video İçerik Prodüksiyonu",
       "youtube-ads": "YouTube Ads",
       "youtube-channel-management": "YouTube Kanal Yönetimi",
+      "youtube-creator-collaborations": "YouTube İçerik Üreticisi İş Birlikleri",
       "youtube-creator-pilot": "YouTube Influencer Pilot Projesi",
       "content-writing": "İçerik Yazarlığı",
       "aso-optimization": "ASO Çalışması",
@@ -894,6 +1003,7 @@
       "apple-search-ads": "Apple Search Ads",
       "app-store-cro": "App Store CRO",
       "app-retention": "Kullanıcı Elde Tutma",
+      "linkedin-marketing": "LinkedIn Pazarlama",
       "google-app-campaigns": "Google App Campaigns (UAC)",
       "paid-social-for-apps": "Uygulamalar için Ücretli Sosyal Medya",
       "social-media-audit-strategy": "Sosyal Medya Analizi ve Strateji"
@@ -994,12 +1104,15 @@
       "greek": "Yunanca",
       "italian": "İtalyanca",
       "slovak": "Slovakça",
+      "slovenian": "Slovence",
       "swedish": "İsveççe",
       "thai": "Tayca",
       "turkish": "Türkçe",
       "bulgarian": "Bulgarca",
       "croatian": "Hırvatça",
-      "indonesian": "Endonezce"
+      "indonesian": "Endonezce",
+      "lithuanian": "Litvanca",
+      "japanese": "Japonca"
     },
     "blog-posts": {
       "how-ai-chooses-sources": "Yapay zeka kaynakları nasıl seçer",

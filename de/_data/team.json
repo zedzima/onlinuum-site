@@ -283,7 +283,8 @@
         "saas",
         "fintech",
         "automotive",
-        "manufacturing"
+        "manufacturing",
+        "game-studios"
       ],
       "cases": [
         "alvadi"
@@ -343,7 +344,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -1052,6 +1054,7 @@
         "automotive",
         "ecommerce",
         "fintech",
+        "game-studios",
         "manufacturing",
         "saas"
       ],
@@ -1077,6 +1080,7 @@
           "automotive",
           "ecommerce",
           "fintech",
+          "game-studios",
           "manufacturing",
           "saas"
         ],
@@ -1267,6 +1271,7 @@
       "automotive": "Automobilbranche",
       "fintech": "Fintech und Banken",
       "manufacturing": "Fertigung",
+      "game-studios": "Spielestudios",
       "crypto": "Krypto"
     },
     "countries": {

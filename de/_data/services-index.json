@@ -40,6 +40,7 @@
           "saas",
           "fintech",
           "ecommerce",
+          "game-studios",
           "crypto"
         ],
         "countries": [
@@ -137,6 +138,7 @@
           "saas",
           "fintech",
           "ecommerce",
+          "game-studios",
           "crypto"
         ],
         "countries": [
@@ -235,6 +237,7 @@
           "saas",
           "fintech",
           "ecommerce",
+          "game-studios",
           "crypto"
         ],
         "countries": [
@@ -357,7 +360,8 @@
           "saas",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -415,7 +419,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -527,7 +533,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -618,7 +626,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -707,7 +717,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -740,7 +752,8 @@
           "ecommerce",
           "fintech",
           "automotive",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -790,7 +803,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "turkish"
         ],
@@ -835,7 +850,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -887,7 +903,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -957,7 +975,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -1011,7 +1030,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -1087,7 +1108,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -1145,7 +1167,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -1177,7 +1201,7 @@
       "description": "Social-Media-Agentur für Community und Umsatz: Strategie, Inhalte und Kooperationen, gemessen an Conversions. Starter ab 400 $/Monat.",
       "menu": "Social Media Betreuung",
       "featured": false,
-      "scope_count": 5,
+      "scope_count": 7,
       "expert_count": 3,
       "starting_price": 400.0,
       "from_price": 400.0,
@@ -1195,8 +1219,10 @@
         ],
         "scopes": [
           "social-media-audit-strategy",
+          "linkedin-marketing",
           "telegram-channel-placements",
           "telegram-ads",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot",
           "content-strategy"
         ],
@@ -1209,7 +1235,8 @@
           "ecommerce",
           "saas",
           "automotive",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -1255,7 +1282,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai"
         ],
@@ -1300,7 +1329,9 @@
       "technical-seo": "Technisches SEO",
       "local-seo": "Lokales SEO",
       "social-media-audit-strategy": "Social-Media-Audit und -Strategie",
+      "linkedin-marketing": "LinkedIn-Marketing",
       "telegram-channel-placements": "Platzierungen in Telegram-Kanälen",
+      "youtube-creator-collaborations": "YouTube-Creator-Kooperationen",
       "youtube-creator-pilot": "YouTube-Creator-Pilot"
     },
     "experts": {
@@ -1331,6 +1362,7 @@
       "saas": "SaaS",
       "fintech": "Fintech und Banken",
       "ecommerce": "E-Commerce",
+      "game-studios": "Spielestudios",
       "crypto": "Krypto",
       "automotive": "Automobilbranche",
       "manufacturing": "Fertigung"
@@ -1393,6 +1425,8 @@
       "arabic": "Arabisch",
       "croatian": "Kroatisch",
       "indonesian": "Indonesisch",
+      "lithuanian": "Litauisch",
+      "slovenian": "Slowenisch",
       "thai": "Thailändisch",
       "turkish": "Türkisch"
     },

@@ -207,7 +207,8 @@
         "industries": [
           "saas",
           "fintech",
-          "ecommerce"
+          "ecommerce",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -606,7 +607,8 @@
           "saas",
           "fintech",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -1197,7 +1199,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -1403,7 +1406,9 @@
           "french",
           "greek",
           "indonesian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "spanish",
           "swedish",
           "thai",
@@ -1503,10 +1508,12 @@
         "scopes": [
           "telegram-channel-placements",
           "telegram-ads",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot",
           "youtube-channel-management",
           "content-strategy",
           "copywriting",
+          "linkedin-marketing",
           "social-media-audit-strategy"
         ],
         "solutions": [
@@ -1523,6 +1530,7 @@
           "ecommerce",
           "saas",
           "crypto",
+          "game-studios",
           "fintech"
         ],
         "countries": [
@@ -1653,6 +1661,7 @@
         "scopes": [
           "youtube-channel-management",
           "video-content-production",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot",
           "youtube-ads"
         ],
@@ -1757,6 +1766,7 @@
       "crypto": "العملات المشفرة",
       "saas": "SaaS",
       "fintech": "التكنولوجيا المالية",
+      "game-studios": "استوديوهات الألعاب",
       "manufacturing": "الصناعة",
       "automotive": "السيارات"
     },
@@ -1821,7 +1831,9 @@
       "bulgarian": "البلغارية",
       "croatian": "الكرواتية",
       "greek": "اليونانية",
+      "lithuanian": "الليتوانية",
       "slovak": "السلوفاكية",
+      "slovenian": "السلوفينية",
       "thai": "التايلاندية"
     },
     "scopes": {
@@ -1848,8 +1860,10 @@
       "ai-optimisation": "التحسين للذكاء الاصطناعي",
       "seo-audit": "تدقيق SEO",
       "telegram-channel-placements": "المواضع المدمجة في قنوات تليجرام",
+      "youtube-creator-collaborations": "التعاون مع صناع المحتوى على YouTube",
       "youtube-creator-pilot": "تجربة صناع المحتوى على YouTube",
       "youtube-channel-management": "إدارة قناة YouTube",
+      "linkedin-marketing": "التسويق على LinkedIn",
       "social-media-audit-strategy": "تدقيق السوشيال ميديا واستراتيجيتها",
       "video-content-production": "إنتاج محتوى الفيديو"
     },

@@ -258,7 +258,7 @@
       "market_speakers_est": 31930799,
       "market_country_count": 3,
       "official_countries_count": 3,
-      "scope_count": 12,
+      "scope_count": 13,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -287,7 +287,8 @@
           "google-app-campaigns",
           "paid-social-for-apps",
           "app-store-cro",
-          "app-retention"
+          "app-retention",
+          "linkedin-marketing"
         ],
         "experts": [
           "elena-grakovich",
@@ -360,7 +361,7 @@
       "market_speakers_est": 1667436551,
       "market_country_count": 69,
       "official_countries_count": 69,
-      "scope_count": 27,
+      "scope_count": 29,
       "service_count": 12,
       "expert_count": 14,
       "case_count": 4,
@@ -395,6 +396,7 @@
           "copywriting",
           "google-ads-search",
           "google-shopping",
+          "linkedin-marketing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit",
@@ -404,6 +406,7 @@
           "video-content-production",
           "youtube-ads",
           "youtube-channel-management",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot"
         ],
         "experts": [
@@ -456,7 +459,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -531,7 +535,7 @@
       "market_speakers_est": 267016456,
       "market_country_count": 25,
       "official_countries_count": 25,
-      "scope_count": 22,
+      "scope_count": 23,
       "service_count": 9,
       "expert_count": 7,
       "case_count": 1,
@@ -565,6 +569,7 @@
           "copywriting",
           "google-ads-search",
           "google-shopping",
+          "linkedin-marketing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit",
@@ -608,7 +613,8 @@
           "automotive",
           "manufacturing",
           "fintech",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "france",
@@ -989,6 +995,9 @@
         "experts": [
           "shani-mor"
         ],
+        "industries": [
+          "game-studios"
+        ],
         "countries": [
           "japan"
         ],
@@ -1042,6 +1051,77 @@
           "orm-specialist",
           "ppc-specialist",
           "video-marketing-specialist"
+        ]
+      }
+    },
+    {
+      "slug": "lithuanian",
+      "url": "/languages/lithuanian",
+      "title": "리투아니아어 번역 서비스와 원어민 현지화",
+      "description": "리투아니아어 현지화와 번역, SEO, 광고 카피를 리투아니아어 원어민 언어 전문가가 직접 씁니다. 고정 가격 모듈을 살펴보십시오.",
+      "menu": "리투아니아어",
+      "featured": false,
+      "flag": "",
+      "code": "LT",
+      "native_speakers_l1": "2.26M",
+      "market_speakers_display": "2.26M",
+      "market_speakers_est": 2260243,
+      "market_country_count": 1,
+      "official_countries_count": 1,
+      "scope_count": 8,
+      "service_count": 9,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "community-marketing",
+          "brand-marketing",
+          "app-marketing"
+        ],
+        "scopes": [
+          "ai-optimisation",
+          "technical-seo",
+          "local-seo",
+          "on-page-seo",
+          "seo-research",
+          "copywriting",
+          "content-writing",
+          "google-ads-search"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "social-media",
+          "orm",
+          "paid-social",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "fintech",
+          "saas",
+          "ecommerce",
+          "manufacturing"
+        ],
+        "positions": [
+          "seo-expert"
         ]
       }
     },
@@ -1118,7 +1198,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "poland",
@@ -1218,7 +1299,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "portugal",
@@ -1332,6 +1414,80 @@
       }
     },
     {
+      "slug": "slovenian",
+      "url": "/languages/slovenian",
+      "title": "슬로베니아어 현지화·번역 서비스: SEO, 콘텐츠, 광고 카피",
+      "description": "슬로베니아어 현지화와 번역, SEO, 광고 카피를 기계 번역이 아니라 원어민이 직접 씁니다. 고정 가격 모듈을 살펴보십시오.",
+      "menu": "슬로베니아어",
+      "featured": false,
+      "flag": "",
+      "code": "SL",
+      "native_speakers_l1": "1.83M",
+      "market_speakers_display": "1.83M",
+      "market_speakers_est": 1825164,
+      "market_country_count": 1,
+      "official_countries_count": 1,
+      "scope_count": 10,
+      "service_count": 9,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "brand-marketing"
+        ],
+        "scopes": [
+          "ai-optimisation",
+          "technical-seo",
+          "local-seo",
+          "on-page-seo",
+          "seo-research",
+          "seo-audit",
+          "content-strategy",
+          "content-writing",
+          "copywriting",
+          "google-ads-search"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "social-media",
+          "orm",
+          "paid-social",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "automotive",
+          "ecommerce",
+          "manufacturing",
+          "saas"
+        ],
+        "countries": [
+          "slovenia"
+        ],
+        "positions": [
+          "seo-expert"
+        ]
+      }
+    },
+    {
       "slug": "spanish",
       "url": "/languages/spanish",
       "title": "스페인어 마케팅 서비스: 지역별 원어민 전문가",
@@ -1418,7 +1574,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "spain",
@@ -1530,7 +1687,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "game-studios"
         ],
         "countries": [
           "sweden",
@@ -1682,7 +1840,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "turkey",
@@ -1730,6 +1889,7 @@
       "content-writing": "블로그 대행",
       "copywriting": "카피라이팅",
       "content-strategy": "콘텐츠 기획",
+      "linkedin-marketing": "링크드인 마케팅",
       "google-shopping": "구글 쇼핑",
       "local-services-ads": "Google 지역 서비스 광고",
       "social-media-audit-strategy": "SNS 진단·전략",
@@ -1738,6 +1898,7 @@
       "video-content-production": "영상 콘텐츠 제작",
       "youtube-ads": "유튜브 광고",
       "youtube-channel-management": "유튜브 채널 관리",
+      "youtube-creator-collaborations": "유튜브 크리에이터 협업",
       "youtube-creator-pilot": "유튜브 크리에이터 파일럿"
     },
     "experts": {
@@ -1784,7 +1945,8 @@
       "fintech": "핀테크",
       "automotive": "자동차",
       "manufacturing": "제조업",
-      "crypto": "코인·크립토"
+      "crypto": "코인·크립토",
+      "game-studios": "게임 스튜디오"
     },
     "countries": {
       "israel": "이스라엘",

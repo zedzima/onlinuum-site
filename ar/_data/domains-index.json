@@ -42,6 +42,7 @@
           "saas",
           "fintech",
           "ecommerce",
+          "game-studios",
           "crypto"
         ],
         "countries": [
@@ -91,6 +92,7 @@
           "dutch",
           "greek",
           "italian",
+          "lithuanian",
           "slovak",
           "swedish"
         ],
@@ -108,7 +110,7 @@
       "featured": true,
       "icon": "award",
       "service_count": 3,
-      "scope_count": 10,
+      "scope_count": 12,
       "solution_count": 6,
       "case_count": 0,
       "expert_count": 6,
@@ -119,10 +121,12 @@
           "telegram-channel-placements",
           "youtube-channel-management",
           "video-content-production",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot",
           "content-strategy",
           "content-writing",
           "copywriting",
+          "linkedin-marketing",
           "social-media-audit-strategy"
         ],
         "experts": [
@@ -152,7 +156,8 @@
           "fintech",
           "manufacturing",
           "ecommerce",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -210,7 +215,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -234,7 +241,7 @@
       "featured": true,
       "icon": "users",
       "service_count": 3,
-      "scope_count": 9,
+      "scope_count": 11,
       "solution_count": 6,
       "case_count": 0,
       "expert_count": 5,
@@ -245,9 +252,11 @@
           "telegram-channel-placements",
           "youtube-channel-management",
           "video-content-production",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot",
           "content-strategy",
           "copywriting",
+          "linkedin-marketing",
           "social-media-audit-strategy"
         ],
         "experts": [
@@ -276,7 +285,8 @@
           "automotive",
           "fintech",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -327,6 +337,7 @@
           "dutch",
           "greek",
           "italian",
+          "lithuanian",
           "slovak",
           "swedish"
         ],
@@ -382,7 +393,8 @@
           "saas",
           "fintech",
           "automotive",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -440,7 +452,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -486,7 +500,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -535,7 +550,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -600,7 +617,8 @@
           "ecommerce",
           "saas",
           "fintech",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -654,7 +672,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -714,7 +734,8 @@
           "saas",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -772,7 +793,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -849,7 +872,8 @@
           "ecommerce",
           "saas",
           "fintech",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -907,7 +931,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -983,7 +1009,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "germany",
@@ -1041,7 +1068,9 @@
           "greek",
           "indonesian",
           "italian",
+          "lithuanian",
           "slovak",
+          "slovenian",
           "swedish",
           "thai",
           "turkish"
@@ -1073,10 +1102,12 @@
       "telegram-channel-placements": "المواضع المدمجة في قنوات تليجرام",
       "youtube-channel-management": "إدارة قناة YouTube",
       "video-content-production": "إنتاج محتوى الفيديو",
+      "youtube-creator-collaborations": "التعاون مع صناع المحتوى على YouTube",
       "youtube-creator-pilot": "تجربة صناع المحتوى على YouTube",
       "content-strategy": "استراتيجية المحتوى",
       "content-writing": "كتابة المحتوى",
       "copywriting": "الكتابة الإعلانية Copywriting",
+      "linkedin-marketing": "التسويق على LinkedIn",
       "social-media-audit-strategy": "تدقيق السوشيال ميديا واستراتيجيتها",
       "ai-optimisation": "التحسين للذكاء الاصطناعي",
       "ppc-audit": "تدقيق PPC",
@@ -1131,6 +1162,7 @@
       "saas": "SaaS",
       "fintech": "التكنولوجيا المالية",
       "ecommerce": "التجارة الإلكترونية",
+      "game-studios": "استوديوهات الألعاب",
       "crypto": "العملات المشفرة",
       "automotive": "السيارات",
       "manufacturing": "الصناعة"
@@ -1188,11 +1220,13 @@
       "dutch": "الهولندية",
       "greek": "اليونانية",
       "italian": "الإيطالية",
+      "lithuanian": "الليتوانية",
       "slovak": "السلوفاكية",
       "swedish": "السويدية",
       "arabic": "العربية",
       "croatian": "الكرواتية",
       "indonesian": "الإندونيسية",
+      "slovenian": "السلوفينية",
       "thai": "التايلاندية",
       "turkish": "التركية"
     },

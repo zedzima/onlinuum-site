@@ -259,7 +259,7 @@
       "market_speakers_est": 31930799,
       "market_country_count": 3,
       "official_countries_count": 3,
-      "scope_count": 12,
+      "scope_count": 13,
       "service_count": 12,
       "expert_count": 5,
       "case_count": 0,
@@ -288,7 +288,8 @@
           "google-app-campaigns",
           "paid-social-for-apps",
           "app-store-cro",
-          "app-retention"
+          "app-retention",
+          "linkedin-marketing"
         ],
         "experts": [
           "elena-grakovich",
@@ -361,7 +362,7 @@
       "market_speakers_est": 1667436551,
       "market_country_count": 69,
       "official_countries_count": 69,
-      "scope_count": 27,
+      "scope_count": 29,
       "service_count": 12,
       "expert_count": 14,
       "case_count": 4,
@@ -396,6 +397,7 @@
           "copywriting",
           "google-ads-search",
           "google-shopping",
+          "linkedin-marketing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit",
@@ -405,6 +407,7 @@
           "video-content-production",
           "youtube-ads",
           "youtube-channel-management",
+          "youtube-creator-collaborations",
           "youtube-creator-pilot"
         ],
         "experts": [
@@ -457,7 +460,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "usa",
@@ -533,7 +537,7 @@
       "market_speakers_est": 267016456,
       "market_country_count": 25,
       "official_countries_count": 25,
-      "scope_count": 22,
+      "scope_count": 23,
       "service_count": 9,
       "expert_count": 7,
       "case_count": 1,
@@ -567,6 +571,7 @@
           "copywriting",
           "google-ads-search",
           "google-shopping",
+          "linkedin-marketing",
           "local-services-ads",
           "ppc-audit",
           "seo-audit",
@@ -610,7 +615,8 @@
           "automotive",
           "manufacturing",
           "fintech",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "france",
@@ -991,6 +997,9 @@
         "experts": [
           "shani-mor"
         ],
+        "industries": [
+          "game-studios"
+        ],
         "countries": [
           "japan"
         ],
@@ -1044,6 +1053,77 @@
           "orm-specialist",
           "ppc-specialist",
           "video-marketing-specialist"
+        ]
+      }
+    },
+    {
+      "slug": "lithuanian",
+      "url": "/languages/lithuanian",
+      "title": "Lithuanian Translation Services: توطين أصلي إلى الليتوانية",
+      "description": "Lithuanian translation services وتوطين وسيو ونصوص إعلانية يكتبها لغويون ليتوانيون أصليون. اطلعوا على النطاقات بسعر ثابت.",
+      "menu": "الليتوانية",
+      "featured": false,
+      "flag": "",
+      "code": "LT",
+      "native_speakers_l1": "2.26M",
+      "market_speakers_display": "2.26M",
+      "market_speakers_est": 2260243,
+      "market_country_count": 1,
+      "official_countries_count": 1,
+      "scope_count": 8,
+      "service_count": 9,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "community-marketing",
+          "brand-marketing",
+          "app-marketing"
+        ],
+        "scopes": [
+          "ai-optimisation",
+          "technical-seo",
+          "local-seo",
+          "on-page-seo",
+          "seo-research",
+          "copywriting",
+          "content-writing",
+          "google-ads-search"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "social-media",
+          "orm",
+          "paid-social",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "fintech",
+          "saas",
+          "ecommerce",
+          "manufacturing"
+        ],
+        "positions": [
+          "seo-expert"
         ]
       }
     },
@@ -1120,7 +1200,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "poland",
@@ -1220,7 +1301,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "portugal",
@@ -1334,6 +1416,80 @@
       }
     },
     {
+      "slug": "slovenian",
+      "url": "/languages/slovenian",
+      "title": "Slovenian Translation Services: توطين وسيو ونصوص إعلانية",
+      "description": "Slovenian translation services وتوطين وسيو ونصوص إعلانية يكتبها متحدثون أصليون لا الترجمة الآلية. اطلعوا على النطاقات بسعر ثابت.",
+      "menu": "السلوفينية",
+      "featured": false,
+      "flag": "",
+      "code": "SL",
+      "native_speakers_l1": "1.83M",
+      "market_speakers_display": "1.83M",
+      "market_speakers_est": 1825164,
+      "market_country_count": 1,
+      "official_countries_count": 1,
+      "scope_count": 10,
+      "service_count": 9,
+      "expert_count": 0,
+      "case_count": 0,
+      "solution_count": 6,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "web-marketing",
+          "performance-marketing",
+          "product-marketing",
+          "marketing-operations",
+          "brand-marketing"
+        ],
+        "scopes": [
+          "ai-optimisation",
+          "technical-seo",
+          "local-seo",
+          "on-page-seo",
+          "seo-research",
+          "seo-audit",
+          "content-strategy",
+          "content-writing",
+          "copywriting",
+          "google-ads-search"
+        ],
+        "solutions": [
+          "b2b-digital-marketing",
+          "digital-marketing-consulting",
+          "global-seo",
+          "multilingual-seo",
+          "outsource-digital-marketing",
+          "seo-ecommerce"
+        ],
+        "services": [
+          "content",
+          "cro",
+          "email",
+          "marketplace-management",
+          "social-media",
+          "orm",
+          "paid-social",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "automotive",
+          "ecommerce",
+          "manufacturing",
+          "saas"
+        ],
+        "countries": [
+          "slovenia"
+        ],
+        "positions": [
+          "seo-expert"
+        ]
+      }
+    },
+    {
       "slug": "spanish",
       "url": "/languages/spanish",
       "title": "Spanish Marketing: التسويق باللغة الإسبانية بخبراء أصليين",
@@ -1420,7 +1576,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "spain",
@@ -1532,7 +1689,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "game-studios"
         ],
         "countries": [
           "sweden",
@@ -1684,7 +1842,8 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "game-studios"
         ],
         "countries": [
           "turkey",
@@ -1732,6 +1891,7 @@
       "content-writing": "كتابة المحتوى",
       "copywriting": "الكتابة الإعلانية Copywriting",
       "content-strategy": "استراتيجية المحتوى",
+      "linkedin-marketing": "التسويق على LinkedIn",
       "google-shopping": "Google Shopping",
       "local-services-ads": "إعلانات الخدمات المحلية",
       "social-media-audit-strategy": "تدقيق السوشيال ميديا واستراتيجيتها",
@@ -1740,6 +1900,7 @@
       "video-content-production": "إنتاج محتوى الفيديو",
       "youtube-ads": "YouTube Ads",
       "youtube-channel-management": "إدارة قناة YouTube",
+      "youtube-creator-collaborations": "التعاون مع صناع المحتوى على YouTube",
       "youtube-creator-pilot": "تجربة صناع المحتوى على YouTube"
     },
     "experts": {
@@ -1786,7 +1947,8 @@
       "fintech": "التكنولوجيا المالية",
       "automotive": "السيارات",
       "manufacturing": "الصناعة",
-      "crypto": "العملات المشفرة"
+      "crypto": "العملات المشفرة",
+      "game-studios": "استوديوهات الألعاب"
     },
     "countries": {
       "uae": "الإمارات",
