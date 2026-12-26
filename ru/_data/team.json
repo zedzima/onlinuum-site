@@ -320,6 +320,75 @@
       }
     },
     {
+      "slug": "alla-chernets",
+      "url": "/team/alla-chernets",
+      "title": "Алла Чернец",
+      "description": "SEO-статьи, технические кейсы, тексты для сайтов и контент для LinkedIn на английском, украинском и русском для B2B-технологий и SaaS.",
+      "role": "Коммерческий копирайтер для B2C и B2B",
+      "avatar": "_media/illustrations/user-plus.svg",
+      "experience_value": "7+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "ukrainian",
+        "russian",
+        "english"
+      ],
+      "countries": [
+        "ukraine",
+        "usa",
+        "uk"
+      ],
+      "industries": [
+        "healthcare",
+        "legal",
+        "saas"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "brand-marketing",
+          "community-marketing",
+          "search-marketing",
+          "web-marketing"
+        ],
+        "scopes": [
+          "content-writing",
+          "copywriting",
+          "content-strategy",
+          "content-localization",
+          "seo-research",
+          "linkedin-marketing"
+        ],
+        "services": [
+          "content",
+          "pr",
+          "seo",
+          "social-media"
+        ],
+        "industries": [
+          "healthcare",
+          "legal",
+          "saas"
+        ],
+        "countries": [
+          "ukraine",
+          "usa",
+          "uk"
+        ],
+        "languages": [
+          "ukrainian",
+          "russian",
+          "english"
+        ],
+        "positions": [
+          "content-writer"
+        ]
+      }
+    },
+    {
       "slug": "anastasiya-antoniuk",
       "url": "/team/anastasiya-antoniuk",
       "title": "Анастасия Антонюк",
@@ -3338,7 +3407,7 @@
       "title": "Пэт Дэниел",
       "description": "Юридические статьи, страницы практик и контент для кампаний mass tort на английском для юридических фирм США на стороне истцов и их агентств.",
       "role": "Автор юридического контента",
-      "avatar": "_media/illustrations/user-plus.svg",
+      "avatar": "_media/images/team/Pat-Daniel.jpg",
       "experience_value": "14+",
       "projects": null,
       "featured": false,
@@ -4403,11 +4472,12 @@
       "youtube-ads": "Реклама на YouTube",
       "local-seo": "Локальное SEO",
       "seo-audit": "SEO-аудит",
+      "copywriting": "Копирайтинг",
+      "content-localization": "Локализация контента",
+      "linkedin-marketing": "Продвижение в LinkedIn",
       "aso-localization": "ASO-локализация",
       "aso-optimization": "ASO-оптимизация",
-      "content-localization": "Локализация контента",
       "content-rewriting": "Обновление контента",
-      "copywriting": "Копирайтинг",
       "transcreation": "Транскреация",
       "video-content-production": "Видео продакшн",
       "video-marketing-audit": "Аудит видеомаркетинга",
@@ -4424,8 +4494,7 @@
       "linkedin-ads": "Реклама в LinkedIn",
       "instagram-marketing": "Продвижение в Instagram",
       "social-media-management": "Ведение соцсетей",
-      "tiktok-marketing": "Продвижение в TikTok",
-      "linkedin-marketing": "Продвижение в LinkedIn"
+      "tiktok-marketing": "Продвижение в TikTok"
     },
     "services": {
       "content": "Контент-маркетинг",
@@ -4438,13 +4507,13 @@
       "paid-social": "Таргетированная реклама",
       "ppc": "Контекстная реклама",
       "web-development": "Разработка сайтов",
+      "pr": "PR-продвижение",
       "aso": "ASO",
       "video": "Видеомаркетинг",
       "app-conversion-retention": "Конверсия и удержание",
       "cro": "CRO",
       "app-user-acquisition": "Привлечение пользователей",
       "email": "Email-маркетинг",
-      "pr": "PR-продвижение",
       "orm": "Управление репутацией"
     },
     "industries": {
@@ -4454,9 +4523,9 @@
       "healthcare": "Медицина",
       "hospitality": "Гостеприимство",
       "fmcg": "FMCG",
+      "legal": "Юридические услуги",
       "automotive": "Автобизнес",
       "fintech": "Финтех",
-      "legal": "Юридические услуги",
       "manufacturing": "Промышленность",
       "pharma": "Фарма и life sciences",
       "game-studios": "Игровые студии",
@@ -4469,6 +4538,7 @@
       "turkish": "Турецкий",
       "indonesian": "Индонезийский",
       "italian": "Итальянский",
+      "ukrainian": "Украинский",
       "russian": "Русский",
       "czech": "Чешский",
       "dutch": "Нидерландский",
@@ -4477,7 +4547,6 @@
       "polish": "Польский",
       "portuguese": "Португальский",
       "swedish": "Шведский",
-      "ukrainian": "Украинский",
       "croatian": "Хорватский",
       "arabic": "Арабский",
       "urdu": "Урду",
@@ -4511,6 +4580,7 @@
       "thailand": "Таиланд",
       "italy": "Италия",
       "spain": "Испания",
+      "ukraine": "Украина",
       "austria": "Австрия",
       "belgium": "Бельгия",
       "brazil": "Бразилия",
@@ -4531,7 +4601,6 @@
       "sweden": "Швеция",
       "switzerland": "Швейцария",
       "taiwan": "Тайвань",
-      "ukraine": "Украина",
       "malta": "Мальта",
       "uae": "ОАЭ",
       "bulgaria": "Болгария",
