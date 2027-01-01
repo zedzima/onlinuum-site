@@ -141,7 +141,7 @@
       "description": "Remote ASO Manager Jobs bei Onlinuum: App-Store-Optimierung verantworten, 40 % Umsatzbeteiligung behalten, in mehreren Sprachen arbeiten.",
       "menu": "ASO Manager",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -193,6 +193,8 @@
           "paid-social-for-apps"
         ],
         "experts": [
+          "mariia-nedbaievska",
+          "brankica-petrasinovic",
           "shani-mor"
         ],
         "solutions": [
@@ -328,7 +330,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "manufacturing"
+          "manufacturing",
+          "hospitality"
         ],
         "countries": [
           "germany",
@@ -385,7 +388,7 @@
       "description": "Remote Copywriter und Content Writer Jobs für Muttersprachler in 11 Sprachen: Artikel, Webtexte, Transcreation. 40 % Umsatzbeteiligung. Jetzt bewerben.",
       "menu": "Copywriter",
       "featured": false,
-      "expert_count": 2,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -443,9 +446,11 @@
         "scopes": [
           "content-writing",
           "copywriting",
+          "transcreation",
           "content-strategy"
         ],
         "experts": [
+          "rita-pavide",
           "anastasiya-antoniuk",
           "robmar-macallums"
         ],
@@ -889,6 +894,7 @@
           "seo-research",
           "local-seo",
           "content-strategy",
+          "transcreation",
           "aso-localization",
           "telegram-ads"
         ],
@@ -913,6 +919,7 @@
           "ecommerce",
           "saas",
           "fintech",
+          "hospitality",
           "automotive"
         ],
         "countries": [
@@ -1132,7 +1139,7 @@
       "description": "Remote SEA Manager Jobs bei Onlinuum: bezahlte Suche, Shopping und YouTube Ads in 6 Prioritätsmärkten verantworten. Jetzt bewerben.",
       "menu": "SEA Manager",
       "featured": false,
-      "expert_count": 3,
+      "expert_count": 4,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1180,10 +1187,12 @@
           "google-shopping",
           "youtube-ads",
           "local-services-ads",
+          "reddit-ads",
           "telegram-ads"
         ],
         "experts": [
           "aldillah-melisa-febryana",
+          "can-erim",
           "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
         ],
@@ -1272,7 +1281,7 @@
       "description": "Remote SEO Jobs bei Onlinuum: technische Audits und On-Page-Umsetzung verantworten, 40 % Umsatzbeteiligung behalten. Jetzt bewerben.",
       "menu": "SEO Manager",
       "featured": false,
-      "expert_count": 5,
+      "expert_count": 6,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1328,7 +1337,8 @@
           "gael-balouek",
           "moataz-yacoubian",
           "alaaddin-saracyakupoglu",
-          "syed-rafey"
+          "syed-rafey",
+          "tri-huy-do"
         ],
         "solutions": [
           "global-seo",
@@ -1347,7 +1357,9 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -1375,6 +1387,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -1514,6 +1527,7 @@
           "youtube-channel-management",
           "content-strategy",
           "copywriting",
+          "transcreation",
           "linkedin-marketing",
           "social-media-audit-strategy"
         ],
@@ -1530,6 +1544,7 @@
         "industries": [
           "ecommerce",
           "saas",
+          "hospitality",
           "crypto",
           "game-studios",
           "fintech"
@@ -1769,7 +1784,9 @@
       "fintech": "Fintech und Banken",
       "game-studios": "Spielestudios",
       "manufacturing": "Fertigung",
-      "automotive": "Automobilbranche"
+      "hospitality": "Hotellerie und Gastronomie",
+      "automotive": "Automobilbranche",
+      "pharma": "Pharma und Life Sciences"
     },
     "countries": {
       "germany": "Deutschland",
@@ -1805,6 +1822,7 @@
       "finland": "Finnland",
       "greece": "Griechenland",
       "ireland": "Irland",
+      "latvia": "Lettland",
       "luxembourg": "Luxemburg",
       "malta": "Malta",
       "new-zealand": "Neuseeland",
@@ -1847,6 +1865,7 @@
       "paid-social-for-apps": "Paid Social für Apps",
       "content-writing": "Texterstellung",
       "copywriting": "Werbetexten",
+      "transcreation": "Transkreation",
       "content-strategy": "Content-Strategie",
       "seo-research": "SEO-Recherche",
       "local-seo": "Lokales SEO",
@@ -1856,6 +1875,7 @@
       "google-shopping": "Google Shopping Ads",
       "youtube-ads": "YouTube-Werbung",
       "local-services-ads": "Local Services Ads Betreuung",
+      "reddit-ads": "Reddit Ads",
       "technical-seo": "Technisches SEO",
       "on-page-seo": "Onpage-SEO",
       "ai-optimisation": "KI-Optimierung",
@@ -1869,17 +1889,22 @@
       "video-content-production": "Videoproduktion"
     },
     "experts": {
+      "mariia-nedbaievska": "Mariia Nedbaievska",
+      "brankica-petrasinovic": "Brankica Petrašinović",
       "shani-mor": "Shani Mor",
+      "rita-pavide": "Rita Pavide",
       "anastasiya-antoniuk": "Anastasiya Antoniuk",
       "robmar-macallums": "Robmar Macallums",
       "levy-van-t-hoogt": "Levy van 't Hoogt",
       "moataz-yacoubian": "Moataz Yacoubian",
       "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
+      "can-erim": "Can Erim",
       "halil-ibrahim-canbay": "Halil İbrahim Canbay",
       "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
       "gael-balouek": "Gael Balouek",
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu",
-      "syed-rafey": "Syed Rafey"
+      "syed-rafey": "Syed Rafey",
+      "tri-huy-do": "Tri-Huy Do"
     },
     "solutions": {
       "digital-marketing-consulting": "Online-Marketing-Beratung",

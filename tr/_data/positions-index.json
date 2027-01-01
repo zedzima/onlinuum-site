@@ -140,7 +140,7 @@
       "description": "Onlinuum'da uzaktan ASO uzmanı pozisyonları: App Store optimizasyonunun sahibi olun, %40 gelir payı alın, birçok dilde çalışın. Bugün başvurun.",
       "menu": "ASO Uzmanı",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -192,6 +192,8 @@
           "paid-social-for-apps"
         ],
         "experts": [
+          "mariia-nedbaievska",
+          "brankica-petrasinovic",
           "shani-mor"
         ],
         "solutions": [
@@ -326,7 +328,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "manufacturing"
+          "manufacturing",
+          "hospitality"
         ],
         "countries": [
           "germany",
@@ -382,7 +385,7 @@
       "description": "Uzaktan içerik yazarı iş ilanları: 11 dilde ana dil yazarları için makale, web metni, transcreation. %40 gelir payı. Bugün başvurun.",
       "menu": "İçerik Yazarı",
       "featured": false,
-      "expert_count": 2,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -440,9 +443,11 @@
         "scopes": [
           "content-writing",
           "copywriting",
+          "transcreation",
           "content-strategy"
         ],
         "experts": [
+          "rita-pavide",
           "anastasiya-antoniuk",
           "robmar-macallums"
         ],
@@ -883,6 +888,7 @@
           "seo-research",
           "local-seo",
           "content-strategy",
+          "transcreation",
           "aso-localization",
           "telegram-ads"
         ],
@@ -907,6 +913,7 @@
           "ecommerce",
           "saas",
           "fintech",
+          "hospitality",
           "automotive"
         ],
         "countries": [
@@ -1124,7 +1131,7 @@
       "description": "Onlinuum'da uzaktan google ads iş ilanları: 6 öncelikli pazarda arama ağı, Alışveriş ve YouTube reklamlarının sahibi olun. Bugün başvurun.",
       "menu": "Google Ads Uzmanı",
       "featured": false,
-      "expert_count": 3,
+      "expert_count": 4,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1172,10 +1179,12 @@
           "google-shopping",
           "youtube-ads",
           "local-services-ads",
+          "reddit-ads",
           "telegram-ads"
         ],
         "experts": [
           "aldillah-melisa-febryana",
+          "can-erim",
           "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
         ],
@@ -1263,7 +1272,7 @@
       "description": "Onlinuum'da uzaktan seo uzmanı iş ilanları: teknik analizin ve sayfa içi uygulamanın sahibi olun, %40 gelir payı alın. Bugün başvurun.",
       "menu": "SEO Uzmanı",
       "featured": false,
-      "expert_count": 5,
+      "expert_count": 6,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1319,7 +1328,8 @@
           "gael-balouek",
           "moataz-yacoubian",
           "alaaddin-saracyakupoglu",
-          "syed-rafey"
+          "syed-rafey",
+          "tri-huy-do"
         ],
         "solutions": [
           "global-seo",
@@ -1338,7 +1348,9 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -1366,6 +1378,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -1504,6 +1517,7 @@
           "youtube-channel-management",
           "content-strategy",
           "copywriting",
+          "transcreation",
           "linkedin-marketing",
           "social-media-audit-strategy"
         ],
@@ -1520,6 +1534,7 @@
         "industries": [
           "ecommerce",
           "saas",
+          "hospitality",
           "crypto",
           "game-studios",
           "fintech"
@@ -1757,7 +1772,9 @@
       "fintech": "Fintech ve Bankacılık",
       "game-studios": "Oyun Stüdyoları",
       "manufacturing": "Sanayi",
-      "automotive": "Otomotiv"
+      "hospitality": "Konaklama ve Otelcilik",
+      "automotive": "Otomotiv",
+      "pharma": "İlaç ve Yaşam Bilimleri"
     },
     "countries": {
       "germany": "Almanya",
@@ -1793,6 +1810,7 @@
       "finland": "Finlandiya",
       "greece": "Yunanistan",
       "ireland": "İrlanda",
+      "latvia": "Letonya",
       "luxembourg": "Lüksemburg",
       "malta": "Malta",
       "new-zealand": "Yeni Zelanda",
@@ -1834,6 +1852,7 @@
       "paid-social-for-apps": "Uygulamalar için Ücretli Sosyal Medya",
       "content-writing": "İçerik Yazarlığı",
       "copywriting": "Copywriting Hizmeti",
+      "transcreation": "Transkreasyon",
       "content-strategy": "İçerik Stratejisi",
       "seo-research": "SEO Araştırması",
       "local-seo": "Yerel SEO",
@@ -1843,6 +1862,7 @@
       "google-shopping": "Google Shopping",
       "youtube-ads": "YouTube Ads",
       "local-services-ads": "Local Services Ads (LSA)",
+      "reddit-ads": "Reddit Reklamları",
       "technical-seo": "Teknik SEO",
       "on-page-seo": "On Page SEO",
       "ai-optimisation": "Yapay Zekâ Optimizasyonu",
@@ -1856,17 +1876,22 @@
       "video-content-production": "Video İçerik Prodüksiyonu"
     },
     "experts": {
+      "mariia-nedbaievska": "Mariia Nedbaievska",
+      "brankica-petrasinovic": "Brankica Petrašinović",
       "shani-mor": "Shani Mor",
+      "rita-pavide": "Rita Pavide",
       "anastasiya-antoniuk": "Anastasiya Antoniuk",
       "robmar-macallums": "Robmar Macallums",
       "levy-van-t-hoogt": "Levy van 't Hoogt",
       "moataz-yacoubian": "Moataz Yacoubian",
       "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
+      "can-erim": "Can Erim",
       "halil-ibrahim-canbay": "Halil İbrahim Canbay",
       "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
       "gael-balouek": "Gael Balouek",
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu",
-      "syed-rafey": "Syed Rafey"
+      "syed-rafey": "Syed Rafey",
+      "tri-huy-do": "Tri-Huy Do"
     },
     "solutions": {
       "digital-marketing-consulting": "Dijital Pazarlama Danışmanlığı",

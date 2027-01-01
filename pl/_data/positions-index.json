@@ -140,7 +140,7 @@
       "description": "Praca ASO w Onlinuum: optymalizacja w App Store i Google Play, 40% udziału w przychodzie, wiele języków. Zdalnie, projektowo. Zgłoś się dziś.",
       "menu": "Specjalista ASO",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -192,6 +192,8 @@
           "paid-social-for-apps"
         ],
         "experts": [
+          "mariia-nedbaievska",
+          "brankica-petrasinovic",
           "shani-mor"
         ],
         "solutions": [
@@ -326,7 +328,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "manufacturing"
+          "manufacturing",
+          "hospitality"
         ],
         "countries": [
           "germany",
@@ -382,7 +385,7 @@
       "description": "Copywriter praca zdalna w 11 językach: artykuły, teksty WWW, transkreacja. 40% udziału w przychodzie. Zgłoś się dziś.",
       "menu": "Content writer",
       "featured": false,
-      "expert_count": 2,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -440,9 +443,11 @@
         "scopes": [
           "content-writing",
           "copywriting",
+          "transcreation",
           "content-strategy"
         ],
         "experts": [
+          "rita-pavide",
           "anastasiya-antoniuk",
           "robmar-macallums"
         ],
@@ -883,6 +888,7 @@
           "seo-research",
           "local-seo",
           "content-strategy",
+          "transcreation",
           "aso-localization",
           "telegram-ads"
         ],
@@ -907,6 +913,7 @@
           "ecommerce",
           "saas",
           "fintech",
+          "hospitality",
           "automotive"
         ],
         "countries": [
@@ -1124,7 +1131,7 @@
       "description": "Praca zdalna dla specjalisty Google Ads w Onlinuum: reklama w wyszukiwarce, Shopping i YouTube Ads na 6 rynkach. Zgłoś się dziś.",
       "menu": "Specjalista Google Ads",
       "featured": false,
-      "expert_count": 3,
+      "expert_count": 4,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1172,10 +1179,12 @@
           "google-shopping",
           "youtube-ads",
           "local-services-ads",
+          "reddit-ads",
           "telegram-ads"
         ],
         "experts": [
           "aldillah-melisa-febryana",
+          "can-erim",
           "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
         ],
@@ -1263,7 +1272,7 @@
       "description": "Praca zdalna SEO w Onlinuum: audyty techniczne i optymalizacja on-page, 40% udziału w przychodzie. Zgłoś się dziś.",
       "menu": "Specjalista SEO",
       "featured": false,
-      "expert_count": 5,
+      "expert_count": 6,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1319,7 +1328,8 @@
           "gael-balouek",
           "moataz-yacoubian",
           "alaaddin-saracyakupoglu",
-          "syed-rafey"
+          "syed-rafey",
+          "tri-huy-do"
         ],
         "solutions": [
           "global-seo",
@@ -1338,7 +1348,9 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -1366,6 +1378,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -1504,6 +1517,7 @@
           "youtube-channel-management",
           "content-strategy",
           "copywriting",
+          "transcreation",
           "linkedin-marketing",
           "social-media-audit-strategy"
         ],
@@ -1520,6 +1534,7 @@
         "industries": [
           "ecommerce",
           "saas",
+          "hospitality",
           "crypto",
           "game-studios",
           "fintech"
@@ -1757,7 +1772,9 @@
       "fintech": "Fintech i usługi finansowe",
       "game-studios": "Studia gier",
       "manufacturing": "Przemysł i produkcja",
-      "automotive": "Motoryzacja"
+      "hospitality": "Hotelarstwo",
+      "automotive": "Motoryzacja",
+      "pharma": "Farmacja i nauki o życiu"
     },
     "countries": {
       "germany": "Niemcy",
@@ -1793,6 +1810,7 @@
       "finland": "Finlandia",
       "greece": "Grecja",
       "ireland": "Irlandia",
+      "latvia": "Łotwa",
       "luxembourg": "Luksemburg",
       "malta": "Malta",
       "new-zealand": "Nowa Zelandia",
@@ -1834,6 +1852,7 @@
       "paid-social-for-apps": "Paid social dla aplikacji",
       "content-writing": "Copywriting SEO",
       "copywriting": "Copywriting sprzedażowy",
+      "transcreation": "Transkreacja",
       "content-strategy": "Strategia treści",
       "seo-research": "Analiza SEO",
       "local-seo": "Pozycjonowanie lokalne",
@@ -1843,6 +1862,7 @@
       "google-shopping": "Google Shopping",
       "youtube-ads": "YouTube Ads",
       "local-services-ads": "Prowadzenie Local Services Ads",
+      "reddit-ads": "Reklamy na Reddicie",
       "technical-seo": "SEO techniczne",
       "on-page-seo": "SEO on page",
       "ai-optimisation": "Pozycjonowanie w AI",
@@ -1856,17 +1876,22 @@
       "video-content-production": "Produkcja treści wideo"
     },
     "experts": {
+      "mariia-nedbaievska": "Mariia Nedbaievska",
+      "brankica-petrasinovic": "Brankica Petrašinović",
       "shani-mor": "Shani Mor",
+      "rita-pavide": "Rita Pavide",
       "anastasiya-antoniuk": "Anastasiya Antoniuk",
       "robmar-macallums": "Robmar Macallums",
       "levy-van-t-hoogt": "Levy van 't Hoogt",
       "moataz-yacoubian": "Moataz Yacoubian",
       "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
+      "can-erim": "Can Erim",
       "halil-ibrahim-canbay": "Halil İbrahim Canbay",
       "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
       "gael-balouek": "Gael Balouek",
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu",
-      "syed-rafey": "Syed Rafey"
+      "syed-rafey": "Syed Rafey",
+      "tri-huy-do": "Tri-Huy Do"
     },
     "solutions": {
       "digital-marketing-consulting": "Doradztwo marketingowe",

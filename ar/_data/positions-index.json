@@ -141,7 +141,7 @@
       "description": "وظائف ASO Specialist عن بعد في Onlinuum: تملكوا تحسين متاجر التطبيقات، واحتفظوا بـ40% من الإيرادات، واعملوا بعدة لغات. تقدموا اليوم.",
       "menu": "متخصص ASO",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -193,6 +193,8 @@
           "paid-social-for-apps"
         ],
         "experts": [
+          "mariia-nedbaievska",
+          "brankica-petrasinovic",
           "shani-mor"
         ],
         "solutions": [
@@ -327,7 +329,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "manufacturing"
+          "manufacturing",
+          "hospitality"
         ],
         "countries": [
           "germany",
@@ -384,7 +387,7 @@
       "description": "وظائف remote content writer jobs و copywriter jobs لكتّاب بـ11 لغة: مقالات ونصوص ويب وإعادة صياغة إبداعية. 40% من الإيرادات. تقدموا اليوم.",
       "menu": "كاتب محتوى",
       "featured": false,
-      "expert_count": 2,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -442,9 +445,11 @@
         "scopes": [
           "content-writing",
           "copywriting",
+          "transcreation",
           "content-strategy"
         ],
         "experts": [
+          "rita-pavide",
           "anastasiya-antoniuk",
           "robmar-macallums"
         ],
@@ -888,6 +893,7 @@
           "seo-research",
           "local-seo",
           "content-strategy",
+          "transcreation",
           "aso-localization",
           "telegram-ads"
         ],
@@ -912,6 +918,7 @@
           "ecommerce",
           "saas",
           "fintech",
+          "hospitality",
           "automotive"
         ],
         "countries": [
@@ -1131,7 +1138,7 @@
       "description": "وظائف PPC Specialist عن بعد في Onlinuum: تملكوا البحث المدفوع و Shopping و YouTube Ads في 6 أسواق ذات أولوية. تقدموا اليوم.",
       "menu": "متخصص PPC",
       "featured": false,
-      "expert_count": 3,
+      "expert_count": 4,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1179,10 +1186,12 @@
           "google-shopping",
           "youtube-ads",
           "local-services-ads",
+          "reddit-ads",
           "telegram-ads"
         ],
         "experts": [
           "aldillah-melisa-febryana",
+          "can-erim",
           "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
         ],
@@ -1271,7 +1280,7 @@
       "description": "وظائف SEO عن بعد في Onlinuum: تملكوا التدقيق التقني وتحسين الصفحات لسوقكم، واحتفظوا بـ40% من الإيرادات. تقدموا اليوم.",
       "menu": "خبير SEO",
       "featured": false,
-      "expert_count": 5,
+      "expert_count": 6,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1327,7 +1336,8 @@
           "gael-balouek",
           "moataz-yacoubian",
           "alaaddin-saracyakupoglu",
-          "syed-rafey"
+          "syed-rafey",
+          "tri-huy-do"
         ],
         "solutions": [
           "global-seo",
@@ -1346,7 +1356,9 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -1374,6 +1386,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -1513,6 +1526,7 @@
           "youtube-channel-management",
           "content-strategy",
           "copywriting",
+          "transcreation",
           "linkedin-marketing",
           "social-media-audit-strategy"
         ],
@@ -1529,6 +1543,7 @@
         "industries": [
           "ecommerce",
           "saas",
+          "hospitality",
           "crypto",
           "game-studios",
           "fintech"
@@ -1768,7 +1783,9 @@
       "fintech": "التكنولوجيا المالية",
       "game-studios": "استوديوهات الألعاب",
       "manufacturing": "الصناعة",
-      "automotive": "السيارات"
+      "hospitality": "الضيافة والفنادق",
+      "automotive": "السيارات",
+      "pharma": "الأدوية وعلوم الحياة"
     },
     "countries": {
       "germany": "ألمانيا",
@@ -1805,6 +1822,7 @@
       "finland": "فنلندا",
       "greece": "اليونان",
       "ireland": "أيرلندا",
+      "latvia": "لاتفيا",
       "luxembourg": "لوكسمبورغ",
       "malta": "مالطا",
       "new-zealand": "نيوزيلندا",
@@ -1846,6 +1864,7 @@
       "paid-social-for-apps": "إعلانات التواصل للتطبيقات",
       "content-writing": "كتابة المحتوى",
       "copywriting": "الكتابة الإعلانية Copywriting",
+      "transcreation": "إعادة الصياغة الإبداعية",
       "content-strategy": "استراتيجية المحتوى",
       "seo-research": "أبحاث السيو",
       "local-seo": "السيو المحلي",
@@ -1855,6 +1874,7 @@
       "google-shopping": "Google Shopping",
       "youtube-ads": "YouTube Ads",
       "local-services-ads": "إعلانات الخدمات المحلية",
+      "reddit-ads": "إعلانات Reddit",
       "technical-seo": "السيو التقني",
       "on-page-seo": "السيو داخل الصفحة",
       "ai-optimisation": "التحسين للذكاء الاصطناعي",
@@ -1868,17 +1888,22 @@
       "video-content-production": "إنتاج محتوى الفيديو"
     },
     "experts": {
+      "mariia-nedbaievska": "ماريا نيدبايفسكا",
+      "brankica-petrasinovic": "برانكيتسا بيتراشينوفيتش",
       "shani-mor": "شاني مور",
+      "rita-pavide": "ريتا بافيدي",
       "anastasiya-antoniuk": "أناستاسيا أنطونيوك",
       "robmar-macallums": "روبمار ماكالومز",
       "levy-van-t-hoogt": "ليفي فان هوخت",
       "moataz-yacoubian": "معتز يعقوبيان",
       "aldillah-melisa-febryana": "ألديلا ميليسا فبريانا",
+      "can-erim": "جان إريم",
       "halil-ibrahim-canbay": "خليل إبراهيم جانباي",
       "dmitriy-razakhatsky": "دميتري راساخاتسكي",
       "gael-balouek": "غاييل بالويك",
       "alaaddin-saracyakupoglu": "علاء الدين ساراتشياكوبوغلو",
-      "syed-rafey": "سيد رافع"
+      "syed-rafey": "سيد رافع",
+      "tri-huy-do": "تري-هوي دو"
     },
     "solutions": {
       "digital-marketing-consulting": "استشارات التسويق الرقمي",

@@ -140,7 +140,7 @@
       "description": "משרת ASO specialist מרחוק ב-Onlinuum: בעלות על אופטימיזציה בחנויות האפליקציות, 40% מההכנסות ועבודה בכמה שפות. הגישו מועמדות היום.",
       "menu": "מומחה ASO",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -192,6 +192,8 @@
           "paid-social-for-apps"
         ],
         "experts": [
+          "mariia-nedbaievska",
+          "brankica-petrasinovic",
           "shani-mor"
         ],
         "solutions": [
@@ -326,7 +328,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "manufacturing"
+          "manufacturing",
+          "hospitality"
         ],
         "countries": [
           "germany",
@@ -382,7 +385,7 @@
       "description": "דרושים קופירייטר וכותב תוכן מרחוק ב-Onlinuum: כתיבה בשפת האם ב-11 שפות, מאמרים, קופי וטרנסקריאציה. 40% מההכנסות. הגישו מועמדות היום.",
       "menu": "כותב תוכן",
       "featured": false,
-      "expert_count": 2,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -440,9 +443,11 @@
         "scopes": [
           "content-writing",
           "copywriting",
+          "transcreation",
           "content-strategy"
         ],
         "experts": [
+          "rita-pavide",
           "anastasiya-antoniuk",
           "robmar-macallums"
         ],
@@ -883,6 +888,7 @@
           "seo-research",
           "local-seo",
           "content-strategy",
+          "transcreation",
           "aso-localization",
           "telegram-ads"
         ],
@@ -907,6 +913,7 @@
           "ecommerce",
           "saas",
           "fintech",
+          "hospitality",
           "automotive"
         ],
         "countries": [
@@ -1124,7 +1131,7 @@
       "description": "משרות PPC מרחוק ב-Onlinuum: בעלות על חיפוש ממומן, Shopping ו-YouTube Ads בשישה שווקי עדיפות. הגישו מועמדות היום.",
       "menu": "מנהל קמפיינים PPC",
       "featured": false,
-      "expert_count": 3,
+      "expert_count": 4,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1172,10 +1179,12 @@
           "google-shopping",
           "youtube-ads",
           "local-services-ads",
+          "reddit-ads",
           "telegram-ads"
         ],
         "experts": [
           "aldillah-melisa-febryana",
+          "can-erim",
           "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
         ],
@@ -1263,7 +1272,7 @@
       "description": "דרושים SEO ב-Onlinuum: בעלות על אודיטים טכניים ועל אופטימיזציה בעמוד, 40% מההכנסות ועבודה מרחוק. הגישו מועמדות היום.",
       "menu": "מומחה קידום אתרים",
       "featured": false,
-      "expert_count": 5,
+      "expert_count": 6,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1319,7 +1328,8 @@
           "gael-balouek",
           "moataz-yacoubian",
           "alaaddin-saracyakupoglu",
-          "syed-rafey"
+          "syed-rafey",
+          "tri-huy-do"
         ],
         "solutions": [
           "global-seo",
@@ -1338,7 +1348,9 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -1366,6 +1378,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -1504,6 +1517,7 @@
           "youtube-channel-management",
           "content-strategy",
           "copywriting",
+          "transcreation",
           "linkedin-marketing",
           "social-media-audit-strategy"
         ],
@@ -1520,6 +1534,7 @@
         "industries": [
           "ecommerce",
           "saas",
+          "hospitality",
           "crypto",
           "game-studios",
           "fintech"
@@ -1757,7 +1772,9 @@
       "fintech": "פינטק",
       "game-studios": "אולפני משחקים",
       "manufacturing": "תעשייה וייצור",
-      "automotive": "רכב"
+      "hospitality": "מלונאות ואירוח",
+      "automotive": "רכב",
+      "pharma": "פארמה ומדעי החיים"
     },
     "countries": {
       "germany": "גרמניה",
@@ -1793,6 +1810,7 @@
       "finland": "פינלנד",
       "greece": "יוון",
       "ireland": "אירלנד",
+      "latvia": "לטביה",
       "luxembourg": "לוקסמבורג",
       "malta": "מלטה",
       "new-zealand": "ניו זילנד",
@@ -1834,6 +1852,7 @@
       "paid-social-for-apps": "רשתות חברתיות ממומנות לאפליקציות",
       "content-writing": "כתיבת תוכן",
       "copywriting": "קופירייטינג",
+      "transcreation": "טרנסקריאציה",
       "content-strategy": "אסטרטגיית תוכן",
       "seo-research": "מחקר SEO",
       "local-seo": "קידום אתרים מקומי",
@@ -1843,6 +1862,7 @@
       "google-shopping": "פרסום בגוגל שופינג",
       "youtube-ads": "פרסום ביוטיוב",
       "local-services-ads": "מודעות לשירותים מקומיים (LSA)",
+      "reddit-ads": "פרסום ב-Reddit",
       "technical-seo": "קידום אתרים טכני",
       "on-page-seo": "SEO בתוך הדף",
       "ai-optimisation": "אופטימיזציה ל-AI",
@@ -1856,17 +1876,22 @@
       "video-content-production": "הפקת תוכן וידאו"
     },
     "experts": {
+      "mariia-nedbaievska": "מריה נדבאייבסקה",
+      "brankica-petrasinovic": "ברנקיצה פטרשינוביץ'",
       "shani-mor": "שני מור",
+      "rita-pavide": "ריטה פאבידה",
       "anastasiya-antoniuk": "אנסטסיה אנטוניוק",
       "robmar-macallums": "רובמר מקאלומס",
       "levy-van-t-hoogt": "לוי ואן הוכט",
       "moataz-yacoubian": "מועתז יעקוביאן",
       "aldillah-melisa-febryana": "אלדילה מליסה פברינה",
+      "can-erim": "ג'אן ארים",
       "halil-ibrahim-canbay": "חליל איברהים ג'נבאי",
       "dmitriy-razakhatsky": "דמיטרי רסחצקי",
       "gael-balouek": "גאל בלואק",
       "alaaddin-saracyakupoglu": "אלאאדין סרצ'יאקופולו",
-      "syed-rafey": "סייד רפי"
+      "syed-rafey": "סייד רפי",
+      "tri-huy-do": "טרי-הוי דו"
     },
     "solutions": {
       "digital-marketing-consulting": "ייעוץ שיווק דיגיטלי",

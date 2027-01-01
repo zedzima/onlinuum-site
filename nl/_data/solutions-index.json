@@ -35,6 +35,7 @@
           "local-services-ads",
           "on-page-seo",
           "ppc-audit",
+          "reddit-ads",
           "seo-audit",
           "social-media-audit-strategy",
           "telegram-ads",
@@ -70,7 +71,8 @@
           "automotive",
           "manufacturing",
           "ecommerce",
-          "crypto"
+          "crypto",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -98,6 +100,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -186,6 +189,7 @@
           "google-shopping",
           "local-services-ads",
           "ppc-audit",
+          "reddit-ads",
           "seo-audit",
           "social-media-audit-strategy",
           "telegram-ads",
@@ -222,7 +226,9 @@
           "automotive",
           "manufacturing",
           "crypto",
-          "game-studios"
+          "game-studios",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -250,6 +256,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -327,7 +334,8 @@
           "on-page-seo",
           "ai-optimisation",
           "content-strategy",
-          "seo-audit"
+          "seo-audit",
+          "transcreation"
         ],
         "experts": [
           "elena-grakovich",
@@ -347,7 +355,9 @@
           "automotive",
           "manufacturing",
           "crypto",
-          "game-studios"
+          "game-studios",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -375,6 +385,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -433,7 +444,7 @@
       "scope": "technical-seo",
       "industry": "ecommerce",
       "starting_price": null,
-      "expert_count": 5,
+      "expert_count": 7,
       "case_count": 0,
       "facets": {
         "domains": [
@@ -451,14 +462,17 @@
           "ai-optimisation",
           "content-strategy",
           "copywriting",
-          "seo-audit"
+          "seo-audit",
+          "transcreation"
         ],
         "experts": [
           "elena-grakovich",
           "anastasiya-antoniuk",
           "dima-gerko",
           "dmitriy-razakhatsky",
-          "gael-balouek"
+          "gael-balouek",
+          "rita-pavide",
+          "tri-huy-do"
         ],
         "services": [
           "seo"
@@ -470,7 +484,9 @@
           "automotive",
           "manufacturing",
           "crypto",
-          "game-studios"
+          "game-studios",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -498,6 +514,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -556,7 +573,7 @@
       "scope": "seo-research",
       "industry": "saas",
       "starting_price": 2000.0,
-      "expert_count": 8,
+      "expert_count": 12,
       "case_count": 0,
       "facets": {
         "domains": [
@@ -590,6 +607,7 @@
           "on-page-seo",
           "paid-social-for-apps",
           "ppc-audit",
+          "reddit-ads",
           "seo-audit",
           "telegram-ads",
           "telegram-channel-placements",
@@ -603,7 +621,11 @@
           "vitali-bakun",
           "dmitriy-razakhatsky",
           "aldillah-melisa-febryana",
+          "brankica-petrasinovic",
+          "can-erim",
+          "mariia-nedbaievska",
           "moataz-yacoubian",
+          "rita-pavide",
           "robmar-macallums"
         ],
         "services": [
@@ -621,7 +643,9 @@
           "fintech",
           "automotive",
           "crypto",
-          "game-studios"
+          "game-studios",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -649,6 +673,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -709,7 +734,7 @@
       "scope": "seo-audit",
       "industry": "ecommerce",
       "starting_price": 1990.0,
-      "expert_count": 7,
+      "expert_count": 8,
       "case_count": 0,
       "facets": {
         "domains": [
@@ -732,7 +757,8 @@
           "vitali-bakun",
           "dmitriy-razakhatsky",
           "alaaddin-saracyakupoglu",
-          "gael-balouek"
+          "gael-balouek",
+          "tri-huy-do"
         ],
         "services": [
           "content",
@@ -773,6 +799,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -842,6 +869,7 @@
       "local-services-ads": "Local Services Ads-beheer",
       "on-page-seo": "On-page SEO",
       "ppc-audit": "SEA-audit",
+      "reddit-ads": "Reddit Ads",
       "seo-audit": "SEO-audit",
       "social-media-audit-strategy": "Social media audit en strategie",
       "telegram-ads": "Telegram Ads-beheer",
@@ -859,7 +887,8 @@
       "app-store-cro": "App store-CRO",
       "app-retention": "App retention",
       "google-shopping": "Google Shopping",
-      "ai-optimisation": "AI-optimalisatie"
+      "ai-optimisation": "AI-optimalisatie",
+      "transcreation": "Transcreatie"
     },
     "experts": {
       "elena-grakovich": "Elena Grakovich",
@@ -871,6 +900,11 @@
       "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
       "gael-balouek": "Gael Balouek",
       "moataz-yacoubian": "Moataz Yacoubian",
+      "rita-pavide": "Rita Pavide",
+      "tri-huy-do": "Tri-Huy Do",
+      "brankica-petrasinovic": "Brankica Petrašinović",
+      "can-erim": "Can Erim",
+      "mariia-nedbaievska": "Mariia Nedbaievska",
       "robmar-macallums": "Robmar Macallums"
     },
     "cases": {
@@ -894,7 +928,9 @@
       "manufacturing": "Maakindustrie",
       "ecommerce": "Webshops",
       "crypto": "Cryptobedrijven",
-      "game-studios": "Gamestudio's"
+      "pharma": "Farma en life sciences",
+      "game-studios": "Gamestudio's",
+      "hospitality": "Hotels en hospitality"
     },
     "countries": {
       "germany": "Duitsland",
@@ -922,6 +958,7 @@
       "israel": "Israël",
       "italy": "Italië",
       "japan": "Japan",
+      "latvia": "Letland",
       "luxembourg": "Luxemburg",
       "malaysia": "Maleisië",
       "malta": "Malta",

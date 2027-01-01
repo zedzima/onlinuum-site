@@ -140,7 +140,7 @@
       "description": "Onlinuum의 원격 ASO 전문가 채용. 앱스토어 최적화를 직접 책임지고 수익 40%를 배분받으며 여러 언어를 오가며 일합니다. 지금 지원하십시오.",
       "menu": "ASO 전문가",
       "featured": false,
-      "expert_count": 1,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -192,6 +192,8 @@
           "paid-social-for-apps"
         ],
         "experts": [
+          "mariia-nedbaievska",
+          "brankica-petrasinovic",
           "shani-mor"
         ],
         "solutions": [
@@ -326,7 +328,8 @@
           "saas",
           "ecommerce",
           "fintech",
-          "manufacturing"
+          "manufacturing",
+          "hospitality"
         ],
         "countries": [
           "germany",
@@ -382,7 +385,7 @@
       "description": "Onlinuum의 원격 콘텐츠 에디터 채용. 11개 언어 원어민 카피라이터와 콘텐츠 작가가 아티클과 웹 카피를 쓰고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "콘텐츠 라이터 채용",
       "featured": false,
-      "expert_count": 2,
+      "expert_count": 3,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -440,9 +443,11 @@
         "scopes": [
           "content-writing",
           "copywriting",
+          "transcreation",
           "content-strategy"
         ],
         "experts": [
+          "rita-pavide",
           "anastasiya-antoniuk",
           "robmar-macallums"
         ],
@@ -883,6 +888,7 @@
           "seo-research",
           "local-seo",
           "content-strategy",
+          "transcreation",
           "aso-localization",
           "telegram-ads"
         ],
@@ -907,6 +913,7 @@
           "ecommerce",
           "saas",
           "fintech",
+          "hospitality",
           "automotive"
         ],
         "countries": [
@@ -1124,7 +1131,7 @@
       "description": "Onlinuum의 원격 퍼포먼스 마케터 채용. 6개 우선 시장의 검색광고, 쇼핑, YouTube 광고를 직접 책임집니다. 지금 지원하십시오.",
       "menu": "퍼포먼스 마케터",
       "featured": false,
-      "expert_count": 3,
+      "expert_count": 4,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1172,10 +1179,12 @@
           "google-shopping",
           "youtube-ads",
           "local-services-ads",
+          "reddit-ads",
           "telegram-ads"
         ],
         "experts": [
           "aldillah-melisa-febryana",
+          "can-erim",
           "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
         ],
@@ -1263,7 +1272,7 @@
       "description": "Onlinuum의 원격 SEO 채용. 기술 점검과 온페이지 실행을 직접 책임지고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "SEO 채용",
       "featured": false,
-      "expert_count": 5,
+      "expert_count": 6,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1319,7 +1328,8 @@
           "gael-balouek",
           "moataz-yacoubian",
           "alaaddin-saracyakupoglu",
-          "syed-rafey"
+          "syed-rafey",
+          "tri-huy-do"
         ],
         "solutions": [
           "global-seo",
@@ -1338,7 +1348,9 @@
           "fintech",
           "automotive",
           "manufacturing",
-          "crypto"
+          "crypto",
+          "hospitality",
+          "pharma"
         ],
         "countries": [
           "germany",
@@ -1366,6 +1378,7 @@
           "israel",
           "italy",
           "japan",
+          "latvia",
           "luxembourg",
           "malaysia",
           "malta",
@@ -1504,6 +1517,7 @@
           "youtube-channel-management",
           "content-strategy",
           "copywriting",
+          "transcreation",
           "linkedin-marketing",
           "social-media-audit-strategy"
         ],
@@ -1520,6 +1534,7 @@
         "industries": [
           "ecommerce",
           "saas",
+          "hospitality",
           "crypto",
           "game-studios",
           "fintech"
@@ -1757,7 +1772,9 @@
       "fintech": "핀테크",
       "game-studios": "게임 스튜디오",
       "manufacturing": "제조업",
-      "automotive": "자동차"
+      "hospitality": "호텔·숙박업",
+      "automotive": "자동차",
+      "pharma": "제약·생명과학"
     },
     "countries": {
       "germany": "독일",
@@ -1793,6 +1810,7 @@
       "finland": "핀란드",
       "greece": "그리스",
       "ireland": "아일랜드",
+      "latvia": "라트비아",
       "luxembourg": "룩셈부르크",
       "malta": "몰타",
       "new-zealand": "뉴질랜드",
@@ -1834,6 +1852,7 @@
       "paid-social-for-apps": "앱을 위한 유료 소셜",
       "content-writing": "블로그 대행",
       "copywriting": "카피라이팅",
+      "transcreation": "트랜스크리에이션",
       "content-strategy": "콘텐츠 기획",
       "seo-research": "SEO 키워드 분석",
       "local-seo": "로컬 SEO",
@@ -1843,6 +1862,7 @@
       "google-shopping": "구글 쇼핑",
       "youtube-ads": "유튜브 광고",
       "local-services-ads": "Google 지역 서비스 광고",
+      "reddit-ads": "레딧 광고",
       "technical-seo": "테크니컬 SEO",
       "on-page-seo": "온페이지 SEO",
       "ai-optimisation": "AI 최적화",
@@ -1856,17 +1876,22 @@
       "video-content-production": "영상 콘텐츠 제작"
     },
     "experts": {
+      "mariia-nedbaievska": "마리아 네드바예우스카",
+      "brankica-petrasinovic": "브란키차 페트라시노비치",
       "shani-mor": "샤니 모르",
+      "rita-pavide": "리타 파비데",
       "anastasiya-antoniuk": "아나스타시야 안토니우크",
       "robmar-macallums": "롭마르 마칼럼스",
       "levy-van-t-hoogt": "레비 판 트 호흐트",
       "moataz-yacoubian": "모아타즈 야쿠비안",
       "aldillah-melisa-febryana": "알딜라 멜리사 페브리아나",
+      "can-erim": "잔 에림",
       "halil-ibrahim-canbay": "할릴 이브라힘 잔바이",
       "dmitriy-razakhatsky": "드미트리 라사하츠키",
       "gael-balouek": "가엘 발루에크",
       "alaaddin-saracyakupoglu": "알라딘 사라차쿠포글루",
-      "syed-rafey": "사이드 라피"
+      "syed-rafey": "사이드 라피",
+      "tri-huy-do": "치후이 도"
     },
     "solutions": {
       "digital-marketing-consulting": "디지털 마케팅 컨설팅",

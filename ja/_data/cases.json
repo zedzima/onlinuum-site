@@ -43,7 +43,8 @@
           "search-marketing"
         ],
         "scopes": [
-          "google-ads-search"
+          "google-ads-search",
+          "transcreation"
         ],
         "experts": [
           "dima-gerko",
@@ -58,7 +59,8 @@
         ],
         "countries": [
           "eu",
-          "estonia"
+          "estonia",
+          "latvia"
         ]
       }
     },
@@ -427,6 +429,9 @@
         ],
         "services": [
           "ppc"
+        ],
+        "industries": [
+          "hospitality"
         ]
       }
     },
@@ -458,6 +463,7 @@
     },
     "scopes": {
       "google-ads-search": "Google広告・検索広告",
+      "transcreation": "トランスクリエーション",
       "content-writing": "記事作成代行",
       "on-page-seo": "オンページSEO",
       "seo-research": "キーワード選定"
@@ -477,11 +483,13 @@
       "automotive": "自動車",
       "ecommerce": "EC",
       "saas": "SaaS",
-      "crypto": "仮想通貨"
+      "crypto": "仮想通貨",
+      "hospitality": "ホテル・宿泊業"
     },
     "countries": {
       "eu": "欧州連合",
       "estonia": "エストニア",
+      "latvia": "ラトビア",
       "spain": "スペイン",
       "usa": "アメリカ",
       "uk": "イギリス",
