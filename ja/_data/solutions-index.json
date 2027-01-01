@@ -76,6 +76,7 @@
           "manufacturing",
           "ecommerce",
           "crypto",
+          "fmcg",
           "pharma"
         ],
         "countries": [
@@ -122,7 +123,8 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "turkey"
+          "turkey",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -133,7 +135,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -236,6 +241,7 @@
           "automotive",
           "manufacturing",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -284,7 +290,8 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "turkey"
+          "turkey",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -295,7 +302,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -403,6 +413,7 @@
           "manufacturing",
           "fintech",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -451,7 +462,8 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "turkey"
+          "turkey",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -462,7 +474,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -533,6 +548,7 @@
           "automotive",
           "manufacturing",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -581,7 +597,8 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "turkey"
+          "turkey",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -592,7 +609,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -666,6 +686,7 @@
           "automotive",
           "manufacturing",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -714,7 +735,8 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "turkey"
+          "turkey",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -725,7 +747,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -759,7 +784,7 @@
       "scope": "seo-research",
       "industry": "saas",
       "starting_price": 2000.0,
-      "expert_count": 16,
+      "expert_count": 18,
       "case_count": 0,
       "facets": {
         "domains": [
@@ -813,9 +838,11 @@
           "brankica-petrasinovic",
           "can-erim",
           "ismail-aydogdu",
+          "lisa-chernova",
           "mariia-nedbaievska",
           "moataz-yacoubian",
           "ndeye-binta-diouf",
+          "netanel-kugler",
           "rita-pavide",
           "robmar-macallums",
           "valentina-soldatkina",
@@ -836,6 +863,7 @@
           "fintech",
           "automotive",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -884,7 +912,8 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "turkey"
+          "turkey",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -895,7 +924,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -968,7 +1000,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "fmcg"
         ],
         "countries": [
           "germany",
@@ -1014,7 +1047,8 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "turkey"
+          "turkey",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -1025,7 +1059,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -1111,6 +1148,8 @@
       "brankica-petrasinovic": "ブランキツァ・ペトラシノヴィッチ",
       "can-erim": "ジャン・エリム",
       "ismail-aydogdu": "イスマイル・アイドードゥ",
+      "lisa-chernova": "リサ・チェルノワ",
+      "netanel-kugler": "ネタネル・クグラー",
       "robmar-macallums": "ロブマー・マカラムス",
       "valentina-soldatkina": "ヴァレンティナ・ソルダトキナ",
       "vyacheslav-maletskiy": "ヴャチェスラフ・マレツキー"
@@ -1136,6 +1175,7 @@
       "manufacturing": "製造業",
       "ecommerce": "EC",
       "crypto": "仮想通貨",
+      "fmcg": "消費財（FMCG・CPG）",
       "pharma": "製薬・ライフサイエンス",
       "game-studios": "ゲームスタジオ",
       "hospitality": "ホテル・宿泊業"
@@ -1184,7 +1224,8 @@
       "switzerland": "スイス",
       "taiwan": "台湾",
       "thailand": "タイ",
-      "turkey": "トルコ"
+      "turkey": "トルコ",
+      "ukraine": "ウクライナ"
     },
     "languages": {
       "english": "英語",
@@ -1195,7 +1236,10 @@
       "arabic": "アラビア語",
       "bulgarian": "ブルガリア語",
       "croatian": "クロアチア語",
+      "czech": "チェコ語",
+      "danish": "デンマーク語",
       "dutch": "オランダ語",
+      "finnish": "フィンランド語",
       "greek": "ギリシャ語",
       "indonesian": "インドネシア語",
       "italian": "イタリア語",

@@ -145,7 +145,8 @@
         "australia"
       ],
       "industries": [
-        "ecommerce"
+        "ecommerce",
+        "fmcg"
       ],
       "cases": [],
       "case_count": 0,
@@ -171,7 +172,8 @@
           "ppc"
         ],
         "industries": [
-          "ecommerce"
+          "ecommerce",
+          "fmcg"
         ],
         "countries": [
           "australia",
@@ -272,6 +274,7 @@
         "automotive",
         "ecommerce",
         "fintech",
+        "fmcg",
         "hospitality",
         "manufacturing",
         "pharma",
@@ -324,6 +327,7 @@
           "automotive",
           "ecommerce",
           "fintech",
+          "fmcg",
           "hospitality",
           "manufacturing",
           "pharma",
@@ -357,10 +361,12 @@
           "spain",
           "sweden",
           "switzerland",
-          "taiwan"
+          "taiwan",
+          "ukraine"
         ],
         "languages": [
           "english",
+          "czech",
           "dutch",
           "french",
           "german",
@@ -403,7 +409,8 @@
       ],
       "industries": [
         "automotive",
-        "ecommerce"
+        "ecommerce",
+        "fmcg"
       ],
       "cases": [],
       "case_count": 0,
@@ -424,7 +431,8 @@
         ],
         "industries": [
           "automotive",
-          "ecommerce"
+          "ecommerce",
+          "fmcg"
         ],
         "countries": [
           "turkey"
@@ -676,6 +684,7 @@
         "fintech",
         "automotive",
         "manufacturing",
+        "fmcg",
         "game-studios",
         "hospitality",
         "pharma"
@@ -741,6 +750,7 @@
           "fintech",
           "automotive",
           "manufacturing",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -777,7 +787,8 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "turkey"
+          "turkey",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -818,6 +829,7 @@
         "saas",
         "crypto",
         "automotive",
+        "fmcg",
         "hospitality",
         "manufacturing",
         "pharma"
@@ -864,6 +876,7 @@
           "saas",
           "crypto",
           "automotive",
+          "fmcg",
           "hospitality",
           "manufacturing",
           "pharma"
@@ -896,12 +909,14 @@
           "south-korea",
           "sweden",
           "switzerland",
-          "taiwan"
+          "taiwan",
+          "ukraine"
         ],
         "languages": [
           "english",
           "german",
           "spanish",
+          "czech",
           "dutch",
           "french",
           "greek",
@@ -949,6 +964,7 @@
         "saas",
         "crypto",
         "automotive",
+        "fmcg",
         "hospitality",
         "manufacturing",
         "pharma"
@@ -1007,6 +1023,7 @@
           "saas",
           "crypto",
           "automotive",
+          "fmcg",
           "hospitality",
           "manufacturing",
           "pharma"
@@ -1039,12 +1056,14 @@
           "spain",
           "sweden",
           "switzerland",
-          "taiwan"
+          "taiwan",
+          "ukraine"
         ],
         "languages": [
           "english",
           "french",
           "polish",
+          "czech",
           "dutch",
           "german",
           "greek",
@@ -1315,6 +1334,51 @@
       }
     },
     {
+      "slug": "lisa-chernova",
+      "url": "/team/lisa-chernova",
+      "title": "Lisa Chernova",
+      "description": "Grafikdesignerin im Marketing für Handel, E-Commerce und Social Media: Kampagnenmotive, Banner und Social-Media-Creatives auf Russisch und Englisch.",
+      "role": "Grafikdesignerin im Marketing",
+      "avatar": "_media/images/team/Lisa-Chernova.jpg",
+      "experience_value": "3+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "english",
+        "russian"
+      ],
+      "countries": [],
+      "industries": [
+        "crypto",
+        "ecommerce",
+        "hospitality"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "brand-marketing",
+          "community-marketing"
+        ],
+        "solutions": [
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "content",
+          "social-media"
+        ],
+        "industries": [
+          "crypto",
+          "ecommerce",
+          "hospitality"
+        ],
+        "languages": [
+          "english"
+        ]
+      }
+    },
+    {
       "slug": "lucresse-eunice-ganhouegnon",
       "url": "/team/lucresse-eunice-ganhouegnon",
       "title": "Lucresse Eunice Ganhouegnon",
@@ -1448,6 +1512,59 @@
       }
     },
     {
+      "slug": "matheus-santos",
+      "url": "/team/matheus-santos",
+      "title": "Matheus Santos",
+      "description": "Google-, Meta- und Amazon-Kampagnen für Händler auf Shopify und Amazon in Brasilien und den USA, mit Akquisitionszielen auf Basis der Produktmargen.",
+      "role": "PPC-Spezialist für E-Commerce",
+      "avatar": "_media/images/team/Matheus-Santos.jpg",
+      "experience_value": "6+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "english",
+        "portuguese"
+      ],
+      "countries": [
+        "brazil",
+        "usa"
+      ],
+      "industries": [
+        "ecommerce"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "performance-marketing"
+        ],
+        "scopes": [
+          "google-ads-search",
+          "google-shopping"
+        ],
+        "services": [
+          "cro",
+          "marketplace-management",
+          "paid-social",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce"
+        ],
+        "countries": [
+          "usa"
+        ],
+        "languages": [
+          "english",
+          "portuguese"
+        ],
+        "positions": [
+          "ppc-specialist"
+        ]
+      }
+    },
+    {
       "slug": "merdangeldi-bayramov",
       "url": "/team/merdangeldi-bayramov",
       "title": "Merdangeldi Bayramov",
@@ -1574,6 +1691,64 @@
       }
     },
     {
+      "slug": "mohamed-isse",
+      "url": "/team/mohamed-isse",
+      "title": "Mohamed Isse",
+      "description": "Semantisches SEO und GEO: Topical Maps auf Entitätenbasis, Knowledge-Graph-Architektur und Schema Markup, damit Suchmaschinen und LLMs eine Marke zitieren.",
+      "role": "Spezialist für semantisches SEO und GEO",
+      "avatar": "_media/images/team/Mohamed-Isse.jpg",
+      "experience_value": "3+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "english"
+      ],
+      "countries": [
+        "australia",
+        "canada",
+        "new-zealand",
+        "uk",
+        "usa"
+      ],
+      "industries": [
+        "fintech",
+        "saas"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "search-marketing"
+        ],
+        "scopes": [
+          "ai-optimisation",
+          "seo-research",
+          "technical-seo"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "fintech",
+          "saas"
+        ],
+        "countries": [
+          "australia",
+          "canada",
+          "new-zealand",
+          "uk",
+          "usa"
+        ],
+        "languages": [
+          "english"
+        ],
+        "positions": [
+          "seo-expert"
+        ]
+      }
+    },
+    {
       "slug": "ndeye-binta-diouf",
       "url": "/team/ndeye-binta-diouf",
       "title": "Ndèye Binta Diouf",
@@ -1628,6 +1803,120 @@
         ],
         "positions": [
           "ppc-specialist",
+          "seo-expert"
+        ]
+      }
+    },
+    {
+      "slug": "netanel-kugler",
+      "url": "/team/netanel-kugler",
+      "title": "Netanel Kugler",
+      "description": "Google Ads und Meta Ads für E-Commerce und Leadgenerierung in Israel, Europa und den USA: Struktur, Gebote und Budgets, gesteuert nach CPA und ROAS.",
+      "role": "PPC- & Performance-Marketing-Manager",
+      "avatar": "_media/images/team/Netanel-Kugler.jpg",
+      "experience_value": "6+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "english",
+        "hebrew"
+      ],
+      "countries": [
+        "eu",
+        "israel",
+        "usa"
+      ],
+      "industries": [
+        "ecommerce"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "performance-marketing",
+          "search-marketing"
+        ],
+        "scopes": [
+          "google-ads-search",
+          "google-shopping",
+          "remarketing-display"
+        ],
+        "solutions": [
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "paid-social",
+          "ppc"
+        ],
+        "industries": [
+          "ecommerce"
+        ],
+        "countries": [
+          "eu",
+          "israel",
+          "usa"
+        ],
+        "languages": [
+          "english",
+          "hebrew"
+        ],
+        "positions": [
+          "ppc-specialist"
+        ]
+      }
+    },
+    {
+      "slug": "omer-dinar-aydis",
+      "url": "/team/omer-dinar-aydis",
+      "title": "Omer Dinar Aydis",
+      "description": "Technisches SEO auf Code-Ebene für Shopify und WooCommerce: Product-/Variant-JSON-LD, Core Web Vitals, Tracking-QA, geprüfte Liquid- und PHP-Patches.",
+      "role": "Spezialist für technisches Shopify-SEO und Automatisierung",
+      "avatar": "_media/images/team/Omer-Dinar-Aydis.jpg",
+      "experience_value": "4+",
+      "projects": null,
+      "featured": false,
+      "languages": [
+        "english",
+        "turkish"
+      ],
+      "countries": [
+        "eu",
+        "turkey",
+        "uk",
+        "usa"
+      ],
+      "industries": [
+        "ecommerce"
+      ],
+      "cases": [],
+      "case_count": 0,
+      "article_count": 0,
+      "facets": {
+        "domains": [
+          "search-marketing"
+        ],
+        "scopes": [
+          "seo-audit",
+          "technical-seo"
+        ],
+        "services": [
+          "seo"
+        ],
+        "industries": [
+          "ecommerce"
+        ],
+        "countries": [
+          "eu",
+          "turkey",
+          "uk",
+          "usa"
+        ],
+        "languages": [
+          "english",
+          "turkish"
+        ],
+        "positions": [
           "seo-expert"
         ]
       }
@@ -2028,6 +2317,7 @@
         "ecommerce",
         "automotive",
         "fintech",
+        "fmcg",
         "hospitality",
         "manufacturing",
         "pharma"
@@ -2074,6 +2364,7 @@
           "ecommerce",
           "automotive",
           "fintech",
+          "fmcg",
           "hospitality",
           "manufacturing",
           "pharma"
@@ -2106,10 +2397,12 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "uk"
+          "uk",
+          "ukraine"
         ],
         "languages": [
           "english",
+          "czech",
           "dutch",
           "french",
           "german",
@@ -2236,6 +2529,7 @@
       "ecommerce": "E-Commerce",
       "hospitality": "Hotellerie und Gastronomie",
       "saas": "SaaS",
+      "fmcg": "FMCG und Konsumgüter",
       "automotive": "Automobilbranche",
       "fintech": "Fintech und Banken",
       "manufacturing": "Fertigung",
@@ -2276,6 +2570,7 @@
       "sweden": "Schweden",
       "switzerland": "Schweiz",
       "taiwan": "Taiwan",
+      "ukraine": "Ukraine",
       "bulgaria": "Bulgarien",
       "romania": "Rumänien",
       "cyprus": "Zypern"
@@ -2287,6 +2582,7 @@
       "indonesian": "Indonesisch",
       "italian": "Italienisch",
       "spanish": "Spanisch",
+      "czech": "Tschechisch",
       "dutch": "Niederländisch",
       "german": "Deutsch",
       "greek": "Griechisch",

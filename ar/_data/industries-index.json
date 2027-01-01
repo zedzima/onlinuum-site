@@ -115,7 +115,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -124,6 +125,8 @@
           "polish",
           "portuguese",
           "arabic",
+          "czech",
+          "danish",
           "dutch",
           "greek",
           "italian",
@@ -157,7 +160,7 @@
       "icon": "crypto",
       "scope_count": 19,
       "service_count": 10,
-      "expert_count": 4,
+      "expert_count": 5,
       "case_count": 1,
       "solution_count": 6,
       "facets": {
@@ -197,6 +200,7 @@
           "rita-pavide",
           "elena-grakovich",
           "dmitriy-razakhatsky",
+          "lisa-chernova",
           "vyacheslav-maletskiy"
         ],
         "cases": [
@@ -261,7 +265,7 @@
       "icon": "ecommerce",
       "scope_count": 32,
       "service_count": 12,
-      "expert_count": 23,
+      "expert_count": 27,
       "case_count": 1,
       "solution_count": 7,
       "facets": {
@@ -327,10 +331,14 @@
           "halil-ibrahim-canbay",
           "ismail-aydogdu",
           "levy-van-t-hoogt",
+          "lisa-chernova",
           "lucresse-eunice-ganhouegnon",
           "mariia-nedbaievska",
+          "matheus-santos",
           "merdangeldi-bayramov",
           "ndeye-binta-diouf",
+          "netanel-kugler",
+          "omer-dinar-aydis",
           "shani-mor",
           "syed-rafey",
           "tri-huy-do"
@@ -406,7 +414,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -417,7 +426,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -459,7 +471,7 @@
       "icon": "fintech",
       "scope_count": 28,
       "service_count": 8,
-      "expert_count": 12,
+      "expert_count": 13,
       "case_count": 0,
       "solution_count": 7,
       "facets": {
@@ -514,6 +526,7 @@
           "gael-balouek",
           "lucresse-eunice-ganhouegnon",
           "mariia-nedbaievska",
+          "mohamed-isse",
           "rita-pavide",
           "syed-rafey",
           "vyacheslav-maletskiy"
@@ -581,7 +594,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -592,7 +606,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -617,6 +634,93 @@
           "orm-specialist",
           "ppc-specialist",
           "social-media-manager"
+        ]
+      }
+    },
+    {
+      "slug": "fmcg",
+      "url": "/industries/fmcg",
+      "title": "FMCG Marketing Agency لمالكي العلامات الاستهلاكية",
+      "description": "FMCG marketing agency لمالكي علامات السلع الاستهلاكية ومصنعيها: الرف الرقمي وحصة الرف والطلب عبر الأسواق. اطلبوا موجزًا لعلامتكم.",
+      "menu": "FMCG وCPG",
+      "featured": false,
+      "icon": "shopping-cart",
+      "scope_count": 11,
+      "service_count": 7,
+      "expert_count": 7,
+      "case_count": 0,
+      "solution_count": 7,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "performance-marketing",
+          "brand-marketing",
+          "product-marketing",
+          "growth-marketing",
+          "community-marketing",
+          "web-marketing",
+          "marketing-operations"
+        ],
+        "scopes": [
+          "seo-research",
+          "on-page-seo",
+          "technical-seo",
+          "ai-optimisation",
+          "google-shopping",
+          "google-ads-search",
+          "ppc-audit",
+          "remarketing-display",
+          "youtube-ads",
+          "video-content-production",
+          "influencer-marketing"
+        ],
+        "experts": [
+          "aldillah-melisa-febryana",
+          "anastasiya-antoniuk",
+          "elena-grakovich",
+          "dima-gerko",
+          "dmitriy-razakhatsky",
+          "vitali-bakun",
+          "baris-caglar-yavuz"
+        ],
+        "solutions": [
+          "digital-marketing-strategy",
+          "digital-marketing-consulting",
+          "b2b-digital-marketing",
+          "seo-ecommerce",
+          "multilingual-seo",
+          "global-seo",
+          "outsource-digital-marketing"
+        ],
+        "services": [
+          "seo",
+          "ppc",
+          "paid-social",
+          "social-media",
+          "content",
+          "marketplace-management",
+          "cro"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain"
+        ],
+        "languages": [
+          "english",
+          "french",
+          "spanish",
+          "polish",
+          "portuguese"
+        ],
+        "positions": [
+          "ppc-specialist",
+          "seo-expert"
         ]
       }
     },
@@ -709,7 +813,8 @@
           "turkish",
           "spanish",
           "portuguese",
-          "swedish"
+          "swedish",
+          "finnish"
         ],
         "positions": [
           "aso-specialist",
@@ -729,7 +834,7 @@
       "icon": "hospitality",
       "scope_count": 21,
       "service_count": 9,
-      "expert_count": 11,
+      "expert_count": 12,
       "case_count": 1,
       "solution_count": 5,
       "facets": {
@@ -776,6 +881,7 @@
           "aina-rakotondrabe",
           "alessandro-mora-infante",
           "can-erim",
+          "lisa-chernova",
           "moataz-yacoubian",
           "shani-mor",
           "syed-rafey"
@@ -948,7 +1054,8 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "turkey"
+          "turkey",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -958,7 +1065,10 @@
           "portuguese",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -1081,7 +1191,7 @@
       "icon": "monitor",
       "scope_count": 33,
       "service_count": 11,
-      "expert_count": 12,
+      "expert_count": 13,
       "case_count": 2,
       "solution_count": 7,
       "facets": {
@@ -1142,6 +1252,7 @@
           "gael-balouek",
           "lucresse-eunice-ganhouegnon",
           "mariia-nedbaievska",
+          "mohamed-isse",
           "syed-rafey",
           "vyacheslav-maletskiy"
         ],
@@ -1216,7 +1327,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -1227,7 +1339,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -1321,6 +1436,7 @@
       "moataz-yacoubian": "معتز يعقوبيان",
       "syed-rafey": "سيد رافع",
       "rita-pavide": "ريتا بافيدي",
+      "lisa-chernova": "ليزا تشيرنوفا",
       "vyacheslav-maletskiy": "فياتشيسلاف ماليتسكي",
       "aina-rakotondrabe": "آينا راكوتوندرابي",
       "alaaddin-saracyakupoglu": "علاء الدين ساراتشياكوبوغلو",
@@ -1333,9 +1449,13 @@
       "levy-van-t-hoogt": "ليفي فان هوخت",
       "lucresse-eunice-ganhouegnon": "لوكريس يونيس غانوينيون",
       "mariia-nedbaievska": "ماريا نيدبايفسكا",
+      "matheus-santos": "ماتيوس سانتوس",
       "ndeye-binta-diouf": "نداي بينتا ديوف",
+      "netanel-kugler": "نتنائيل كوغلر",
+      "omer-dinar-aydis": "عمر دينار أيديس",
       "shani-mor": "شاني مور",
       "tri-huy-do": "تري-هوي دو",
+      "mohamed-isse": "محمد عيسى",
       "brankica-petrasinovic": "برانكيتسا بيتراشينوفيتش"
     },
     "cases": {
@@ -1406,6 +1526,7 @@
       "thailand": "تايلاند",
       "turkey": "تركيا",
       "uae": "الإمارات",
+      "ukraine": "أوكرانيا",
       "lithuania": "ليتوانيا",
       "luxembourg": "لوكسمبورغ",
       "cyprus": "قبرص",
@@ -1422,6 +1543,8 @@
       "polish": "البولندية",
       "portuguese": "البرتغالية",
       "arabic": "العربية",
+      "czech": "التشيكية",
+      "danish": "الدنماركية",
       "dutch": "الهولندية",
       "greek": "اليونانية",
       "italian": "الإيطالية",
@@ -1432,6 +1555,7 @@
       "turkish": "التركية",
       "bulgarian": "البلغارية",
       "croatian": "الكرواتية",
+      "finnish": "الفنلندية",
       "indonesian": "الإندونيسية",
       "lithuanian": "الليتوانية",
       "urdu": "الأردية",

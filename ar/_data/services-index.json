@@ -86,7 +86,8 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -95,7 +96,10 @@
           "polish",
           "portuguese",
           "bulgarian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "italian",
           "slovak",
@@ -193,7 +197,8 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -202,7 +207,10 @@
           "polish",
           "portuguese",
           "bulgarian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "italian",
           "slovak",
@@ -302,7 +310,8 @@
           "sweden",
           "switzerland",
           "taiwan",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -311,7 +320,10 @@
           "polish",
           "portuguese",
           "bulgarian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "italian",
           "slovak",
@@ -333,7 +345,7 @@
       "menu": "التسويق بالمحتوى",
       "featured": false,
       "scope_count": 6,
-      "expert_count": 12,
+      "expert_count": 13,
       "starting_price": 600.0,
       "from_price": 600.0,
       "industry_count": 7,
@@ -369,6 +381,7 @@
           "dmitriy-razakhatsky",
           "aina-rakotondrabe",
           "alaaddin-saracyakupoglu",
+          "lisa-chernova",
           "lucresse-eunice-ganhouegnon",
           "merdangeldi-bayramov",
           "moataz-yacoubian",
@@ -395,6 +408,7 @@
           "automotive",
           "manufacturing",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -444,7 +458,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -455,7 +470,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -491,7 +509,7 @@
       "menu": "تحسين معدل التحويل",
       "featured": false,
       "scope_count": 1,
-      "expert_count": 7,
+      "expert_count": 8,
       "starting_price": 500.0,
       "from_price": 500.0,
       "industry_count": 2,
@@ -519,6 +537,7 @@
           "gael-balouek",
           "halil-ibrahim-canbay",
           "levy-van-t-hoogt",
+          "matheus-santos",
           "shani-mor",
           "vyacheslav-maletskiy"
         ],
@@ -527,7 +546,8 @@
         ],
         "industries": [
           "ecommerce",
-          "saas"
+          "saas",
+          "fmcg"
         ],
         "countries": [
           "usa",
@@ -569,14 +589,18 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -666,14 +690,18 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -697,7 +725,7 @@
       "menu": "إدارة منصات البيع",
       "featured": false,
       "scope_count": 0,
-      "expert_count": 2,
+      "expert_count": 3,
       "starting_price": 600.0,
       "from_price": 600.0,
       "industry_count": 2,
@@ -712,13 +740,15 @@
         ],
         "experts": [
           "vitali-bakun",
-          "baris-caglar-yavuz"
+          "baris-caglar-yavuz",
+          "matheus-santos"
         ],
         "solutions": [
           "seo-ecommerce"
         ],
         "industries": [
-          "ecommerce"
+          "ecommerce",
+          "fmcg"
         ],
         "countries": [
           "usa",
@@ -761,7 +791,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -769,7 +800,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -853,7 +887,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -861,7 +896,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -884,7 +922,7 @@
       "menu": "الإعلانات الاجتماعية الممولة",
       "featured": true,
       "scope_count": 4,
-      "expert_count": 9,
+      "expert_count": 11,
       "starting_price": 300.0,
       "from_price": 300.0,
       "industry_count": 3,
@@ -913,13 +951,16 @@
           "can-erim",
           "halil-ibrahim-canbay",
           "ismail-aydogdu",
-          "levy-van-t-hoogt"
+          "levy-van-t-hoogt",
+          "matheus-santos",
+          "netanel-kugler"
         ],
         "industries": [
           "saas",
           "ecommerce",
           "fintech",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality"
         ],
@@ -964,7 +1005,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -973,7 +1015,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -1000,7 +1045,7 @@
       "menu": "PPC",
       "featured": true,
       "scope_count": 8,
-      "expert_count": 12,
+      "expert_count": 14,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 6,
@@ -1036,8 +1081,10 @@
           "halil-ibrahim-canbay",
           "ismail-aydogdu",
           "levy-van-t-hoogt",
+          "matheus-santos",
           "moataz-yacoubian",
-          "ndeye-binta-diouf"
+          "ndeye-binta-diouf",
+          "netanel-kugler"
         ],
         "cases": [
           "alvadi",
@@ -1059,6 +1106,7 @@
           "automotive",
           "manufacturing",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -1106,7 +1154,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -1115,7 +1164,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -1145,7 +1197,7 @@
       "menu": "سيو SEO",
       "featured": true,
       "scope_count": 8,
-      "expert_count": 16,
+      "expert_count": 18,
       "starting_price": 1990.0,
       "from_price": 1990.0,
       "industry_count": 7,
@@ -1182,7 +1234,9 @@
           "levy-van-t-hoogt",
           "lucresse-eunice-ganhouegnon",
           "moataz-yacoubian",
+          "mohamed-isse",
           "ndeye-binta-diouf",
+          "omer-dinar-aydis",
           "rita-pavide",
           "syed-rafey",
           "tri-huy-do",
@@ -1207,6 +1261,7 @@
           "automotive",
           "manufacturing",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -1256,7 +1311,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -1267,7 +1323,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -1307,7 +1366,7 @@
       "menu": "وسائل التواصل الاجتماعي",
       "featured": false,
       "scope_count": 9,
-      "expert_count": 5,
+      "expert_count": 6,
       "starting_price": 400.0,
       "from_price": 400.0,
       "industry_count": 7,
@@ -1335,6 +1394,7 @@
         ],
         "experts": [
           "levy-van-t-hoogt",
+          "lisa-chernova",
           "merdangeldi-bayramov",
           "moataz-yacoubian",
           "rita-pavide",
@@ -1346,7 +1406,8 @@
           "hospitality",
           "automotive",
           "crypto",
-          "game-studios"
+          "game-studios",
+          "fmcg"
         ],
         "countries": [
           "usa",
@@ -1385,14 +1446,18 @@
           "switzerland",
           "taiwan",
           "thailand",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -1464,6 +1529,7 @@
       "dmitriy-razakhatsky": "دميتري راساخاتسكي",
       "aina-rakotondrabe": "آينا راكوتوندرابي",
       "alaaddin-saracyakupoglu": "علاء الدين ساراتشياكوبوغلو",
+      "lisa-chernova": "ليزا تشيرنوفا",
       "lucresse-eunice-ganhouegnon": "لوكريس يونيس غانوينيون",
       "merdangeldi-bayramov": "ميردانغيلدي بايراموف",
       "moataz-yacoubian": "معتز يعقوبيان",
@@ -1473,6 +1539,7 @@
       "gael-balouek": "غاييل بالويك",
       "halil-ibrahim-canbay": "خليل إبراهيم جانباي",
       "levy-van-t-hoogt": "ليفي فان هوخت",
+      "matheus-santos": "ماتيوس سانتوس",
       "vyacheslav-maletskiy": "فياتشيسلاف ماليتسكي",
       "vitali-bakun": "فيتالي باكون",
       "baris-caglar-yavuz": "باريش تشاغلار ياووز",
@@ -1480,8 +1547,11 @@
       "bjoern-assmann": "بيورن أسمان",
       "can-erim": "جان إريم",
       "ismail-aydogdu": "إسماعيل أيدوغدو",
+      "netanel-kugler": "نتنائيل كوغلر",
       "ndeye-binta-diouf": "نداي بينتا ديوف",
       "alessandro-mora-infante": "أليساندرو مورا إنفانتي",
+      "mohamed-isse": "محمد عيسى",
+      "omer-dinar-aydis": "عمر دينار أيديس",
       "tri-huy-do": "تري-هوي دو",
       "valentina-soldatkina": "فالنتينا سولداتكينا"
     },
@@ -1503,7 +1573,8 @@
       "hospitality": "الضيافة والفنادق",
       "pharma": "الأدوية وعلوم الحياة",
       "automotive": "السيارات",
-      "manufacturing": "الصناعة"
+      "manufacturing": "الصناعة",
+      "fmcg": "FMCG وCPG"
     },
     "countries": {
       "germany": "ألمانيا",
@@ -1544,6 +1615,7 @@
       "switzerland": "سويسرا",
       "taiwan": "تايوان",
       "uae": "الإمارات",
+      "ukraine": "أوكرانيا",
       "indonesia": "إندونيسيا",
       "cyprus": "قبرص",
       "malaysia": "ماليزيا",
@@ -1559,7 +1631,10 @@
       "polish": "البولندية",
       "portuguese": "البرتغالية",
       "bulgarian": "البلغارية",
+      "czech": "التشيكية",
+      "danish": "الدنماركية",
       "dutch": "الهولندية",
+      "finnish": "الفنلندية",
       "greek": "اليونانية",
       "italian": "الإيطالية",
       "slovak": "السلوفاكية",

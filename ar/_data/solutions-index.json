@@ -76,6 +76,7 @@
           "manufacturing",
           "ecommerce",
           "crypto",
+          "fmcg",
           "pharma"
         ],
         "countries": [
@@ -123,7 +124,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -134,7 +136,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -237,6 +242,7 @@
           "automotive",
           "manufacturing",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -286,7 +292,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -297,7 +304,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -405,6 +415,7 @@
           "manufacturing",
           "fintech",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -454,7 +465,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -465,7 +477,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -536,6 +551,7 @@
           "automotive",
           "manufacturing",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -585,7 +601,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -596,7 +613,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -670,6 +690,7 @@
           "automotive",
           "manufacturing",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -719,7 +740,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -730,7 +752,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -764,7 +789,7 @@
       "scope": "seo-research",
       "industry": "saas",
       "starting_price": 2000.0,
-      "expert_count": 16,
+      "expert_count": 18,
       "case_count": 0,
       "facets": {
         "domains": [
@@ -818,9 +843,11 @@
           "brankica-petrasinovic",
           "can-erim",
           "ismail-aydogdu",
+          "lisa-chernova",
           "mariia-nedbaievska",
           "moataz-yacoubian",
           "ndeye-binta-diouf",
+          "netanel-kugler",
           "rita-pavide",
           "robmar-macallums",
           "valentina-soldatkina",
@@ -841,6 +868,7 @@
           "fintech",
           "automotive",
           "crypto",
+          "fmcg",
           "game-studios",
           "hospitality",
           "pharma"
@@ -890,7 +918,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -901,7 +930,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -974,7 +1006,8 @@
           "saas",
           "fintech",
           "automotive",
-          "manufacturing"
+          "manufacturing",
+          "fmcg"
         ],
         "countries": [
           "germany",
@@ -1021,7 +1054,8 @@
           "taiwan",
           "thailand",
           "turkey",
-          "uae"
+          "uae",
+          "ukraine"
         ],
         "languages": [
           "english",
@@ -1032,7 +1066,10 @@
           "arabic",
           "bulgarian",
           "croatian",
+          "czech",
+          "danish",
           "dutch",
+          "finnish",
           "greek",
           "indonesian",
           "italian",
@@ -1118,6 +1155,8 @@
       "brankica-petrasinovic": "برانكيتسا بيتراشينوفيتش",
       "can-erim": "جان إريم",
       "ismail-aydogdu": "إسماعيل أيدوغدو",
+      "lisa-chernova": "ليزا تشيرنوفا",
+      "netanel-kugler": "نتنائيل كوغلر",
       "robmar-macallums": "روبمار ماكالومز",
       "valentina-soldatkina": "فالنتينا سولداتكينا",
       "vyacheslav-maletskiy": "فياتشيسلاف ماليتسكي"
@@ -1143,6 +1182,7 @@
       "manufacturing": "الصناعة",
       "ecommerce": "التجارة الإلكترونية",
       "crypto": "العملات المشفرة",
+      "fmcg": "FMCG وCPG",
       "pharma": "الأدوية وعلوم الحياة",
       "game-studios": "استوديوهات الألعاب",
       "hospitality": "الضيافة والفنادق"
@@ -1192,7 +1232,8 @@
       "taiwan": "تايوان",
       "thailand": "تايلاند",
       "turkey": "تركيا",
-      "uae": "الإمارات"
+      "uae": "الإمارات",
+      "ukraine": "أوكرانيا"
     },
     "languages": {
       "english": "الإنجليزية",
@@ -1203,7 +1244,10 @@
       "arabic": "العربية",
       "bulgarian": "البلغارية",
       "croatian": "الكرواتية",
+      "czech": "التشيكية",
+      "danish": "الدنماركية",
       "dutch": "الهولندية",
+      "finnish": "الفنلندية",
       "greek": "اليونانية",
       "indonesian": "الإندونيسية",
       "italian": "الإيطالية",
