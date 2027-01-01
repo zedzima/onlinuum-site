@@ -177,6 +177,46 @@
       }
     },
     {
+      "slug": "chinese",
+      "url": "/languages/chinese",
+      "title": "중국어 광고와 마케팅 서비스: 원어민 전문가 실행",
+      "description": "중국, 대만, 홍콩에 진출하는 브랜드를 위한 중국어 광고와 마케팅. 중국어 원어민 전문가가 바이두와 위챗에서 직접 실행합니다. 서비스를 살펴보십시오.",
+      "menu": "중국어",
+      "featured": false,
+      "flag": "",
+      "code": "ZH",
+      "native_speakers_l1": "1.32B",
+      "market_speakers_display": "1.32B",
+      "market_speakers_est": 1318698813,
+      "market_country_count": 9,
+      "official_countries_count": 9,
+      "scope_count": 1,
+      "service_count": 0,
+      "expert_count": 0,
+      "case_count": 1,
+      "solution_count": 0,
+      "facets": {
+        "scopes": [
+          "paid-social-for-apps"
+        ],
+        "cases": [
+          "crypto-content-marketing"
+        ],
+        "countries": [
+          "china",
+          "taiwan",
+          "malaysia",
+          "singapore",
+          "thailand",
+          "canada",
+          "australia"
+        ],
+        "positions": [
+          "seo-expert"
+        ]
+      }
+    },
+    {
       "slug": "croatian",
       "url": "/languages/croatian",
       "title": "크로아티아어 마케팅: 원어민 카피, SEO, 현지화",
@@ -373,9 +413,9 @@
       "market_speakers_est": 1667436551,
       "market_country_count": 69,
       "official_countries_count": 69,
-      "scope_count": 34,
+      "scope_count": 35,
       "service_count": 12,
-      "expert_count": 24,
+      "expert_count": 29,
       "case_count": 4,
       "solution_count": 7,
       "facets": {
@@ -414,6 +454,7 @@
           "local-services-ads",
           "ppc-audit",
           "reddit-ads",
+          "reddit-marketing",
           "remarketing-display",
           "seo-audit",
           "social-media-audit-strategy",
@@ -436,13 +477,17 @@
           "alaaddin-saracyakupoglu",
           "aldillah-melisa-febryana",
           "alessandro-mora-infante",
+          "baris-caglar-yavuz",
+          "bjoern-assmann",
           "brankica-petrasinovic",
           "can-erim",
           "gael-balouek",
           "halil-ibrahim-canbay",
+          "ismail-aydogdu",
           "levy-van-t-hoogt",
           "lucresse-eunice-ganhouegnon",
           "mariia-nedbaievska",
+          "merdangeldi-bayramov",
           "moataz-yacoubian",
           "ndeye-binta-diouf",
           "rita-pavide",
@@ -450,6 +495,7 @@
           "shani-mor",
           "syed-rafey",
           "tri-huy-do",
+          "valentina-soldatkina",
           "vyacheslav-maletskiy"
         ],
         "cases": [
@@ -501,6 +547,7 @@
           "australia",
           "italy",
           "thailand",
+          "mexico",
           "netherlands",
           "turkey",
           "poland",
@@ -520,9 +567,11 @@
           "finland",
           "czechia",
           "portugal",
+          "hungary",
           "bulgaria",
           "slovakia",
           "slovenia",
+          "lithuania",
           "cyprus",
           "latvia",
           "estonia",
@@ -566,7 +615,7 @@
       "market_speakers_est": 267016456,
       "market_country_count": 25,
       "official_countries_count": 25,
-      "scope_count": 28,
+      "scope_count": 29,
       "service_count": 9,
       "expert_count": 10,
       "case_count": 1,
@@ -606,6 +655,7 @@
           "local-services-ads",
           "ppc-audit",
           "reddit-ads",
+          "reddit-marketing",
           "remarketing-display",
           "seo-audit",
           "social-media-audit-strategy",
@@ -673,6 +723,7 @@
           "greece",
           "ireland",
           "luxembourg",
+          "hungary",
           "cyprus",
           "malta",
           "eu"
@@ -1170,6 +1221,9 @@
           "ecommerce",
           "manufacturing"
         ],
+        "countries": [
+          "lithuania"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -1563,7 +1617,7 @@
       "market_speakers_est": 485723043,
       "market_country_count": 24,
       "official_countries_count": 24,
-      "scope_count": 25,
+      "scope_count": 26,
       "service_count": 7,
       "expert_count": 9,
       "case_count": 1,
@@ -1601,6 +1655,7 @@
           "linkedin-ads",
           "ppc-audit",
           "reddit-ads",
+          "reddit-marketing",
           "remarketing-display",
           "seo-audit",
           "transcreation",
@@ -1650,6 +1705,7 @@
           "pharma"
         ],
         "countries": [
+          "mexico",
           "spain",
           "usa",
           "france",
@@ -1862,7 +1918,7 @@
       "official_countries_count": 6,
       "scope_count": 8,
       "service_count": 8,
-      "expert_count": 3,
+      "expert_count": 6,
       "case_count": 1,
       "solution_count": 7,
       "facets": {
@@ -1887,8 +1943,11 @@
         ],
         "experts": [
           "alaaddin-saracyakupoglu",
+          "baris-caglar-yavuz",
           "can-erim",
-          "halil-ibrahim-canbay"
+          "halil-ibrahim-canbay",
+          "ismail-aydogdu",
+          "merdangeldi-bayramov"
         ],
         "cases": [
           "crypto-content-marketing"
@@ -2039,6 +2098,7 @@
       "influencer-marketing": "인플루언서 마케팅",
       "local-services-ads": "Google 지역 서비스 광고",
       "reddit-ads": "레딧 광고",
+      "reddit-marketing": "레딧 마케팅",
       "social-media-audit-strategy": "SNS 진단·전략",
       "telegram-ads": "텔레그램 광고",
       "telegram-channel-placements": "텔레그램 채널 홍보",
@@ -2062,16 +2122,21 @@
       "alaaddin-saracyakupoglu": "알라딘 사라차쿠포글루",
       "aldillah-melisa-febryana": "알딜라 멜리사 페브리아나",
       "alessandro-mora-infante": "알레산드로 모라 인판테",
+      "baris-caglar-yavuz": "바르시 차을라르 야부즈",
+      "bjoern-assmann": "비외른 아스만",
       "brankica-petrasinovic": "브란키차 페트라시노비치",
       "can-erim": "잔 에림",
       "gael-balouek": "가엘 발루에크",
       "halil-ibrahim-canbay": "할릴 이브라힘 잔바이",
+      "ismail-aydogdu": "이스마일 아이도두",
       "lucresse-eunice-ganhouegnon": "뤼크레스 외니스 간우에뇽",
       "mariia-nedbaievska": "마리아 네드바예우스카",
+      "merdangeldi-bayramov": "메르단겔디 바이라모프",
       "ndeye-binta-diouf": "은데이 빈타 디우프",
       "rita-pavide": "리타 파비데",
       "robmar-macallums": "롭마르 마칼럼스",
       "syed-rafey": "사이드 라피",
+      "valentina-soldatkina": "발렌티나 솔다트키나",
       "vyacheslav-maletskiy": "뱌체슬라프 말레츠키"
     },
     "solutions": {
@@ -2113,6 +2178,12 @@
       "canada": "캐나다",
       "bulgaria": "불가리아",
       "eu": "유럽연합",
+      "china": "중국",
+      "taiwan": "대만",
+      "malaysia": "말레이시아",
+      "singapore": "싱가포르",
+      "thailand": "태국",
+      "australia": "호주",
       "slovenia": "슬로베니아",
       "austria": "오스트리아",
       "netherlands": "네덜란드",
@@ -2121,16 +2192,13 @@
       "usa": "미국",
       "uk": "영국",
       "france": "프랑스",
-      "australia": "호주",
       "italy": "이탈리아",
-      "thailand": "태국",
+      "mexico": "멕시코",
       "turkey": "튀르키예",
       "poland": "폴란드",
       "spain": "스페인",
       "sweden": "스웨덴",
-      "malaysia": "말레이시아",
       "romania": "루마니아",
-      "singapore": "싱가포르",
       "greece": "그리스",
       "denmark": "덴마크",
       "ireland": "아일랜드",
@@ -2139,7 +2207,9 @@
       "finland": "핀란드",
       "czechia": "체코",
       "portugal": "포르투갈",
+      "hungary": "헝가리",
       "slovakia": "슬로바키아",
+      "lithuania": "리투아니아",
       "cyprus": "키프로스",
       "latvia": "라트비아",
       "estonia": "에스토니아",
@@ -2164,11 +2234,11 @@
       "aso-specialist": "ASO 전문가"
     },
     "cases": {
+      "crypto-content-marketing": "암호화폐 콘텐츠 마케팅",
       "bamboo-ppc-landing-pages": "Bamboo Group",
       "kooraroo-ppc-campaign": "검색광고 캠페인 운영 사례",
       "product-launch-consulting": "신제품 출시 전략 사례",
-      "supreme-hot-bot-international-ppc": "해외 검색광고 사례",
-      "crypto-content-marketing": "암호화폐 콘텐츠 마케팅"
+      "supreme-hot-bot-international-ppc": "해외 검색광고 사례"
     },
     "blog-posts": {
       "analysis-of-search-demand": "검색어 분석",

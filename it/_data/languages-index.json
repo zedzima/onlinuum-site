@@ -177,6 +177,46 @@
       }
     },
     {
+      "slug": "chinese",
+      "url": "/languages/chinese",
+      "title": "Marketing e testi in cinese: servizi madrelingua",
+      "description": "Testi in cinese e marketing per entrare in Cina, Taiwan e Hong Kong: esperti madrelingua di mandarino, esecuzione su Baidu e WeChat. Scopri i servizi.",
+      "menu": "Cinese",
+      "featured": false,
+      "flag": "",
+      "code": "ZH",
+      "native_speakers_l1": "1.32B",
+      "market_speakers_display": "1.32B",
+      "market_speakers_est": 1318698813,
+      "market_country_count": 9,
+      "official_countries_count": 9,
+      "scope_count": 1,
+      "service_count": 0,
+      "expert_count": 0,
+      "case_count": 1,
+      "solution_count": 0,
+      "facets": {
+        "scopes": [
+          "paid-social-for-apps"
+        ],
+        "cases": [
+          "crypto-content-marketing"
+        ],
+        "countries": [
+          "china",
+          "taiwan",
+          "malaysia",
+          "singapore",
+          "thailand",
+          "canada",
+          "australia"
+        ],
+        "positions": [
+          "seo-expert"
+        ]
+      }
+    },
+    {
       "slug": "croatian",
       "url": "/languages/croatian",
       "title": "Testi in Croato: Traduzione di Marketing e Localizzazione",
@@ -373,9 +413,9 @@
       "market_speakers_est": 1667436551,
       "market_country_count": 69,
       "official_countries_count": 69,
-      "scope_count": 34,
+      "scope_count": 35,
       "service_count": 12,
-      "expert_count": 24,
+      "expert_count": 29,
       "case_count": 4,
       "solution_count": 7,
       "facets": {
@@ -414,6 +454,7 @@
           "local-services-ads",
           "ppc-audit",
           "reddit-ads",
+          "reddit-marketing",
           "remarketing-display",
           "seo-audit",
           "social-media-audit-strategy",
@@ -436,13 +477,17 @@
           "alaaddin-saracyakupoglu",
           "aldillah-melisa-febryana",
           "alessandro-mora-infante",
+          "baris-caglar-yavuz",
+          "bjoern-assmann",
           "brankica-petrasinovic",
           "can-erim",
           "gael-balouek",
           "halil-ibrahim-canbay",
+          "ismail-aydogdu",
           "levy-van-t-hoogt",
           "lucresse-eunice-ganhouegnon",
           "mariia-nedbaievska",
+          "merdangeldi-bayramov",
           "moataz-yacoubian",
           "ndeye-binta-diouf",
           "rita-pavide",
@@ -450,6 +495,7 @@
           "shani-mor",
           "syed-rafey",
           "tri-huy-do",
+          "valentina-soldatkina",
           "vyacheslav-maletskiy"
         ],
         "cases": [
@@ -501,6 +547,7 @@
           "australia",
           "italy",
           "thailand",
+          "mexico",
           "netherlands",
           "turkey",
           "poland",
@@ -520,9 +567,11 @@
           "finland",
           "czechia",
           "portugal",
+          "hungary",
           "bulgaria",
           "slovakia",
           "slovenia",
+          "lithuania",
           "cyprus",
           "latvia",
           "estonia",
@@ -566,7 +615,7 @@
       "market_speakers_est": 267016456,
       "market_country_count": 25,
       "official_countries_count": 25,
-      "scope_count": 28,
+      "scope_count": 29,
       "service_count": 9,
       "expert_count": 10,
       "case_count": 1,
@@ -606,6 +655,7 @@
           "local-services-ads",
           "ppc-audit",
           "reddit-ads",
+          "reddit-marketing",
           "remarketing-display",
           "seo-audit",
           "social-media-audit-strategy",
@@ -673,6 +723,7 @@
           "greece",
           "ireland",
           "luxembourg",
+          "hungary",
           "cyprus",
           "malta",
           "eu"
@@ -1170,6 +1221,9 @@
           "ecommerce",
           "manufacturing"
         ],
+        "countries": [
+          "lithuania"
+        ],
         "positions": [
           "seo-expert"
         ]
@@ -1563,7 +1617,7 @@
       "market_speakers_est": 485723043,
       "market_country_count": 24,
       "official_countries_count": 24,
-      "scope_count": 25,
+      "scope_count": 26,
       "service_count": 7,
       "expert_count": 9,
       "case_count": 1,
@@ -1601,6 +1655,7 @@
           "linkedin-ads",
           "ppc-audit",
           "reddit-ads",
+          "reddit-marketing",
           "remarketing-display",
           "seo-audit",
           "transcreation",
@@ -1650,6 +1705,7 @@
           "pharma"
         ],
         "countries": [
+          "mexico",
           "spain",
           "usa",
           "france",
@@ -1862,7 +1918,7 @@
       "official_countries_count": 6,
       "scope_count": 8,
       "service_count": 8,
-      "expert_count": 3,
+      "expert_count": 6,
       "case_count": 1,
       "solution_count": 7,
       "facets": {
@@ -1887,8 +1943,11 @@
         ],
         "experts": [
           "alaaddin-saracyakupoglu",
+          "baris-caglar-yavuz",
           "can-erim",
-          "halil-ibrahim-canbay"
+          "halil-ibrahim-canbay",
+          "ismail-aydogdu",
+          "merdangeldi-bayramov"
         ],
         "cases": [
           "crypto-content-marketing"
@@ -2039,6 +2098,7 @@
       "influencer-marketing": "Influencer marketing",
       "local-services-ads": "Annunci di servizi locali",
       "reddit-ads": "Campagne Reddit Ads",
+      "reddit-marketing": "Marketing su Reddit",
       "social-media-audit-strategy": "Audit e strategia social media",
       "telegram-ads": "Campagne Telegram Ads",
       "telegram-channel-placements": "Sponsorizzazioni nei canali Telegram",
@@ -2062,16 +2122,21 @@
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu",
       "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
       "alessandro-mora-infante": "Alessandro Mora Infante",
+      "baris-caglar-yavuz": "Barış Çağlar Yavuz",
+      "bjoern-assmann": "Björn Assmann",
       "brankica-petrasinovic": "Brankica Petrašinović",
       "can-erim": "Can Erim",
       "gael-balouek": "Gael Balouek",
       "halil-ibrahim-canbay": "Halil İbrahim Canbay",
+      "ismail-aydogdu": "İsmail Aydoğdu",
       "lucresse-eunice-ganhouegnon": "Lucresse Eunice Ganhouegnon",
       "mariia-nedbaievska": "Mariia Nedbaievska",
+      "merdangeldi-bayramov": "Merdangeldi Bayramov",
       "ndeye-binta-diouf": "Ndèye Binta Diouf",
       "rita-pavide": "Rita Pavide",
       "robmar-macallums": "Robmar Macallums",
       "syed-rafey": "Syed Rafey",
+      "valentina-soldatkina": "Valentina Soldatkina",
       "vyacheslav-maletskiy": "Vyacheslav Maletskiy"
     },
     "solutions": {
@@ -2113,6 +2178,12 @@
       "canada": "Canada",
       "bulgaria": "Bulgaria",
       "eu": "Unione Europea",
+      "china": "Cina",
+      "taiwan": "Taiwan",
+      "malaysia": "Malesia",
+      "singapore": "Singapore",
+      "thailand": "Thailandia",
+      "australia": "Australia",
       "slovenia": "Slovenia",
       "austria": "Austria",
       "netherlands": "Paesi Bassi",
@@ -2121,16 +2192,13 @@
       "usa": "Stati Uniti",
       "uk": "Regno Unito",
       "france": "Francia",
-      "australia": "Australia",
       "italy": "Italia",
-      "thailand": "Thailandia",
+      "mexico": "Messico",
       "turkey": "Turchia",
       "poland": "Polonia",
       "spain": "Spagna",
       "sweden": "Svezia",
-      "malaysia": "Malesia",
       "romania": "Romania",
-      "singapore": "Singapore",
       "greece": "Grecia",
       "denmark": "Danimarca",
       "ireland": "Irlanda",
@@ -2139,7 +2207,9 @@
       "finland": "Finlandia",
       "czechia": "Cechia",
       "portugal": "Portogallo",
+      "hungary": "Ungheria",
       "slovakia": "Slovacchia",
+      "lithuania": "Lituania",
       "cyprus": "Cipro",
       "latvia": "Lettonia",
       "estonia": "Estonia",
@@ -2164,11 +2234,11 @@
       "aso-specialist": "Specialista ASO"
     },
     "cases": {
+      "crypto-content-marketing": "Content marketing per il crypto",
       "bamboo-ppc-landing-pages": "Bamboo Group",
       "kooraroo-ppc-campaign": "Case study: gestione campagne PPC",
       "product-launch-consulting": "Case study sulla strategia di lancio di un prodotto",
-      "supreme-hot-bot-international-ppc": "Case study PPC internazionale",
-      "crypto-content-marketing": "Content marketing per il crypto"
+      "supreme-hot-bot-international-ppc": "Case study PPC internazionale"
     },
     "blog-posts": {
       "analysis-of-search-demand": "Analisi delle query di ricerca",
