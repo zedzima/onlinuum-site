@@ -197,6 +197,7 @@
           "shani-mor"
         ],
         "solutions": [
+          "digital-marketing-strategy",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
         ],
@@ -228,7 +229,8 @@
           "italian",
           "portuguese",
           "japanese",
-          "korean"
+          "korean",
+          "urdu"
         ]
       },
       "services": [
@@ -315,6 +317,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "outsource-digital-marketing"
         ],
         "services": [
@@ -385,7 +388,7 @@
       "description": "OnlinuumのWebライター・コピーライター募集。11言語のネイティブが記事とコピーを担当し、売上の40%を受け取るフルリモートの業務委託です。",
       "menu": "Webライター",
       "featured": false,
-      "expert_count": 3,
+      "expert_count": 4,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -449,6 +452,7 @@
         "experts": [
           "rita-pavide",
           "anastasiya-antoniuk",
+          "aina-rakotondrabe",
           "robmar-macallums"
         ],
         "solutions": [
@@ -897,6 +901,7 @@
         ],
         "solutions": [
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "global-seo",
           "multilingual-seo",
           "b2b-digital-marketing",
@@ -1131,7 +1136,7 @@
       "description": "Onlinuumの広告運用担当募集。6つの優先市場でリスティング広告、ショッピング広告、YouTube広告を担当するフルリモートの業務委託です。",
       "menu": "広告運用担当",
       "featured": false,
-      "expert_count": 4,
+      "expert_count": 5,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1177,13 +1182,16 @@
           "ppc-audit",
           "google-ads-search",
           "google-shopping",
+          "remarketing-display",
           "youtube-ads",
           "local-services-ads",
+          "linkedin-ads",
           "reddit-ads",
           "telegram-ads"
         ],
         "experts": [
           "aldillah-melisa-febryana",
+          "ndeye-binta-diouf",
           "can-erim",
           "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
@@ -1191,6 +1199,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "outsource-digital-marketing"
         ],
         "services": [
@@ -1272,7 +1281,7 @@
       "description": "OnlinuumのSEO担当募集。テクニカル診断と内部対策を任され、レベニューシェア40%を受け取るフルリモートの業務委託です。",
       "menu": "SEO担当",
       "featured": false,
-      "expert_count": 6,
+      "expert_count": 10,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1328,14 +1337,19 @@
           "gael-balouek",
           "moataz-yacoubian",
           "alaaddin-saracyakupoglu",
+          "ndeye-binta-diouf",
+          "aina-rakotondrabe",
           "syed-rafey",
-          "tri-huy-do"
+          "tri-huy-do",
+          "lucresse-eunice-ganhouegnon",
+          "alessandro-mora-infante"
         ],
         "solutions": [
           "global-seo",
           "multilingual-seo",
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "outsource-digital-marketing",
           "seo-ecommerce"
         ],
@@ -1518,10 +1532,12 @@
           "content-strategy",
           "copywriting",
           "transcreation",
+          "influencer-marketing",
           "linkedin-marketing",
           "social-media-audit-strategy"
         ],
         "solutions": [
+          "digital-marketing-strategy",
           "digital-marketing-consulting",
           "outsource-digital-marketing",
           "b2b-digital-marketing"
@@ -1674,6 +1690,7 @@
           "robmar-macallums"
         ],
         "solutions": [
+          "digital-marketing-strategy",
           "digital-marketing-consulting",
           "b2b-digital-marketing",
           "outsource-digital-marketing"
@@ -1831,6 +1848,7 @@
       "arabic": "アラビア語",
       "japanese": "日本語",
       "korean": "韓国語",
+      "urdu": "ウルドゥー語",
       "swedish": "スウェーデン語",
       "turkish": "トルコ語",
       "indonesian": "インドネシア語",
@@ -1860,8 +1878,10 @@
       "ppc-audit": "広告アカウント診断",
       "google-ads-search": "Google広告・検索広告",
       "google-shopping": "Googleショッピング広告",
+      "remarketing-display": "リターゲティング・ディスプレイ広告",
       "youtube-ads": "YouTube広告",
       "local-services-ads": "ローカルサービス広告",
+      "linkedin-ads": "LinkedIn広告",
       "reddit-ads": "Reddit広告",
       "technical-seo": "テクニカルSEO",
       "on-page-seo": "オンページSEO",
@@ -1871,6 +1891,7 @@
       "youtube-creator-collaborations": "YouTubeクリエイターとの協業",
       "youtube-creator-pilot": "YouTuber PRパイロット",
       "youtube-channel-management": "YouTubeチャンネル運用",
+      "influencer-marketing": "インフルエンサーマーケティング",
       "linkedin-marketing": "LinkedIn運用代行",
       "social-media-audit-strategy": "SNS診断・戦略",
       "video-content-production": "動画制作"
@@ -1881,19 +1902,24 @@
       "shani-mor": "シャニ・モル",
       "rita-pavide": "リタ・パヴィデ",
       "anastasiya-antoniuk": "アナスタシヤ・アントニュク",
+      "aina-rakotondrabe": "アイナ・ラコトンドラベ",
       "robmar-macallums": "ロブマー・マカラムス",
       "levy-van-t-hoogt": "レヴィ・ファン・ト・ホーフト",
       "moataz-yacoubian": "モアタズ・ヤクビアン",
       "aldillah-melisa-febryana": "アルディラ・メリサ・フェブリヤナ",
+      "ndeye-binta-diouf": "ンデイ・ビンタ・ディウフ",
       "can-erim": "ジャン・エリム",
       "halil-ibrahim-canbay": "ハリル・イブラヒム・ジャンバイ",
       "dmitriy-razakhatsky": "ドミトリー・ラサハツキー",
       "gael-balouek": "ガエル・バルーク",
       "alaaddin-saracyakupoglu": "アラアッディン・サラジュヤクプオール",
       "syed-rafey": "サイード・ラフィー",
-      "tri-huy-do": "チフイ・ドー"
+      "tri-huy-do": "チフイ・ドー",
+      "lucresse-eunice-ganhouegnon": "リュクレス・ウニス・ガンウェニョン",
+      "alessandro-mora-infante": "アレッサンドロ・モーラ・インファンテ"
     },
     "solutions": {
+      "digital-marketing-strategy": "デジタルマーケティング戦略",
       "digital-marketing-consulting": "マーケティングコンサルティング",
       "outsource-digital-marketing": "マーケティングの外注",
       "b2b-digital-marketing": "BtoBデジタルマーケティング",

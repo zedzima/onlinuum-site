@@ -197,6 +197,7 @@
           "shani-mor"
         ],
         "solutions": [
+          "digital-marketing-strategy",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
         ],
@@ -228,7 +229,8 @@
           "italian",
           "portuguese",
           "japanese",
-          "korean"
+          "korean",
+          "urdu"
         ]
       },
       "services": [
@@ -315,6 +317,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "outsource-digital-marketing"
         ],
         "services": [
@@ -385,7 +388,7 @@
       "description": "Lavoro copywriter e content writer da remoto, per madrelingua in 11 lingue: articoli, testi web, transcreation. 40% dei ricavi. Candidati oggi.",
       "menu": "Content writer",
       "featured": false,
-      "expert_count": 3,
+      "expert_count": 4,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -449,6 +452,7 @@
         "experts": [
           "rita-pavide",
           "anastasiya-antoniuk",
+          "aina-rakotondrabe",
           "robmar-macallums"
         ],
         "solutions": [
@@ -897,6 +901,7 @@
         ],
         "solutions": [
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "global-seo",
           "multilingual-seo",
           "b2b-digital-marketing",
@@ -1131,7 +1136,7 @@
       "description": "Lavoro PPC da remoto in Onlinuum: gestisci search a pagamento, Shopping e YouTube Ads su 6 mercati prioritari. Candidati oggi.",
       "menu": "Google Ads specialist",
       "featured": false,
-      "expert_count": 4,
+      "expert_count": 5,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1177,13 +1182,16 @@
           "ppc-audit",
           "google-ads-search",
           "google-shopping",
+          "remarketing-display",
           "youtube-ads",
           "local-services-ads",
+          "linkedin-ads",
           "reddit-ads",
           "telegram-ads"
         ],
         "experts": [
           "aldillah-melisa-febryana",
+          "ndeye-binta-diouf",
           "can-erim",
           "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
@@ -1191,6 +1199,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "outsource-digital-marketing"
         ],
         "services": [
@@ -1272,7 +1281,7 @@
       "description": "Lavoro SEO da remoto in Onlinuum: gestisci audit tecnici ed esecuzione on-page e tieni il 40% dei ricavi che generi. Candidati oggi.",
       "menu": "Esperto SEO",
       "featured": false,
-      "expert_count": 6,
+      "expert_count": 10,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1328,14 +1337,19 @@
           "gael-balouek",
           "moataz-yacoubian",
           "alaaddin-saracyakupoglu",
+          "ndeye-binta-diouf",
+          "aina-rakotondrabe",
           "syed-rafey",
-          "tri-huy-do"
+          "tri-huy-do",
+          "lucresse-eunice-ganhouegnon",
+          "alessandro-mora-infante"
         ],
         "solutions": [
           "global-seo",
           "multilingual-seo",
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "outsource-digital-marketing",
           "seo-ecommerce"
         ],
@@ -1518,10 +1532,12 @@
           "content-strategy",
           "copywriting",
           "transcreation",
+          "influencer-marketing",
           "linkedin-marketing",
           "social-media-audit-strategy"
         ],
         "solutions": [
+          "digital-marketing-strategy",
           "digital-marketing-consulting",
           "outsource-digital-marketing",
           "b2b-digital-marketing"
@@ -1674,6 +1690,7 @@
           "robmar-macallums"
         ],
         "solutions": [
+          "digital-marketing-strategy",
           "digital-marketing-consulting",
           "b2b-digital-marketing",
           "outsource-digital-marketing"
@@ -1831,6 +1848,7 @@
       "arabic": "Arabo",
       "japanese": "Giapponese",
       "korean": "Coreano",
+      "urdu": "Urdu (lingua)",
       "swedish": "Svedese",
       "turkish": "Turco",
       "indonesian": "Indonesiano",
@@ -1860,8 +1878,10 @@
       "ppc-audit": "Audit PPC",
       "google-ads-search": "Campagne Google Ads",
       "google-shopping": "Google Shopping",
+      "remarketing-display": "Remarketing e display",
       "youtube-ads": "Campagne YouTube Ads",
       "local-services-ads": "Annunci di servizi locali",
+      "linkedin-ads": "LinkedIn Ads",
       "reddit-ads": "Campagne Reddit Ads",
       "technical-seo": "SEO tecnica",
       "on-page-seo": "SEO on page",
@@ -1871,6 +1891,7 @@
       "youtube-creator-collaborations": "Collaborazioni con creator YouTube",
       "youtube-creator-pilot": "Progetto pilota con creator YouTube",
       "youtube-channel-management": "Gestione canale YouTube",
+      "influencer-marketing": "Influencer marketing",
       "linkedin-marketing": "LinkedIn marketing",
       "social-media-audit-strategy": "Audit e strategia social media",
       "video-content-production": "Produzione di contenuti video"
@@ -1881,19 +1902,24 @@
       "shani-mor": "Shani Mor",
       "rita-pavide": "Rita Pavide",
       "anastasiya-antoniuk": "Anastasiya Antoniuk",
+      "aina-rakotondrabe": "Aina Rakotondrabe",
       "robmar-macallums": "Robmar Macallums",
       "levy-van-t-hoogt": "Levy van 't Hoogt",
       "moataz-yacoubian": "Moataz Yacoubian",
       "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
+      "ndeye-binta-diouf": "Ndèye Binta Diouf",
       "can-erim": "Can Erim",
       "halil-ibrahim-canbay": "Halil İbrahim Canbay",
       "dmitriy-razakhatsky": "Dmitry Rasakhatsky",
       "gael-balouek": "Gael Balouek",
       "alaaddin-saracyakupoglu": "Alaaddin Saracyakupoglu",
       "syed-rafey": "Syed Rafey",
-      "tri-huy-do": "Tri-Huy Do"
+      "tri-huy-do": "Tri-Huy Do",
+      "lucresse-eunice-ganhouegnon": "Lucresse Eunice Ganhouegnon",
+      "alessandro-mora-infante": "Alessandro Mora Infante"
     },
     "solutions": {
+      "digital-marketing-strategy": "Strategia di marketing digitale",
       "digital-marketing-consulting": "Consulenza marketing",
       "outsource-digital-marketing": "Outsourcing del marketing",
       "b2b-digital-marketing": "Marketing B2B",

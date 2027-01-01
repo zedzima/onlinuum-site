@@ -197,6 +197,7 @@
           "shani-mor"
         ],
         "solutions": [
+          "digital-marketing-strategy",
           "digital-marketing-consulting",
           "outsource-digital-marketing"
         ],
@@ -228,7 +229,8 @@
           "italian",
           "portuguese",
           "japanese",
-          "korean"
+          "korean",
+          "urdu"
         ]
       },
       "services": [
@@ -315,6 +317,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "outsource-digital-marketing"
         ],
         "services": [
@@ -385,7 +388,7 @@
       "description": "Onlinuum의 원격 콘텐츠 에디터 채용. 11개 언어 원어민 카피라이터와 콘텐츠 작가가 아티클과 웹 카피를 쓰고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "콘텐츠 라이터 채용",
       "featured": false,
-      "expert_count": 3,
+      "expert_count": 4,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -449,6 +452,7 @@
         "experts": [
           "rita-pavide",
           "anastasiya-antoniuk",
+          "aina-rakotondrabe",
           "robmar-macallums"
         ],
         "solutions": [
@@ -897,6 +901,7 @@
         ],
         "solutions": [
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "global-seo",
           "multilingual-seo",
           "b2b-digital-marketing",
@@ -1131,7 +1136,7 @@
       "description": "Onlinuum의 원격 퍼포먼스 마케터 채용. 6개 우선 시장의 검색광고, 쇼핑, YouTube 광고를 직접 책임집니다. 지금 지원하십시오.",
       "menu": "퍼포먼스 마케터",
       "featured": false,
-      "expert_count": 4,
+      "expert_count": 5,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1177,13 +1182,16 @@
           "ppc-audit",
           "google-ads-search",
           "google-shopping",
+          "remarketing-display",
           "youtube-ads",
           "local-services-ads",
+          "linkedin-ads",
           "reddit-ads",
           "telegram-ads"
         ],
         "experts": [
           "aldillah-melisa-febryana",
+          "ndeye-binta-diouf",
           "can-erim",
           "levy-van-t-hoogt",
           "halil-ibrahim-canbay"
@@ -1191,6 +1199,7 @@
         "solutions": [
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "outsource-digital-marketing"
         ],
         "services": [
@@ -1272,7 +1281,7 @@
       "description": "Onlinuum의 원격 SEO 채용. 기술 점검과 온페이지 실행을 직접 책임지고 수익 40%를 배분받습니다. 지금 지원하십시오.",
       "menu": "SEO 채용",
       "featured": false,
-      "expert_count": 6,
+      "expert_count": 10,
       "project_count": 0,
       "hiring": {
         "status": "active",
@@ -1328,14 +1337,19 @@
           "gael-balouek",
           "moataz-yacoubian",
           "alaaddin-saracyakupoglu",
+          "ndeye-binta-diouf",
+          "aina-rakotondrabe",
           "syed-rafey",
-          "tri-huy-do"
+          "tri-huy-do",
+          "lucresse-eunice-ganhouegnon",
+          "alessandro-mora-infante"
         ],
         "solutions": [
           "global-seo",
           "multilingual-seo",
           "b2b-digital-marketing",
           "digital-marketing-consulting",
+          "digital-marketing-strategy",
           "outsource-digital-marketing",
           "seo-ecommerce"
         ],
@@ -1518,10 +1532,12 @@
           "content-strategy",
           "copywriting",
           "transcreation",
+          "influencer-marketing",
           "linkedin-marketing",
           "social-media-audit-strategy"
         ],
         "solutions": [
+          "digital-marketing-strategy",
           "digital-marketing-consulting",
           "outsource-digital-marketing",
           "b2b-digital-marketing"
@@ -1674,6 +1690,7 @@
           "robmar-macallums"
         ],
         "solutions": [
+          "digital-marketing-strategy",
           "digital-marketing-consulting",
           "b2b-digital-marketing",
           "outsource-digital-marketing"
@@ -1831,6 +1848,7 @@
       "arabic": "아랍어",
       "japanese": "일본어",
       "korean": "한국어",
+      "urdu": "우르두어",
       "swedish": "스웨덴어",
       "turkish": "튀르키예어",
       "indonesian": "인도네시아어",
@@ -1860,8 +1878,10 @@
       "ppc-audit": "광고 성과 분석",
       "google-ads-search": "구글 검색광고",
       "google-shopping": "구글 쇼핑",
+      "remarketing-display": "리타겟팅·디스플레이 광고",
       "youtube-ads": "유튜브 광고",
       "local-services-ads": "Google 지역 서비스 광고",
+      "linkedin-ads": "링크드인 광고",
       "reddit-ads": "레딧 광고",
       "technical-seo": "테크니컬 SEO",
       "on-page-seo": "온페이지 SEO",
@@ -1871,6 +1891,7 @@
       "youtube-creator-collaborations": "유튜브 크리에이터 협업",
       "youtube-creator-pilot": "유튜브 크리에이터 파일럿",
       "youtube-channel-management": "유튜브 채널 관리",
+      "influencer-marketing": "인플루언서 마케팅",
       "linkedin-marketing": "링크드인 마케팅",
       "social-media-audit-strategy": "SNS 진단·전략",
       "video-content-production": "영상 콘텐츠 제작"
@@ -1881,19 +1902,24 @@
       "shani-mor": "샤니 모르",
       "rita-pavide": "리타 파비데",
       "anastasiya-antoniuk": "아나스타시야 안토니우크",
+      "aina-rakotondrabe": "아이나 라코톤드라베",
       "robmar-macallums": "롭마르 마칼럼스",
       "levy-van-t-hoogt": "레비 판 트 호흐트",
       "moataz-yacoubian": "모아타즈 야쿠비안",
       "aldillah-melisa-febryana": "알딜라 멜리사 페브리아나",
+      "ndeye-binta-diouf": "은데이 빈타 디우프",
       "can-erim": "잔 에림",
       "halil-ibrahim-canbay": "할릴 이브라힘 잔바이",
       "dmitriy-razakhatsky": "드미트리 라사하츠키",
       "gael-balouek": "가엘 발루에크",
       "alaaddin-saracyakupoglu": "알라딘 사라차쿠포글루",
       "syed-rafey": "사이드 라피",
-      "tri-huy-do": "치후이 도"
+      "tri-huy-do": "치후이 도",
+      "lucresse-eunice-ganhouegnon": "뤼크레스 외니스 간우에뇽",
+      "alessandro-mora-infante": "알레산드로 모라 인판테"
     },
     "solutions": {
+      "digital-marketing-strategy": "디지털 마케팅 전략",
       "digital-marketing-consulting": "디지털 마케팅 컨설팅",
       "outsource-digital-marketing": "디지털 마케팅 외주",
       "b2b-digital-marketing": "B2B 디지털 마케팅",

@@ -25,6 +25,7 @@
           "app-marketing"
         ],
         "scopes": [
+          "linkedin-ads",
           "linkedin-marketing",
           "google-ads-search",
           "seo-research",
@@ -32,10 +33,12 @@
           "content-strategy",
           "copywriting",
           "content-writing",
+          "influencer-marketing",
           "local-services-ads",
           "on-page-seo",
           "ppc-audit",
           "reddit-ads",
+          "remarketing-display",
           "seo-audit",
           "social-media-audit-strategy",
           "telegram-ads",
@@ -161,7 +164,7 @@
       "scope": "seo-research",
       "industry": "saas",
       "starting_price": 2000.0,
-      "expert_count": 8,
+      "expert_count": 9,
       "case_count": 1,
       "facets": {
         "domains": [
@@ -188,9 +191,11 @@
           "content-strategy",
           "google-ads-search",
           "google-shopping",
+          "linkedin-ads",
           "local-services-ads",
           "ppc-audit",
           "reddit-ads",
+          "remarketing-display",
           "seo-audit",
           "social-media-audit-strategy",
           "telegram-ads",
@@ -207,7 +212,8 @@
           "dmitriy-razakhatsky",
           "aldillah-melisa-febryana",
           "gael-balouek",
-          "moataz-yacoubian"
+          "moataz-yacoubian",
+          "ndeye-binta-diouf"
         ],
         "cases": [
           "product-launch-consulting"
@@ -297,6 +303,168 @@
         ],
         "blog-posts": [
           "how-ai-chooses-sources"
+        ],
+        "positions": [
+          "seo-expert",
+          "aso-specialist",
+          "business-development-manager",
+          "marketing-consultant",
+          "ppc-specialist",
+          "social-media-manager",
+          "video-marketing-specialist"
+        ]
+      }
+    },
+    {
+      "slug": "digital-marketing-strategy",
+      "url": "/solutions/digital-marketing-strategy",
+      "title": "Digital-Marketing-Strategie: Framework und Leistungen",
+      "description": "Digital-Marketing-Strategie mit System: Sie beginnt mit der Marktdiagnose und endet in einer kalkulierten Roadmap, mit Kanälen je Markt.",
+      "menu": "Digital-Marketing-Strategie",
+      "featured": true,
+      "scope": "seo-research",
+      "industry": "saas",
+      "starting_price": 2500.0,
+      "expert_count": 8,
+      "case_count": 0,
+      "facets": {
+        "domains": [
+          "search-marketing",
+          "growth-marketing",
+          "performance-marketing",
+          "web-marketing",
+          "community-marketing",
+          "product-marketing",
+          "brand-marketing",
+          "marketing-operations",
+          "app-marketing"
+        ],
+        "scopes": [
+          "seo-research",
+          "technical-seo",
+          "on-page-seo",
+          "aso-optimization",
+          "aso-localization",
+          "apple-search-ads",
+          "google-app-campaigns",
+          "paid-social-for-apps",
+          "app-store-cro",
+          "app-retention",
+          "content-strategy",
+          "content-writing",
+          "copywriting",
+          "google-ads-search",
+          "google-shopping",
+          "influencer-marketing",
+          "linkedin-ads",
+          "linkedin-marketing",
+          "local-services-ads",
+          "ppc-audit",
+          "reddit-ads",
+          "remarketing-display",
+          "seo-audit",
+          "social-media-audit-strategy",
+          "telegram-ads",
+          "telegram-channel-placements",
+          "video-content-production",
+          "youtube-ads",
+          "youtube-channel-management",
+          "youtube-creator-collaborations",
+          "youtube-creator-pilot"
+        ],
+        "experts": [
+          "elena-grakovich",
+          "anastasiya-antoniuk",
+          "dima-gerko",
+          "vitali-bakun",
+          "dmitriy-razakhatsky",
+          "aldillah-melisa-febryana",
+          "mariia-nedbaievska",
+          "moataz-yacoubian"
+        ],
+        "services": [
+          "content",
+          "aso",
+          "app-user-acquisition",
+          "app-conversion-retention",
+          "seo",
+          "ppc"
+        ],
+        "industries": [
+          "saas",
+          "ecommerce",
+          "automotive",
+          "manufacturing",
+          "fintech",
+          "crypto",
+          "game-studios",
+          "hospitality",
+          "pharma"
+        ],
+        "countries": [
+          "germany",
+          "usa",
+          "uk",
+          "france",
+          "austria",
+          "poland",
+          "portugal",
+          "spain",
+          "australia",
+          "belgium",
+          "bulgaria",
+          "canada",
+          "china",
+          "cyprus",
+          "czechia",
+          "denmark",
+          "estonia",
+          "eu",
+          "finland",
+          "greece",
+          "indonesia",
+          "ireland",
+          "israel",
+          "italy",
+          "japan",
+          "latvia",
+          "luxembourg",
+          "malaysia",
+          "malta",
+          "netherlands",
+          "new-zealand",
+          "romania",
+          "singapore",
+          "slovakia",
+          "slovenia",
+          "south-korea",
+          "sweden",
+          "switzerland",
+          "taiwan",
+          "thailand",
+          "turkey"
+        ],
+        "languages": [
+          "english",
+          "german",
+          "french",
+          "spanish",
+          "polish",
+          "portuguese",
+          "arabic",
+          "bulgarian",
+          "croatian",
+          "dutch",
+          "greek",
+          "indonesian",
+          "italian",
+          "lithuanian",
+          "slovak",
+          "slovenian",
+          "swedish",
+          "thai",
+          "turkish",
+          "urdu"
         ],
         "positions": [
           "seo-expert",
@@ -423,7 +591,8 @@
           "slovenian",
           "swedish",
           "thai",
-          "turkish"
+          "turkish",
+          "urdu"
         ],
         "blog-posts": [
           "seo-packages-comparison",
@@ -553,7 +722,8 @@
           "slovenian",
           "swedish",
           "thai",
-          "turkish"
+          "turkish",
+          "urdu"
         ],
         "blog-posts": [
           "international-seo-checklist",
@@ -577,7 +747,7 @@
       "scope": "seo-research",
       "industry": "saas",
       "starting_price": 2000.0,
-      "expert_count": 12,
+      "expert_count": 14,
       "case_count": 0,
       "facets": {
         "domains": [
@@ -596,6 +766,7 @@
           "technical-seo",
           "ai-optimisation",
           "google-ads-search",
+          "linkedin-ads",
           "content-strategy",
           "copywriting",
           "aso-optimization",
@@ -606,12 +777,14 @@
           "aso-localization",
           "content-writing",
           "google-shopping",
+          "influencer-marketing",
           "linkedin-marketing",
           "local-services-ads",
           "on-page-seo",
           "paid-social-for-apps",
           "ppc-audit",
           "reddit-ads",
+          "remarketing-display",
           "seo-audit",
           "telegram-ads",
           "telegram-channel-placements",
@@ -629,8 +802,10 @@
           "can-erim",
           "mariia-nedbaievska",
           "moataz-yacoubian",
+          "ndeye-binta-diouf",
           "rita-pavide",
-          "robmar-macallums"
+          "robmar-macallums",
+          "vyacheslav-maletskiy"
         ],
         "services": [
           "content",
@@ -713,7 +888,8 @@
           "slovenian",
           "swedish",
           "thai",
-          "turkish"
+          "turkish",
+          "urdu"
         ],
         "positions": [
           "seo-expert",
@@ -865,6 +1041,7 @@
       "app-marketing": "App-Marketing"
     },
     "scopes": {
+      "linkedin-ads": "LinkedIn Ads",
       "linkedin-marketing": "LinkedIn-Marketing",
       "google-ads-search": "Google Ads Suchkampagnen",
       "seo-research": "SEO-Recherche",
@@ -872,10 +1049,12 @@
       "content-strategy": "Content-Strategie",
       "copywriting": "Werbetexten",
       "content-writing": "Texterstellung",
+      "influencer-marketing": "Influencer-Marketing",
       "local-services-ads": "Local Services Ads Betreuung",
       "on-page-seo": "Onpage-SEO",
       "ppc-audit": "Google Ads Audit",
       "reddit-ads": "Reddit Ads",
+      "remarketing-display": "Remarketing und Display",
       "seo-audit": "SEO-Audit",
       "social-media-audit-strategy": "Social-Media-Audit und -Strategie",
       "telegram-ads": "Telegram-Werbung",
@@ -906,12 +1085,14 @@
       "aldillah-melisa-febryana": "Aldillah Melisa Febryana",
       "gael-balouek": "Gael Balouek",
       "moataz-yacoubian": "Moataz Yacoubian",
+      "ndeye-binta-diouf": "Ndèye Binta Diouf",
+      "mariia-nedbaievska": "Mariia Nedbaievska",
       "rita-pavide": "Rita Pavide",
       "tri-huy-do": "Tri-Huy Do",
       "brankica-petrasinovic": "Brankica Petrašinović",
       "can-erim": "Can Erim",
-      "mariia-nedbaievska": "Mariia Nedbaievska",
-      "robmar-macallums": "Robmar Macallums"
+      "robmar-macallums": "Robmar Macallums",
+      "vyacheslav-maletskiy": "Vyacheslav Maletskiy"
     },
     "cases": {
       "bamboo-ppc-landing-pages": "Bamboo Group",
@@ -1000,7 +1181,8 @@
       "slovenian": "Slowenisch",
       "swedish": "Schwedisch",
       "thai": "Thailändisch",
-      "turkish": "Türkisch"
+      "turkish": "Türkisch",
+      "urdu": "Urdu (Sprache)"
     },
     "positions": {
       "seo-expert": "SEO Manager",
